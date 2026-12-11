@@ -5,7 +5,7 @@ description: "Looking for cheap custom t-shirts with no minimum? Compare one-shi
 category: "T-Shirts"
 tags: ["cheap custom t-shirts", "no minimum t-shirts", "custom shirt printing"]
 author: "Jordan Ellis"
-image: "/blog-images/cheap-custom-tshirts-no-minimum-editorial.jpg"
+image: "/blog-images/cheap-custom-tshirts-no-minimum-editorial.webp"
 image_alt: "Professional custom T-shirt printing workspace with blank shirts, color swatches, a measuring tape, and a delivery box"
 date: "2026-06-15"
 updated: "2026-09-14"

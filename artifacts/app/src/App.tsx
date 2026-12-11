@@ -1,18 +1,18 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, type ReactElement } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useParams } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import { AuthProvider } from "@/contexts/AuthContext";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { initApiClient } from "@/lib/api";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import Index from "./pages/Index";
 
 initApiClient();
 
-const Index = lazy(() => import("./pages/Index"));
 const Designs = lazy(() => import("./pages/Designs"));
 const DesignDetail = lazy(() => import("./pages/DesignDetail"));
 const Blog = lazy(() => import("./pages/Blog"));
@@ -23,6 +23,16 @@ const Contact = lazy(() => import("./pages/Contact"));
 const Admin = lazy(() => import("./pages/Admin"));
 const Studio = lazy(() => import("./pages/Studio"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+
+const SUPPORTED_LANGS = new Set(["en", "ar", "es", "fr"]);
+
+const LangGuard = ({ element }: { element: ReactElement }) => {
+  const { lang } = useParams();
+  if (!lang || !SUPPORTED_LANGS.has(lang)) {
+    return <NotFound />;
+  }
+  return element;
+};
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -64,15 +74,15 @@ const App = () => (
                   <Route path="/studio" element={<Studio />} />
 
                   {/* Multi-language Prefixed Routes */}
-                  <Route path="/:lang" element={<Index />} />
-                  <Route path="/:lang/designs" element={<Designs />} />
-                  <Route path="/:lang/designs/:id" element={<DesignDetail />} />
-                  <Route path="/:lang/blog" element={<Blog />} />
-                  <Route path="/:lang/blog/:id" element={<BlogPost />} />
-                  <Route path="/:lang/about" element={<About />} />
-                  <Route path="/:lang/privacy-policy" element={<PrivacyPolicy />} />
-                  <Route path="/:lang/contact" element={<Contact />} />
-                  <Route path="/:lang/admin" element={<Admin />} />
+                  <Route path="/:lang" element={<LangGuard element={<Index />} />} />
+                  <Route path="/:lang/designs" element={<LangGuard element={<Designs />} />} />
+                  <Route path="/:lang/designs/:id" element={<LangGuard element={<DesignDetail />} />} />
+                  <Route path="/:lang/blog" element={<LangGuard element={<Blog />} />} />
+                  <Route path="/:lang/blog/:id" element={<LangGuard element={<BlogPost />} />} />
+                  <Route path="/:lang/about" element={<LangGuard element={<About />} />} />
+                  <Route path="/:lang/privacy-policy" element={<LangGuard element={<PrivacyPolicy />} />} />
+                  <Route path="/:lang/contact" element={<LangGuard element={<Contact />} />} />
+                  <Route path="/:lang/admin" element={<LangGuard element={<Admin />} />} />
 
                   {/* Fallback */}
                   <Route path="*" element={<NotFound />} />
