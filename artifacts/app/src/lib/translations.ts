@@ -169,7 +169,7 @@ export const translations: Record<"en" | "ar" | "es" | "fr", TranslationDictiona
       contact: "Contact",
       categories: "Categories",
       connect: "Connect",
-      rights: "© 2025 AIPrintVerse. All rights reserved.",
+      rights: "© 2026 AIPrintVerse. All rights reserved.",
       affiliateDisclosure: "Affiliate Disclosure: We earn commissions from qualifying purchases through our affiliate links.",
     },
     blog: {
@@ -286,7 +286,7 @@ export const translations: Record<"en" | "ar" | "es" | "fr", TranslationDictiona
       contact: "اتصل بنا",
       categories: "الفئات",
       connect: "تواصل معنا",
-      rights: "© 2025 AIPrintVerse. جميع الحقوق محفوظة.",
+      rights: "© 2026 AIPrintVerse. جميع الحقوق محفوظة.",
       affiliateDisclosure: "إخلاء مسؤولية التسويق بالعمولة: نربح عمولات من عمليات الشراء المؤهلة من خلال روابطنا التسويقية.",
     },
     blog: {
@@ -403,7 +403,7 @@ export const translations: Record<"en" | "ar" | "es" | "fr", TranslationDictiona
       contact: "Contacto",
       categories: "Categorías",
       connect: "Conectar",
-      rights: "© 2025 AIPrintVerse. Todos los derechos reservados.",
+      rights: "© 2026 AIPrintVerse. Todos los derechos reservados.",
       affiliateDisclosure: "Divulgación de afiliados: Ganamos comisiones por compras que califiquen a través de nuestros enlaces de afiliados.",
     },
     blog: {
@@ -520,7 +520,7 @@ export const translations: Record<"en" | "ar" | "es" | "fr", TranslationDictiona
       contact: "Contact",
       categories: "Catégories",
       connect: "Se Connecter",
-      rights: "© 2025 AIPrintVerse. Tous droits réservés.",
+      rights: "© 2026 AIPrintVerse. Tous droits réservés.",
       affiliateDisclosure: "Divulgation d'affiliation : Nous gagnons des commissions sur les achats éligibles via nos liens d'affiliation.",
     },
     blog: {
