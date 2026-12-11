@@ -5,8 +5,8 @@ description: "Gildan 5000 Heavy Cotton review for 2026: 5.3 oz (180 GSM) specs, 
 category: "Print on Demand Business"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/d079dd0906b87d262e95.webp"
-image_alt: "The Gildan 5000: Why the \\\"Heavy Cotton\\\" Tee Still Rules the Merch World"
+image: "/blog-images/gildan-5000-review-guide.webp"
+image_alt: "Gildan 5000 Heavy Cotton T-Shirts folded in black, navy, and white"Heavy Cotton\\\" Tee Still Rules the Merch World"
 date: "2026-06-24"
 updated: "2026-12-11"
 status: "published"
