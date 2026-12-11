@@ -5,7 +5,7 @@ description: "Compare V-neck and crew neck shirts by neckline shape, proportions
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/1ffc6ec75e5d6a8f560c.webp"
+image: "/blog-images/v-neck-vs-crew-neck-guide-2026.webp"
 image_alt: "V-Neck vs. Crew Neck: The Definitive Guide to Choosing the Right Neckline"
 date: "2026-07-06"
 updated: "2026-12-11"

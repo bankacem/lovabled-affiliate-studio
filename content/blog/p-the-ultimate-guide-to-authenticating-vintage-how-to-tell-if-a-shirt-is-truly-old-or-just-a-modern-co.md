@@ -5,7 +5,7 @@ description: "Walking into a thrift store or browsing an online marketplace can 
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/917e27f9bc3a30969787.webp"
+image: "/blog-images/authenticating-vintage-t-shirts-2026.webp"
 image_alt: "The Ultimate Guide to Authenticating Vintage: How to Tell if a Shirt is Truly Old or Just a Modern Copy"
 date: "2026-07-16"
 updated: "2026-12-11"
