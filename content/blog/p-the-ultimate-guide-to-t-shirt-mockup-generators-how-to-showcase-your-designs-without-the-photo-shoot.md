@@ -10,7 +10,7 @@ tags:
   - "pod tools"
   - "ecommerce photography"
 author: "Emma Carter"
-image: "/blog-images/9cdc7a50a1eee4bfcc04.webp"
+image: "/blog-images/t-shirt-mockup-generators-guide.webp"
 image_alt: "The Ultimate Guide to T-Shirt Mockup Generators: How to Showcase Your Designs Without the Photo Shoot"
 date: "2026-06-29"
 updated: "2026-12-11"

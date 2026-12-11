@@ -10,7 +10,7 @@ tags:
   - "embroidery"
   - "t-shirt printing"
 author: "Emma Carter"
-image: "/blog-images/67657a5933e3ace496c4.webp"
+image: "/blog-images/embroidery-vs-screen-printing-guide.webp"
 image_alt: "White custom T-shirt with a flat printed graphic, illustrating screen printing on apparel"
 date: "2026-06-22"
 updated: "2026-12-11"
