@@ -26,26 +26,26 @@ router.get("/blog/stats", requireAdmin, async (_req: Request, res: Response) => 
   });
 });
 
-router.get("/blog/posts", async (req: Request, res: Response, next) => {
+router.get("/blog/posts", async (req: Request, res: Response) => {
   const { page = "1", pageSize = "12", category, status, source, search } = req.query as Record<string, string>;
-  const parsedPage = Number(page);
-  const parsedPageSize = Number(pageSize);
-  const pg = Number.isFinite(parsedPage) ? Math.max(1, Math.floor(parsedPage)) : 1;
-  const ps = Number.isFinite(parsedPageSize) ? Math.min(100, Math.max(1, Math.floor(parsedPageSize))) : 12;
+  const pg = Math.max(1, Number(page));
+  const ps = Math.min(100, Math.max(1, Number(pageSize)));
   const from = (pg - 1) * ps;
 
   const requestedStatus = status || "published";
   const isPublicRequest = requestedStatus === "published";
   if (!isPublicRequest) {
-    let authorized = false;
-    await requireAdmin(req, res, (err?: unknown) => {
-      if (err) {
-        next(err);
-        return;
-      }
-      authorized = true;
-    });
-    if (!authorized) return;
+    const user = getUserFromToken(req.headers.authorization);
+    if (!user) {
+      res.status(401).json({ error: "Authentication required to view non-published posts" });
+      return;
+    }
+    const roles = await db.select().from(userRolesTable)
+      .where(and(eq(userRolesTable.user_id, user.id), eq(userRolesTable.role, "admin")));
+    if (!roles.length) {
+      res.status(403).json({ error: "Admin access required to view non-published posts" });
+      return;
+    }
   }
 
   const conditions = [eq(blogPostsTable.status, requestedStatus)];
