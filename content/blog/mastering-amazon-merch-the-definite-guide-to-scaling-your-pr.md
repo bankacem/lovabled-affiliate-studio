@@ -1,14 +1,14 @@
 ---
-title: "Amazon Merch on Demand: Complete Guide (2026)"
+title: "Amazon Merch on Demand (2026–2027): New Royalty Tiers"
 slug: "mastering-amazon-merch-the-definite-guide-to-scaling-your-pr"
-description: "Amazon Merch on Demand guide (2026): how the invite-only platform works, tier limits, niche research, design tips, trademark safety and scaling steps."
+description: "Amazon Merch on Demand 2026–2027 guide: new Creator ($2.44), Plus ($4.88), and Premium ($5.27) royalty groups, Tier 10–1,000 rules, and 60-day payout cycle."
 category: "Print on Demand Business"
 tags: ["amazon merch", "print on demand", "merch on demand", "sell t-shirts", "pod business", "amazon seller"]
 author: "Emma Carter"
 image: "/blog-images/amazon-merch-guide.webp"
 image_alt: "Amazon Merch on Demand: Complete Guide (2026)"
 date: "2026-07-05"
-updated: "2026-10-09"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "8 min read"
@@ -39,6 +39,33 @@ read_time: "8 min read"
       <li>Copyright and trademark compliance is the single most important account-safety habit on the platform.</li>
     </ul>
   </div>
+
+  <section id="amazon-merch-2026-royalties">
+    <h2>Major 2026 Update: Amazon Merch's 3 New US Royalty Groups</h2>
+    <p>Since <strong>June 1, 2026</strong>, Amazon Merch on Demand replaced its old flat US royalty rate with three performance-based royalty groups evaluated monthly on a trailing 60-day window (non-US stores like UK, DE, and JP remain on standard tables):</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Royalty Group</th><th>Non-Organic Traffic Requirement</th><th>Standard <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>Amazon Merch on Demand lets you sell printed apparel and more with no inventory — Amazon prints, ships via Prime, and handles support.</li>
+      <li>Joining requires an application that Amazon reviews manually; approval is not guaranteed and waiting times vary.</li>
+      <li>New accounts start with a small design allowance and earn more slots by selling — growth is paced by design.</li>
+      <li>Copyright and trademark compliance is the single most important account-safety habit on the platform.</li>
+    </ul>
+  </div>9.99 Tee Royalty</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Creator (Default)</strong></td><td>Under 15% of US unit sales (or under 10 units/mo)</td><td><strong>$2.44</strong></td></tr>
+          <tr><td><strong>Plus</strong></td><td>15%+ of US unit sales driven by ads/social + 10+ units/mo</td><td><strong>$4.88</strong> (matches old flat rate)</td></tr>
+          <tr><td><strong>Premium</strong></td><td>35%+ of US unit sales driven by ads/social + 10+ units/mo</td><td><strong>$5.27</strong> (+8% above old rate)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>2026 Tier &amp; Payout Rules:</strong> Royalties pay out monthly on a <strong>60-day cycle</strong> via direct deposit with a $0 minimum. To advance from <strong>Tier 10 → Tier 25 (10 sales) → Tier 100 (25 sales) → Tier 500 (100 sales)</strong>, Amazon now weighs your <strong>trailing 12-month sales</strong> and expects at least <strong>80% slot utilization</strong>.</p>
+  </section>
+
 
   <section id="what-is-merch">
     <h2>What Is Amazon Merch on Demand?</h2>
