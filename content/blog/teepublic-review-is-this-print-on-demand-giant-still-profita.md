@@ -197,6 +197,37 @@ read_time: "9 min read"
     </div>
   </section>
 
+  
+  <section id="teepublic-mistakes-2026">
+    <h2>3 Common Mistakes That Keep TeePublic Sellers Stuck in Apprentice Tier</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Mistake</th><th>Impact on Earnings</th><th>2026 Fix</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Uploading Random Unrelated Niches</strong></td><td>Signals low-effort spam and keeps your shop in Apprentice ($3/$1)</td><td>Build a cohesive, branded storefront around 1–2 clear visual niches to qualify for Artisan ($4/$2)</td></tr>
+          <tr><td><strong>Spamming Irrelevant Tags</strong></td><td>Triggers search suppression or de-indexing from TeePublic marketplace</td><td>Use 10–15 accurate, descriptive tags that match your exact artwork and audience</td></tr>
+          <tr><td><strong>Ignoring Default Shirt Colors</strong></td><td>Uploading black text on a default black shirt ruins thumbnail CTR</td><td>Always preview and set the best-contrasting default garment color for every upload</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How much does TeePublic pay per shirt in 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Artisan accounts earn $4 per full-price classic t-shirt ($2 during sitewide sales), while Apprentice accounts earn $3 per full-price tee ($1 during sales).</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">When does TeePublic pay creators?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">TeePublic issues monthly payouts on the 15th of each month via PayPal or Payoneer with no minimum payout threshold.</p>
+      </div>
+    </div>
+  </section>
   <section id="official-sources">
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
