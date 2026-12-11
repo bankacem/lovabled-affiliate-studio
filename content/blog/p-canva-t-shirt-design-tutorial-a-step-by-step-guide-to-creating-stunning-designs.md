@@ -1,14 +1,14 @@
 ---
-title: "Canva T-Shirt Design Tutorial for Beginners"
+title: "Canva T-Shirt Design Tutorial (2026): Specs, Export & License"
 slug: "p-canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs"
 description: "Follow a practical Canva t-shirt design workflow covering canvas size, typography, layers, transparent exports, mockups, and print-ready artwork."
 category: "Design & AI Tools"
 tags: ["Canva t-shirt design", "print-ready artwork", "shirt design tutorial"]
 author: "Emma Carter"
-image: "/blog-images/557ee090afb7b65ca4ee.webp"
+image: "/blog-images/canva-t-shirt-design-tutorial-2026.webp"
 image_alt: "Canva workflow for creating a print-ready t-shirt design"
 date: "2026-06-08"
-updated: "2026-07-22"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -25,13 +25,29 @@ read_time: "5 min read"
   </ul>
 </div>
 <div class="summary">
-  <h2>Key Takeaways</h2>
-  <p>In this comprehensive guide, we'll walk you through the process of creating stunning t-shirt designs using Canva. From getting started with the platform to designing your first t-shirt, we'll cover everything you need to know to get started. We'll also compare Canva with other design tools, provide tips and tricks for creating professional-looking designs, and answer some of the most frequently asked questions about t-shirt design.</p>
+  <h2>Key Takeaways (2026 Print-Ready Checklist)</h2>
+  <ul>
+    <li><strong>Exact Canvas Size:</strong> Always start with <strong>4500 × 5400 px</strong> (15&quot; × 18&quot; at 300 DPI)—the universal standard for Amazon Merch, Printful, and Printify.</li>
+    <li><strong>Transparent Background Export:</strong> One-click transparent PNG export requires <strong>Canva Pro ($144/year)</strong>; free users must export on a solid contrasting background and remove it in Photopea.</li>
+    <li><strong>Licensing Rule (Section 9):</strong> You can sell original Canva compositions on POD shirts, but you <strong>cannot</strong> place a single standalone Canva graphic on a tee without substantial original design work.</li>
+  </ul>
 </div>
 <section id="getting-started">
-  <h2>Getting Started with Canva</h2>
-  <p>If you're new to Canva, don't worry – it's easy to get started. Simply sign up for a free account, and you'll be taken to the dashboard where you can choose from a variety of templates and design tools. For t-shirt design, we recommend starting with a blank template and selecting the "Custom Dimensions" option. This will allow you to set the exact dimensions of your design, which is important for ensuring that your design looks great on a variety of t-shirt sizes and styles.</p>
-  <p>Once you've selected your template, you can start designing your t-shirt. Canva has a wide range of fonts, graphics, and images to choose from, making it easy to create a unique and professional-looking design. You can also upload your own images and graphics, which is great for adding a personal touch to your design.</p>
+  <h2>Step 1: Set Up the Exact 2026 Print-Ready Canvas</h2>
+  <p>The #1 mistake beginners make in Canva is picking the default "T-Shirt" template, which exports at a low web resolution that looks blurry on real cotton. Instead, click <strong>Create a design → Custom size</strong> and enter <strong>4500 × 5400 px</strong>. This matches Amazon Merch on Demand&apos;s exact 15&quot; × 18&quot; specification and scales cleanly down for Printful and Printify.</p>
+  <div style="overflow-x:auto;">
+    <table>
+      <thead>
+        <tr><th>Export Setting</th><th>2026 POD Standard</th><th>Why It Matters</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Dimensions</strong></td><td>4500 × 5400 px</td><td>Sharp full-front chest print without pixelation</td></tr>
+        <tr><td><strong>Resolution</strong></td><td>300 DPI (never 72 DPI)</td><td>Prevents fuzzy edges on DTG and DTF printers</td></tr>
+        <tr><td><strong>File Format</strong></td><td>Transparent PNG (sRGB)</td><td>Avoids unwanted solid background boxes on dark tees</td></tr>
+        <tr><td><strong>Canva Plan Needed</strong></td><td>Canva Pro ($144/yr)</td><td>Unlocks 1-click transparent PNG &amp; Brand Kits</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 <section id="designing-your-t-shirt">
   <h2>Designing Your T-Shirt: A Step-by-Step Guide</h2>
