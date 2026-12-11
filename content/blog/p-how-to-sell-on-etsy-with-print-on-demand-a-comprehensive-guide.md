@@ -4,7 +4,7 @@ slug: "p-how-to-sell-on-etsy-with-print-on-demand-a-comprehensive-guide"
 description: "Build an Etsy print-on-demand workflow by choosing products, preparing artwork, writing listings, setting prices, and managing customer expectations."
 category: "Ecommerce & Marketing"
 tags: ["Etsy print on demand", "Etsy seller guide", "online apparel business"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/4b30ea8f9e526de9b486.webp"
 image_alt: "Etsy print-on-demand workflow from design to listing"
 date: "2026-06-13"

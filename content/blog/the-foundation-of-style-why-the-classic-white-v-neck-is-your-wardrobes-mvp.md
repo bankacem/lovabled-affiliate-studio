@@ -69,7 +69,7 @@ read_time: "5 min read"
       <li><strong>Linen Blends:</strong> Great for that "effortless Mediterranean" look, though be prepared for some texture and minor wrinkling.</li>
     </ul>
 
-    <p><a href="/internal-link--sustainable-fabrics">Read more about sustainable fabric choices here.</a></p>
+    <p>Read more about sustainable fabric choices here.</p>
   </section>
 
   <section id="styling-guide">

@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>When you're shopping for apparel that celebrates your "Black Lab," "Yellow Lab," or "Chocolate Lab," you aren't just looking for a graphic. You're looking for a garment that can withstand the rigors of an active lifestyle. Labradors are notorious for their love of water, mud, and shedding. Consequently, the apparel we wear as owners needs to be as resilient as the dogs themselves. Statistics from the apparel industry suggest that niche pet clothing accounts for nearly $5 billion in annual revenue, with Labrador-specific designs leading the canine category by a significant margin.</p>
 
-    <img src="/placeholder.svg" alt="A person wearing a high-quality cotton t-shirt featuring a minimalist Yellow Labrador silhouette walking in a park">
-
     <p>In my experience, the biggest mistake buyers make is prioritizing the cuteness of the design over the quality of the "blank" (the base shirt). A shirt that looks great on day one but shrinks into a crop top after two washes is a waste of money. We need to look deeper into the weave and the print method to find something truly "Lab-proof."</p>
   </section>
 
@@ -72,7 +70,7 @@ read_time: "5 min read"
       <li><strong>Technical "Sun" Shirts:</strong> UV-rated performance shirts for owners who take their dogs out on boats or hiking trails.</li>
     </ul>
 
-    <p><a href="/internal-link-to-custom-designs">Check out our guide on custom pet portraits for more personalized options.</a></p>
+    <p>Check out our guide on custom pet portraits for more personalized options.</p>
   </section>
 
   <section id="comparison" class="comparison-section">
@@ -139,8 +137,7 @@ read_time: "5 min read"
       <li>Avoid the dryer if possible; hang drying is the only way to ensure the graphic stays pristine for years.</li>
     </ol>
 
-    <img src="/placeholder.svg" alt="Detailed close-up of a high-quality screen print on a navy blue shirt showing the texture of the ink">
-  </section>
+    </section>
 
   <section id="sustainability">
     <h2>Ethical Sourcing in Pet-Themed Apparel</h2>

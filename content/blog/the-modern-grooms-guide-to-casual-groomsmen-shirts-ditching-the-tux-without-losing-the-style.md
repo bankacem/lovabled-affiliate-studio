@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What's interesting is that "casual" is often harder to pull off than formal. When everyone is in a black suit, mistakes are hidden. In a casual setting, the quality of the fabric, the crispness of the collar, and the way the shirt drapes over the shoulders are all under the microscope. You want your groomsmen to look like a cohesive unit, not a group of guys who just wandered in from a backyard BBQ.</p>
 
-    <img src="/placeholder.svg" alt="A group of groomsmen wearing coordinated light blue linen shirts with sleeves rolled up at a beach wedding">
-
     <p>Choosing the right casual shirt involves balancing the venue's vibe with the groom's personal style. Whether it’s a destination beach wedding in Tulum or a rustic barn celebration in the Cotswolds, the shirt sets the tone for the entire <a href="/blog/p-squad-goals-the-ultimate-guide-to-designing-and-buying-wedding-party-t-shirts" class="auto-link internal-link" title="Squad Goals: The Ultimate Guide to Designing and Buying Wedding Party T-Shirts">wedding party</a>'s aesthetic.</p>
   </section>
 
@@ -60,8 +58,7 @@ read_time: "5 min read"
     <h3>The Oxford (OCBD)</h3>
     <p>The Oxford Cloth Button Down is a staple for a reason. Its heavier weave makes it durable and less transparent than poplin. It’s perfect for fall weddings where there’s a slight chill in the air. From an SEO perspective, "casual <a href="/blog/the-ultimate-guide-to-choosing-the-perfect-groomsmen-shirts" class="auto-link internal-link" title="The Ultimate Guide to Choosing the Perfect Groomsmen Shirts">groomsmen shirts</a>" often point toward the Oxford because it bridges the gap between workwear and formalwear so seamlessly.</p>
 
-    <img src="/placeholder.svg" alt="Close up of different shirt fabric textures including linen, oxford cloth, and chambray">
-  </section>
+    </section>
 
   <section id="style-profiles">
     <h2>Four Casual Styles <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">That Actually</a> Work</h2>

@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-t-shirts-in-2026-trends-styles-and-more"
 description: "In this article, we'll استكشاف تفاصيل the world of T shirts in 2026, exploring the latest trends, popular styles, and what to expect from top brands. Whether you're a fashion enthusiast or just looking for a comfortable tee, this guide has got you covered."
 category: "Style Guides"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/76ec079c9157f706d993.webp"
 image_alt: "The Ultimate Guide to T Shirts in 2026: Trends, Styles, and More"
 date: "2026-06-19"

@@ -4,7 +4,7 @@ slug: "p-mastering-midjourney-prompts-for-t-shirt-design-a-professional-guide-to
 description: "Create stronger Midjourney prompts for t-shirt designs with practical guidance on subjects, composition, typography, transparent artwork, print limitations, and mockups."
 category: "Design & AI Tools"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/b09d93691c70edeeb7df.webp"
 image_alt: "Mastering Midjourney Prompts for T-Shirt Design: A Professional Guide to High-Converting Apparel"
 date: "2026-07-01"
@@ -45,8 +45,7 @@ read_time: "5 min read"
 
     <p>But here is the reality: most people are doing it wrong. I’ve seen countless "designers" generate beautiful images that are utterly impossible to print on a shirt because the backgrounds are too cluttered or the edges are too soft. To succeed in the Print-on-Demand (POD) market, you have to think like a printer, not just an artist. What looks good on a backlit Retina display doesn't always translate to ink on cotton.</p>
 
-    <img src="/placeholder.svg" alt="Comparison between raw Midjourney output and a print-ready t-shirt graphic with transparent background">
-  </section>
+    </section>
 
   <section id="fundamentals">
     <h2>Core Prompting Architecture for Print-on-Demand</h2>
@@ -80,8 +79,6 @@ read_time: "5 min read"
     <h3>3. Retro 80s Synthwave</h3>
     <p>Neon grids, palm trees, and chrome effects. This style relies heavily on gradients, so it's best for Direct-to-Garment (DTG) printing.
     <br><strong>Prompt:</strong> <em>80s synthwave aesthetic, retro-futurism, [Subject], neon pink and cyan, vector illustration, flat design, isolated on white --ar 1:1</em></p>
-
-    <img src="/placeholder.svg" alt="Retro 80s synthwave t-shirt graphic featuring neon colors and vector aesthetic">
 
     <h3>4. Dark Americana / Tattoo Flash</h3>
     <p>Traditional tattoo styles with thick outlines and limited color palettes. These are incredibly easy to print.
@@ -159,8 +156,7 @@ read_time: "5 min read"
       <li><strong>Photopea/Photoshop:</strong> Essential for removing that white background and checking for stray pixels.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Comparison of a pixel-based Midjourney design vs. a clean vectorized version for t-shirt printing">
-  </section>
+    </section>
 
   <section id="monetization">
     <h2>From Generation to Profit: The Workflow</h2>

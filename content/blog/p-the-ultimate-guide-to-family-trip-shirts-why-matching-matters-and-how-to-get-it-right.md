@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-family-trip-shirts-why-matching-matters-and-how-t
 description: "Walking through a crowded terminal at Orlando International or navigating the bustle of a cruise ship terminal, you’ve likely seen them: the \\\"Smith Family Vacation 2024\\\" crew. To some, it’s a bit of kitsch. To those of us who have managed a group of twelve spanning three generations, it is a tactica"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/9fbcd6ce49ec96c10a18.webp"
 image_alt: "The Ultimate Guide to Family Trip Shirts: Why Matching Matters (and How to Get It Right)"
 date: "2026-07-06"
@@ -127,8 +127,7 @@ read_time: "5 min read"
       <li><strong>Legibility:</strong> If you're putting a "If lost, please return to..." message on the back of a kid's shirt, make sure the font is a high-contrast sans-serif. Script fonts are pretty but impossible to read from 20 feet away.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A flat lay of four different sized t-shirts with a stylized mountain logo and the text Adventure Awaits.">
-  </section>
+    </section>
 
   <section id="logistics">
     <h2>Logistics: Group Orders and Sizing</h2>

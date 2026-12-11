@@ -45,8 +45,7 @@ read_time: "5 min read"
 
     <p>In my experience, personalization acts as a "recognition multiplier." It signals that the parent or student didn't just grab a pre-packaged set from a big-box store aisle. Instead, they took the time to consider the teacher's aesthetic, their specific subject matter, or even their favorite caffeine source. It's about validation in a profession that often feels thankless.</p>
 
-    <img src="/placeholder.svg" alt="A close-up of a personalized wooden desk nameplate with a teacher's name and a small pencil illustration">
-  </section>
+    </section>
 
   <section id="classroom-essentials">
     <h2>Functional Favorites: Personalized Classroom Supplies</h2>
@@ -58,8 +57,7 @@ read_time: "5 min read"
     <h3>Engraved Stationery and Notepads</h3>
     <p>Think about the sheer volume of notes teachers send home to parents or other faculty members. Custom stationery featuring their name in a modern, clean font adds a layer of professionalism to their daily communication. Best Stationery Sets for Educators</p>
 
-    <img src="/placeholder.svg" alt="A set of personalized note cards with a teacher's name and a minimalist floral design">
-  </section>
+    </section>
 
   <section id="sentimental-keepsakes">
     <h2>Sentimental Keepsakes: Gifts That Pull at the Heartstrings</h2>
@@ -132,8 +130,7 @@ read_time: "5 min read"
       <li><strong>Personalized Recipe Cards:</strong> If you know the teacher loves to cook, have the student write out their favorite family recipe on a card, decorated with drawings. It's a personal slice of the student's life shared with the educator.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A decorative glass jar filled with colorful slips of paper, labeled 'Notes for Mr. Garcia'">
-  </section>
+    </section>
 
   <section id="etiquette">
     <h2>The Unspoken Rules of Teacher Gifting Etiquette</h2>

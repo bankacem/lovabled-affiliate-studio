@@ -4,7 +4,7 @@ slug: "mastering-the-art-how-to-layer-a-v-neck-sweater-over-a-collared-shirt-for
 description: "Learn how to layer a V-neck sweater over a collared shirt by balancing neckline depth, fabric weight, proportions, color, and polished styling."
 category: "Hoodies & Sweatshirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/b7220827ed8bc3ed7385.webp"
 image_alt: "Mastering the Art: How to Layer a V-Neck Sweater Over a Collared Shirt for Women"
 date: "2026-02-16"

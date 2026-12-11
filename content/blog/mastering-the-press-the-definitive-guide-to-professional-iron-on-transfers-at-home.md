@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is that the global <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">custom t-shirt printing</a> market is expected to reach over $10 billion by 2030. This surge isn't just from big factories; it’s driven by the "creator economy" and DIY enthusiasts. Whether you are starting a side hustle or making a custom gift, the stakes are the same: if that transfer peels after one wash, it’s a failure. In my years of testing various substrates, I’ve found that the most common mistake isn't the heat—it's the surface prep.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a high-quality iron-on transfer showing crisp edges and vibrant colors on a cotton fabric texture">
-  </section>
+    </section>
 
   <section id="essential-tools">
     <h2>The Arsenal: Tools You Actually Need</h2>
@@ -138,8 +137,6 @@ read_time: "5 min read"
       <li>Apply <strong>firm, vertical pressure</strong>. You should be leaning your body weight into the iron.</li>
       <li>Hold for 15-20 seconds per section. If the design is larger than the iron, move to the next section and repeat, slightly overlapping.</li>
     </ol>
-
-    <img src="/placeholder.svg" alt="Hand applying heavy pressure to an iron on a flat wooden surface for t-shirt transfer">
 
     <h3>Step 5: The Peel</h3>
     <p>Check your transfer instructions. If it says "Cold Peel," wait at least 2 minutes until it is completely cool to the touch. If you peel a cold-peel transfer while it's hot, you will pull the adhesive right off the shirt.</p>

@@ -60,7 +60,7 @@ read_time: "5 min read"
       <li><strong>Tri-Blends:</strong> A mix of polyester, cotton, and rayon. These are incredibly soft and have a "vintage" drape. They’re pricier, but if you're hosting a milestone 30th or <a href="/blog/the-guide-to-50th-birthday-shirts-trends-themes-and-customization-ideas" class="auto-link internal-link" title="The Guide to 50th Birthday Shirts: Trends, Themes, and Customization Ideas">50th birthday</a>, the premium feel is worth the extra $3-$5 per shirt.</li>
     </ul>
 
-    <p><a href="/internal-link-to-fabric-guide">Check out our deep dive into fabric weights (GSM) here.</a></p>
+    <p>Check out our deep dive into fabric weights (GSM) here.</p>
   </section>
 
   <section id="comparison" class="comparison-section">

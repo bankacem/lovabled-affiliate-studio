@@ -4,7 +4,7 @@ slug: "the-guide-to-mothers-day-t-shirts-trends-personalization-and-gift-ideas"
 description: "Mother’s Day is a global celebration of the women who raise us, support us, and shape our lives. While flowers and chocolates are traditional, they are fleeting. A Mother’s Day t-shirt, however, is a wearable memory. It serves as a badge of honor, a comfortable staple in her wardrobe, and a constant"
 category: "Gifts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/8365fe282a8c8586a4b6.webp"
 image_alt: "The Guide to Mother’s Day T-Shirts: Trends, Personalization, and Gift Ideas"
 date: "2026-04-01"

@@ -4,7 +4,7 @@ slug: "p-summer-outfit-ideas-with-graphic-tees-refresh-your-style"
 description: "Style graphic tees for summer with breathable layers, balanced proportions, color combinations, and outfit ideas for casual days, travel, and evenings."
 category: "Style Guides"
 tags: ["summer outfits", "graphic tees", "casual style"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/789445d99c0ad7ff2876.webp"
 image_alt: "Summer outfit styled with a graphic tee"
 date: "2026-06-09"

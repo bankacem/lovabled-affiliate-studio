@@ -44,8 +44,6 @@ read_time: "5 min read"
 
     <p>When a mother wears a shirt that says "Mamma Needs a Nap" or "Chaos Coordinator," she isn't just making a fashion choice; she's signaling. Psychologically, this is known as <em>affiliation signaling</em>. It tells other parents in the grocery store, "I’m in the trenches too." It breaks the ice and lowers the social barrier, often leading to supportive nods or shared laughs that make the day just a little bit easier.</p>
 
-    <img src="/placeholder.svg" alt="A smiling mother wearing a graphic tee that says 'Chaos Coordinator' while playing with her children in a park.">
-
     <p>What’s interesting is how these slogans have evolved. According to retail data, there has been a 40% increase in searches for "relatable parenting apparel" over the last three years. We’ve moved past the "Wine Mom" era and into a space of more nuanced, self-deprecating humor. It’s about authenticity. In an Instagram world that demands perfection, a shirt that admits your life is a mess is a radical act of honesty.</p>
   </section>
 
@@ -131,8 +129,7 @@ read_time: "5 min read"
 
     <p>Try the "French Tuck"—tucking just the front of the shirt into your jeans or a midi skirt. Throw on a denim jacket or a structured blazer over the top. This layering adds depth to the outfit and signals that the choice was intentional, not accidental. Pair it with clean white sneakers or Chelsea boots, and you’ve moved from "just rolled out of bed" to "effortlessly chic."</p>
 
-    <img src="/placeholder.svg" alt="A woman styling a funny graphic tee with a blazer and jewelry for a smart-casual look.">
-  </section>
+    </section>
 
   <section id="gifting">
     <h2>The Art of Gifting: Choosing the Right Vibe</h2>

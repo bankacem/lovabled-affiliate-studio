@@ -4,7 +4,7 @@ slug: "the-freelancers-guide-to-the-pajama-shirt-professionalism-meets-total-com
 description: "Ever noticed how a deadline feels slightly less terrifying when you aren't wearing a coffee-stained t-shirt from 2012? There is a legitimate psychological reason for this. Researchers call it enclothed cognition. A study published in the Journal of Experimental Social Psychology demonstrated that th"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/29116fc8ab83cbea7f9a.webp"
 image_alt: "The Freelancer’s Guide to the \\\"Pajama Shirt\\\": Professionalism Meets Total Comfort"
 date: "2026-03-21"

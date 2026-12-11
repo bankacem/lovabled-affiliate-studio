@@ -47,8 +47,6 @@ read_time: "5 min read"
 
     <p>Then there is the weight, measured in GSM. A lightweight tee (120-140 GSM) is great for layering under a flannel, but if you want to wear the shirt on its own, you should look for a mid-weight fabric (160-180 GSM). Anything lower than 140 GSM in white carries a high risk of transparency—the "undershirt look" that rarely serves anyone well in a social setting.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of high-quality white Pima cotton fabric texture showing tight knit structure">
-
     <p>What's interesting is the rise of Modal and Lyocell blends. While purists swear by 100% cotton, a 5-10% blend of elastane or modal provides a drape that follows the body's contours without clinging. In my experience, these blends also hold their "whiteness" better over time because synthetic fibers don't absorb body oils as aggressively as organic ones.</p>
   </section>
 
@@ -122,8 +120,6 @@ read_time: "5 min read"
 
     <h3>The Modern Workhorse: Buck Mason</h3>
     <p>What I've found is that most men prefer the Buck Mason Pima V-Neck because of the "curved hem." Most t-shirts are cut straight across the bottom, which leads to "tenting" or bunching at the waist. Buck Mason’s rounded cut mimics a dress shirt, allowing it to sit flat against the hips. It’s an optical trick that makes you look leaner.</p>
-
-    <img src="/placeholder.svg" alt="Comparison between a straight hem t-shirt and a curved hem t-shirt on a model">
 
     <h3>The High-Street Hero: Uniqlo</h3>
     <p>If we’re being honest, most of us need a "daily driver" that we don't have to baby. Uniqlo’s Supima cotton V-neck is consistently rated as the best budget option because they use actual Supima cotton—a trademarked, high-quality Pima grown in the US. At roughly $15-20, you can replace them every six months without guilt, which is often necessary for white shirts plagued by the inevitable yellowing.</p>

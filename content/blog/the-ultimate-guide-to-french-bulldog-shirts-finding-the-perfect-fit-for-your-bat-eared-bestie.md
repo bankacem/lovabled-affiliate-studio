@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What's interesting is that Frenchies are brachycephalic (flat-faced), which means they struggle with thermoregulation. They overheat easily, but they also lose body heat rapidly in temperatures below 60°F (15°C). A well-fitted shirt acts as a thermal layer in the winter and a barrier against the sun in the summer. According to veterinary data, short-haired breeds are 40% more likely to suffer from skin irritation due to environmental allergens; a shirt acts as a physical shield against pollen and grass.</p>
 
-    <img src="/placeholder.svg" alt="A blue fawn French Bulldog wearing a lightweight cotton striped shirt sitting in a park">
-
     <p>In my experience, owners often overlook the "sunburn factor." Light-colored Frenchies, especially those with white or cream coats, have pink skin beneath their fur that can burn in as little as 30 minutes of direct midday sun. A lightweight UV-rated shirt isn't just an accessory; it's preventative healthcare.</p>
   </section>
 
@@ -78,8 +76,7 @@ read_time: "5 min read"
     <h3>3. Performance Mesh</h3>
     <p>During the summer, you'll want a cooling mesh. These shirts can often be soaked in water; as the water evaporates, it draws heat away from the dog's body. It's a low-tech solution to a high-risk problem (heatstroke).</p>
 
-    <img src="/placeholder.svg" alt="Close up of high-quality fabric texture on a dog shirt with reinforced stitching">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Top Shirt Styles for French Bulldogs</h2>
@@ -141,8 +138,7 @@ read_time: "5 min read"
 
     <p><strong>Pro Tip:</strong> If your Frenchie suffers from anxiety during thunderstorms or fireworks, a tight-fitting "compression" style shirt can act similarly to a weighted blanket, providing a sense of security through Gentle Pressure Therapy.</p>
 
-    <img src="/placeholder.svg" alt="A French Bulldog wearing a stylish streetwear-inspired hoodie with the hood down">
-  </section>
+    </section>
 
   <section id="care-and-maintenance">
     <h2>Care and Maintenance: Keeping Shirts Fresh</h2>

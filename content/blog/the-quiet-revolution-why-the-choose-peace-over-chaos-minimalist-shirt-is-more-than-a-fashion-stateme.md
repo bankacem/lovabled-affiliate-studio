@@ -58,7 +58,7 @@ read_time: "5 min read"
     <h3>Typography and Negative Space</h3>
     <p>The "Choose Peace Over Chaos" text is usually rendered in sans-serif fonts like Helvetica, Futura, or bespoke minimalist scripts. The key is the "kerning"—the space between the letters. White space (or negative space) is as important as the ink itself. It allows the message to breathe. You might be wondering why some shirts look "expensive" even if they are plain. It’s usually the golden ratio of the graphic placement relative to the chest line.</p>
 
-    <p><a href="/internal-link--sustainable-fabrics">Explore our deep dive into sustainable fabric sourcing here.</a></p>
+    <p>Explore our deep dive into sustainable fabric sourcing here.</p>
   </section>
 
   <section id="comparison" class="comparison-section">
@@ -133,7 +133,7 @@ read_time: "5 min read"
 
     <p>I’ve spoken with many people who started their minimalist journey through their closets. They found that by simplifying their morning routine, they had more energy for creative pursuits. It sounds small—choosing a shirt—but it’s a foundational habit. It’s about reclaiming control over the environment you inhabit.</p>
 
-    <p><a href="/internal-link--mindful-living">Check out our guide on mindful living and decluttering.</a></p>
+    <p>Check out our guide on mindful living and decluttering.</p>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

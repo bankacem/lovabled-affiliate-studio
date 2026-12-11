@@ -57,7 +57,7 @@ read_time: "8 min read"
       <li><strong>Photo Consistency:</strong> When everyone in the party knows the theme, the photos look cohesive. The birthday girl shirt often dictates the color palette for the rest of the decor.</li>
       <li><strong>The Keepsake Factor:</strong> Long after the cake is eaten and the balloons have deflated, the shirt remains. Many parents keep their children’s first <a href="/blog/p-vintage-birthday-shirts-2004-guide" class="auto-link internal-link" title="The Ultimate Guide to Vintage 2004 Birthday Shirts">birthday shirts</a> in shadow boxes or memory chests.</li>
     </ul>
-    <p>For more ideas on planning the perfect event, check out our <a href="/internal-link-party-planning-guide">comprehensive party planning guide</a>.</p>
+    <p>For more ideas on planning the perfect event, check out our comprehensive party planning guide.</p>
   </section>
 
   <section id="popular-themes">
@@ -105,7 +105,7 @@ read_time: "8 min read"
       <li><strong>Direct-to-Garment (DTG):</strong> This method works like an inkjet printer for clothes. It’s perfect for <a href="/blog/best-funny-doctor-quotes-for-t-shirts-in-2026-doctor-themed" class="auto-link internal-link" title="Best Funny Doctor Quotes for T-Shirts in 2026 – Doctor-Themed Shirts That Always Win">shirts that</a> feature a photograph of the birthday girl.</li>
       <li><strong>Embroidery:</strong> Provides a high-end, textured look. It is very popular for monogrammed <a href="/blog/the-ultimate-guide-to-vintage-2003-birthday-shirts" class="auto-link internal-link" title="The Ultimate Guide to Vintage 2003 Birthday Shirts">birthday shirts</a> or "smocked" dresses for young children.</li>
     </ol>
-    <p>If you are looking for design inspiration, our <a href="/internal-link-custom-design-ideas">custom design gallery</a> offers hundreds of templates.</p>
+    <p>If you are looking for design inspiration, our custom design gallery offers hundreds of templates.</p>
   </section>
 
   <section id="styling-tips">

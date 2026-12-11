@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>Statistically, the global men's apparel market has seen a 14% rise in "expressive menswear" sales over the last three years, according to retail data analysts. This suggests a shift away from the monotonous "uniform" of navy and grey. However, the nuance lies in color theory. If your shirt has a navy base with orange flowers, pulling that navy color into your trousers creates a cohesive, intentional look rather than a chaotic one.</p>
 
-    <img src="/placeholder.svg" alt="A man wearing a navy floral printed shirt with khaki chinos and clean white sneakers in an outdoor setting.">
-
     <p>You might be wondering if you can mix prints. While advanced style icons do it, it's a high-wire act. If you're just starting out, stick to one pattern at a time. What I’ve found in years of styling is that confidence comes from fit first, then pattern. A poorly fitted printed shirt looks like a costume; a perfectly tailored one looks like a curated choice.</p>
   </section>
 
@@ -74,8 +72,7 @@ read_time: "5 min read"
       <li><strong>The Blazer Combo:</strong> When wearing a blazer, ensure the collar of the printed shirt stays tucked inside the lapels unless you’re intentionally going for a vintage 70s aesthetic.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Close up of a man wearing a grey wool blazer with a small geometric print shirt peaking through.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Styling Comparison Table</h2>

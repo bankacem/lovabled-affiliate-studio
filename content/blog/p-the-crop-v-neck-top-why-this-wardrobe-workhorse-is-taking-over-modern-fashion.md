@@ -44,8 +44,6 @@ read_time: "5 min read"
 
     <p>What’s interesting is the psychological impact of the "V" shape. From a design standpoint, the v-neckline draws the eye downward and inward, creating a lengthening effect that complements nearly any face shape. When you combine this with a cropped hemline, you’re essentially playing with the "Rule of Thirds" in photography and design. By shortening the torso, you naturally make the legs appear longer. It’s a bit of visual sorcery that works remarkably well for both petite and tall frames.</p>
 
-    <img src="/placeholder.svg" alt="A woman wearing a white ribbed crop v neck top paired with high-waisted denim jeans in a bright outdoor setting">
-
     <p>In my experience, the resurgence of this style isn't just about showing skin. It’s about the democratization of the "midriff." According to retail data from 2023, sales for cropped silhouettes grew by 24% year-over-year, largely driven by the shift toward high-rise trousers and skirts. You no longer need to be a runway model to pull this off; it’s about where the shirt ends and the trouser begins.</p>
   </section>
 
@@ -73,8 +71,7 @@ read_time: "5 min read"
     <h3>For the Athletic Build</h3>
     <p>If you have broader shoulders, a deeper V-neck helps break up the horizontal line of the shoulders. Choosing a slightly boxier crop can add some volume to the torso, creating a more balanced look against muscular legs.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a black linen crop v neck top showing the texture of the fabric and the depth of the neckline">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Top Crop V Neck Variations</h2>

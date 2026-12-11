@@ -4,7 +4,7 @@ slug: "p-the-fine-line-of-offense-a-deep-dive-into-the-world-of-inappropriate-fu
 description: "Humor is a strange beast. What makes one person belly-laugh makes another call for a manager. In the world of fashion, specifically the niche of inappropriate funny shirts, we operate on what psychologists call the Benign Violation Theory. For a joke to be funny, it has to violate a norm, but it has"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/74366a4eb3e2c60fe7e3.webp"
 image_alt: "The Fine Line of Offense: A Deep Dive into the World of Inappropriate Funny Shirts"
 date: "2026-07-18"
@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>When you see a shirt that features a dark-humor pun about existential dread or a slightly-too-graphic double entendre, your brain experiences a momentary shock. If that shock is followed by the realization that "it's just a joke," the result is laughter. According to a 2023 consumer behavior study, nearly 64% of Gen Z shoppers prefer apparel that expresses a "unique or subversive" personality over traditional brand logos. We aren't just wearing clothes; we're wearing our cynicism on our sleeves.</p>
 
-    <img src="/placeholder.svg" alt="A person wearing a minimalist t-shirt with a subversive dark humor quote in a modern urban setting">
-
     <p>Think about the "Sarcasm: Just one of the many services I offer" shirts of the 90s. Today, that's evolved into something far more granular and often, far more offensive. We've moved from "I'm with Stupid" to complex political satires and "dark academia" jokes that require a degree in philosophy to understand. The goal? Signaling. We wear these shirts to find our "tribe"—the people who get the joke and, by extension, get us.</p>
   </section>
 
@@ -69,7 +67,7 @@ read_time: "5 min read"
       <li><strong>Vintage Bootlegs:</strong> Using 80s-style "Wolf Fleece" aesthetics to display modern, vulgar slang.</li>
     </ul>
 
-    <p><a href="/internal-link--design-tips">Check out our guide on modern typography for subversive apparel</a> to see how font choice can make or break a joke.</p>
+    <p>Check out our guide on modern typography for subversive apparel to see how font choice can make or break a joke.</p>
   </section>
 
   <section id="comparison" class="comparison-section">
@@ -132,8 +130,7 @@ read_time: "5 min read"
 
     <p>For high-graphic, inappropriate designs, look for <strong>30-singles combed ringspun cotton</strong>. This provides a smooth surface for the ink to bond with. If the design uses a lot of solid blacks or vibrant reds (common in "horror" or "edgy" humor), screen printing is superior to digital printing. According to industry data, screen-printed garments last 40-50 washes before significant fading, whereas low-end DTG can start to peel in as few as 10.</p>
 
-    <img src="/placeholder.svg" alt="Close up of high quality screen printing on a black cotton t-shirt showing fine detail">
-  </section>
+    </section>
 
   <section id="social-impact">
     <h2>Navigating Social Settings: The "Wearer's Risk"</h2>

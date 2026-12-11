@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What's interesting is how this sense of belonging translates to the community at large. Parents, alumni, and local business owners wear these shirts as a badge of honor. In my experience working with athletic directors, the most successful programs are those that treat their spirit wear like a lifestyle brand rather than a mandatory uniform. When a shirt is soft enough to sleep in but stylish enough to wear to the grocery store, you’ve hit the sweet spot of branding.</p>
 
-    <img src="/placeholder.svg" alt="Group of diverse high school students wearing matching navy blue spirit shirts at a pep rally">
-
     <p>Statistics from the National Association of Secondary School Principals (NASSP) indicate that 75% of students feel more connected to their school when they participate in "spirit days." This isn't just about fluff; it's about building a culture where students feel seen and valued. A well-designed shirt is the simplest tool in a school's culture-building arsenal.</p>
   </section>
 
@@ -60,8 +58,7 @@ read_time: "5 min read"
     <h3>2. Tri-Blends: The <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">Gold Standard</a></h3>
     <p>A tri-blend usually consists of 50% polyester, 25% cotton, and 25% rayon. This combination offers the durability of polyester, the comfort of cotton, and the luxurious drape of rayon. In the world of custom school spirit shirts, tri-blends are often the highest-selling items because they mimic the "vintage" feel that is currently dominating the market.</p>
 
-    <img src="/placeholder.svg" alt="Close-up comparison of screen printing on 100% cotton vs. a tri-blend fabric showing texture differences">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison of <a href="/blog/green-threads-navigating-eco-friendly-printing-methods-for-custom-ai-generated-apparel" class="auto-link internal-link" title="Green Threads: Navigating Eco-Friendly Printing Methods for Custom AI-Generated Apparel">Printing Methods</a> for Spirit Wear</h2>
@@ -130,8 +127,6 @@ read_time: "5 min read"
 
     <p>What I've found is that "pre-order" models are significantly more effective than "inventory" models. By using an online pop-up shop, you eliminate the risk of being left with 50 size Small <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">shirts that</a> nobody wants. You collect the money upfront, order exactly what you need, and keep the profit. It's cleaner, faster, and much better for your bottom line.</p>
 
-    <img src="/placeholder.svg" alt="Infographic showing the breakdown of a school spirit wear fundraiser profit margin">
-
     <h3>Tips for Higher Margins:</h3>
     <ol>
       <li><strong>Limit Color Counts:</strong> In screen printing, every color requires a new screen. Stick to 1 or 2 colors to keep your cost-per-unit low.</li>
@@ -146,7 +141,7 @@ read_time: "5 min read"
 
     <p>Always ask for a physical sample or a "spec sample" before committing to a large run. Check their reviews specifically for "turnaround time." In the school world, if the shirts for the homecoming game arrive the Monday after the game, they are essentially worthless. A professional vendor should provide you with a digital proof that shows exact placement and pantone color matches.</p>
 
-    <p><a href="/internal-link--printing-services">Check out our guide on local vs. national printing services here.</a></p>
+    <p>Check out our guide on local vs. national printing services here.</p>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

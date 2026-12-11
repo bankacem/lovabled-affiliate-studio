@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>Whether you're an entrepreneur launching a streetwear brand, a HR manager ordering swag for a 500-person retreat, or just someone who wants a high-quality "<a href="/blog/the-ultimate-guide-to-being-the-worlds-best-dad-traits-tips-and-modern-fatherhood" class="auto-link internal-link" title="The Ultimate Guide to Being the World's Best Dad: Traits, Tips, and Modern Fatherhood">World's Best</a> Dad" shirt that won't peel after three washes, the platform you choose matters. In my years of testing these services, I've found that the "best" site is entirely dependent on your specific volume and technical requirements.</p>
 
-    <img src="/placeholder.svg" alt="A close-up of a high-quality screen-printed t-shirt showing vibrant ink texture and fabric weave">
-  </section>
+    </section>
 
   <section id="key-factors">
     <h2><a href="/blog/p-the-ultimate-guide-to-bridesmaid-getting-ready-shirts-style-logistics-and-what-actually-works" class="auto-link internal-link" title="The Ultimate Guide to Bridesmaid Getting Ready Shirts: Style, Logistics, and What Actually Works">What Actually</a> Matters: Beyond the Price Tag</h2>
@@ -73,8 +72,6 @@ read_time: "5 min read"
 
     <h3>3. Printify: The Budget-Friendly Powerhouse</h3>
     <p>Unlike Printful, Printify is a connector. They link you to a massive network of print providers worldwide. This competition keeps prices low. However, I've found that the quality can vary depending on which specific printer you choose. It’s a "pro" tool for those who know how to vet providers based on ratings and location.</p>
-
-    <img src="/placeholder.svg" alt="Side-by-side comparison of different t-shirt printing techniques: DTG vs Screen Print">
 
     <h3>4. RushOrderTees: When You Need It Yesterday</h3>
     <p>They live up to the name. If you have a trade show starting in 48 hours and you forgot to order shirts, this is the site to visit. They have a streamlined production process that prioritizes speed without sacrificing the fundamental integrity of the print. Their prices for small orders are high, but their speed is unrivaled.</p>

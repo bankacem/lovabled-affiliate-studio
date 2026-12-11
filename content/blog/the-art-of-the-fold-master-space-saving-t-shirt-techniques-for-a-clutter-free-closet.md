@@ -46,8 +46,6 @@ read_time: "5 min read"
 
     <p>Transitioning from the traditional "stacking" method to space-saving techniques isn't just about aesthetics. It’s about <strong>Inventory Management</strong>. When you can see every shirt you own at a single glance, you stop wearing the same three shirts at the top of the pile. In my years of consulting on home efficiency, I've found that horizontal stacking is the number one cause of "closet fatigue."</p>
 
-    <img src="/placeholder.svg" alt="A birds-eye view of a perfectly organized dresser drawer using the vertical file folding method with various colored t-shirts.">
-
     <p>What's interesting is that most people believe they lack space, when in reality, they lack a system. By changing the geometry of your fold, you can increase your storage capacity by up to 50% without buying a single new piece of furniture. Let's <a href="/blog/p-grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees" class="auto-link internal-link" title="Grails of the Pit: A Deep Dive Into the Most Valuable Vintage Band Tees">dive into</a> the mechanics of how to actually achieve this.</p>
   </section>
 
@@ -80,8 +78,7 @@ read_time: "5 min read"
       <li>Once you reach the end, grab the cuff you created in step one and tuck the entire roll inside it.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Step-by-step demonstration of the Ranger Roll technique showing the bottom cuff being tucked over the rolled shirt.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Choosing Your Folding Strategy</h2>
@@ -145,8 +142,7 @@ read_time: "5 min read"
 
     <p>To keep your drawers tidy, I recommend using <strong>drawer dividers</strong>. Even the best-folded shirts will eventually slump if the drawer isn't full. Dividers act as "bookends" for your fabric library, ensuring that when you pull out your favorite shirt, the rest of the row stays upright.</p>
 
-    <img src="/placeholder.svg" alt="Adjustable bamboo drawer dividers being used to separate rows of vertically folded t-shirts.">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>

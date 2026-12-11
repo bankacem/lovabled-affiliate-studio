@@ -4,7 +4,7 @@ slug: "p-wear-your-wit-why-sarcastic-quote-tees-are-dominating-modern-streetwear
 description: "Walk into any local coffee shop or tech hub, and you’re bound to see it: a crisp black t-shirt that says something like, \\\"I’m not arguing, I’m just explaining why I’m right.\\\" It’s a classic. But why do we, as a collective society, have such an obsession with wearing our cynicism on our sleeves—liter"
 category: "Style Guides"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/eff777bac9ddb85ca823.webp"
 image_alt: "Wear Your Wit: Why Sarcastic Quote Tees Are Dominating Modern Streetwear"
 date: "2026-07-15"
@@ -44,8 +44,6 @@ read_time: "5 min read"
     <p>Walk into any local coffee shop or tech hub, and you’re bound to see it: a crisp black t-shirt that says something like, <em>"I’m not arguing, I’m just explaining why I’m right."</em> It’s a classic. But why do we, as a collective society, have such an obsession with wearing our cynicism on our sleeves—literally?</p>
 
     <p>There is a distinct psychological "shielding" that happens with sarcastic apparel. For many, it’s a form of <strong>Enclothed Cognition</strong>—a psychological phenomenon where the clothes we wear influence our psychological processes. When you wear a shirt that mocks social awkwardness, you’re essentially taking the power away from the situation. You aren't just being awkward; you're being <em>ironic</em>. It’s a subtle but powerful distinction.</p>
-
-    <img src="/placeholder.svg" alt="Model wearing a minimalist white t-shirt with black serif font reading 'Professional Overthinker'">
 
     <p>What I've found over years of tracking design trends is that these shirts act as a low-stakes social litmus test. If someone laughs at your "I survived another meeting that should have been an email" shirt, you’ve instantly found a kindred spirit. If they look confused, well, you’ve successfully filtered out a person who probably wouldn't get your humor anyway. It's efficient social engineering at $25 a pop.</p>
   </section>
@@ -122,8 +120,7 @@ read_time: "5 min read"
 
     <p>Try pairing a "My Favorite Childhood Memory is Not Going to School" tee with a structured Italian blazer and dark selvedge denim. This creates a "balanced irony." You look like someone who understands the rules of fashion well enough to break them. Avoid the "full-slouch" look—baggy cargo shorts and a sarcastic tee—unless you’re specifically going for the '90s slacker aesthetic (which, to be fair, is making a comeback).</p>
 
-    <img src="/placeholder.svg" alt="A flat-lay image showing a sarcastic tee paired with a leather jacket, Chelsea boots, and high-quality sunglasses">
-  </section>
+    </section>
 
   <section id="market-data">
     <h2>Market Growth and Statistics</h2>

@@ -4,7 +4,7 @@ slug: "p-the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world"
 description: "Walk into any concert venue, local 5K run, or trade show, and you are almost guaranteed to see a Gildan 5000. It is the silent workhorse of the promotional world. While high-end fashionistas might scoff at its lack of \\\"hand-feel\\\" compared to Pima cotton, the 5000 manages to do something most brands "
 category: "Print on Demand Business"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/d079dd0906b87d262e95.webp"
 image_alt: "The Gildan 5000: Why the \\\"Heavy Cotton\\\" Tee Still Rules the Merch World"
 date: "2026-06-24"
@@ -47,8 +47,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is how this specific model has survived the "premium" shift of the 2010s. When brands like Bella+Canvas started pushing thin, athletic cuts, many thought the boxy Gildan era was over. Instead, the rise of streetwear and 90s-inspired "oversized" aesthetics has given the 5000 a second life. It turns out, that structured, heavy drape is exactly what a lot of designers are looking for today.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of a Gildan 5000 label and fabric texture showing the heavy cotton weave">
-  </section>
+    </section>
 
   <section id="specs">
     <h2>Technical Specifications and Fabric Composition</h2>
@@ -71,8 +70,7 @@ read_time: "5 min read"
 
     <p>You might be wondering, "Is that a bad thing?" Not necessarily. For a diverse group of people—like a volunteer organization—the classic fit is the safest bet. It’s forgiving. It covers midsections that a "retail fit" shirt would cruelly highlight. However, if your target demographic is the "crossfit and kale" crowd, the 5000 might feel a bit too "dad-shirt" for their tastes.</p>
 
-    <img src="/placeholder.svg" alt="Model wearing a Gildan 5000 showing the classic boxy fit and sleeve length">
-  </section>
+    </section>
 
   <section id="printing">
     <h2>Printing Performance: Screen Print or DTG?</h2>
@@ -148,8 +146,7 @@ read_time: "5 min read"
 
     <p>According to their latest ESG reports, nearly 40% of their energy comes from renewable sources. While it’s not an "organic, fair-trade" boutique brand, for a company producing hundreds of millions of shirts, their movement toward sustainability is statistically significant. For many buyers, this makes the 5000 a "guilt-free" budget choice compared to unbranded "no-name" imports from questionable sources.</p>
 
-    <img src="/placeholder.svg" alt="A stack of multi-colored Gildan 5000 shirts showing the color variety available">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>

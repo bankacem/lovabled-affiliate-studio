@@ -4,7 +4,7 @@ slug: "the-psychology-of-visual-environment-why-growth-mindset-posters-shirts-ac
 description: "Walk into any high-performing classroom or a Silicon Valley startup, and you’ll likely see them: bold, minimalist graphics reminding you that \\\"Failure is a Data Point\\\" or \\\"Your Brain is a Muscle.\\\" While cynics might dismiss these as mere wall filler, the cognitive science suggests something far more"
 category: "Home Decor"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/924c22ccf5654dda3631.webp"
 image_alt: "The Psychology of Visual Environment: Why Growth Mindset Posters & Shirts Actually Work"
 date: "2026-04-08"

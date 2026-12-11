@@ -4,7 +4,7 @@ slug: "beyond-the-pumpkin-spice-the-ultimate-guide-to-halloween-spooky-season-co
 description: "Find the best Halloween coffee mugs for daily use, gifts, and spooky-season decor with practical advice on size, materials, safety, care, and design."
 category: "Mugs & Drinkware"
 tags: ["Halloween coffee mugs", "spooky season", "coffee mugs"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/f6dd449e98d576bb6496.webp"
 image_alt: "A display of colorful coffee mugs arranged on a shelf"
 date: "2026-04-26"

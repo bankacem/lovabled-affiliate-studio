@@ -141,7 +141,7 @@ read_time: "6 min read"
 
     <p>DTF is a different beast. The white ink used in DTF contains titanium dioxide, which settles quickly. If you don't use your DTF printer daily or have an automated circulation system, the printhead <em>will</em> clog. I've seen $5,000 machines turned into expensive paperweights because the owner went on vacation for ten days without flushing the lines. However, the cost per print for DTF is remarkably low once you are at scale—often under $0.50 for a full-size chest print.</p>
 
-    <p><a href="/internal-link-dtf-maintenance">Read our deep dive into DTF printer maintenance schedules.</a></p>
+    <p>Read our deep dive into DTF printer maintenance schedules.</p>
   </section>
 
   <section id="choosing-method">

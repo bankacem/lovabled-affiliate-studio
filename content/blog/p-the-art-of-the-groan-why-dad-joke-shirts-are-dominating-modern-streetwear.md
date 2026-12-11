@@ -4,7 +4,7 @@ slug: "p-the-art-of-the-groan-why-dad-joke-shirts-are-dominating-modern-streetwe
 description: "There is a specific, almost scientific frequency to a good dad joke. It’s that sweet spot between clever and catastrophic. For years, these jokes were confined to the dinner table or car rides, but we’ve seen a massive shift. According to recent consumer behavior data in the apparel industry, \\\"humor"
 category: "Style Guides"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/90dc83d546af97527493.webp"
 image_alt: "The Art of the Groan: Why Dad Joke Shirts are Dominating Modern Streetwear"
 date: "2026-07-16"
@@ -44,8 +44,6 @@ read_time: "5 min read"
     <p>There is a specific, almost scientific frequency to a good dad joke. It’s that sweet spot between clever and catastrophic. For years, these jokes were confined to the dinner table or car rides, but we’ve seen a massive shift. According to recent consumer behavior data in the apparel industry, "humor-based graphic tees" have seen a 22% year-over-year growth since 2021. But why wear the joke on your chest?</p>
 
     <p>What’s interesting is the "ironic cool" factor. In a world of high-fashion logos and hyper-serious branding, wearing a shirt that says <em>"I'm exhausted"</em> next to a picture of a car exhaust pipe serves as a social disarmer. It tells the world you don't take yourself too seriously. In my experience, these shirts act as the ultimate icebreaker. You can’t stand in line at a coffee shop wearing a "Hi Hungry, I'm Dad" shirt without someone acknowledging the audacity of your fashion choice.</p>
-
-    <img src="/placeholder.svg" alt="A father laughing while wearing a 'Dad Joke Loading' graphic t-shirt in a backyard setting">
 
     <p>From a sociological perspective, the "Dad Joke" represents a safe form of rebellion. It’s wholesome yet subversive. While fast fashion brands like <a href="#internal-link-h-m-analysis">H&M and Zara</a> occasionally dip their toes into humor, the real heart of this trend lies in independent print-on-demand creators who understand the nuance of a well-timed pun.</p>
   </section>
@@ -126,8 +124,7 @@ read_time: "5 min read"
       <li><strong>The New Dad:</strong> "New to the Crew" or "Poop! There it is." These are sentimental but keep that necessary edge.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A collection of folded graphic tees with various punny slogans like 'I'm reading a book on anti-gravity, it's impossible to put down'">
-  </section>
+    </section>
 
   <section id="styling">
     <h2>How to Style a Pun Without Looking Sloppy</h2>

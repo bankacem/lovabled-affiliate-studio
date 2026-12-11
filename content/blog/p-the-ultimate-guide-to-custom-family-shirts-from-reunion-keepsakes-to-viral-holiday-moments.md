@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-custom-family-shirts-from-reunion-keepsakes-to-vi
 description: "There is something undeniably powerful about a group of people moving through a crowded terminal or a busy park wearing the same colors. It’s a visual shorthand for \\\"we belong together.\\\" In the professional apparel world, we’ve seen custom family shirts evolve from simple iron-on transfers that crac"
 category: "Gifts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/a9e3df6e2382726d3d67.webp"
 image_alt: "The Ultimate Guide to Custom Family Shirts: From Reunion Keepsakes to Viral Holiday Moments"
 date: "2026-07-11"
@@ -48,8 +48,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is how the "aesthetic" of these shirts has shifted. We are moving away from the generic "Smith Family Reunion 2024" in Comic Sans and toward minimalist typography, hand-drawn illustrations, and high-end fabric blends. If you're planning an event, you aren't just buying shirts; you're commissioning a uniform for your family's history.</p>
 
-    <img src="/placeholder.svg" alt="A multi-generational family wearing coordinated custom navy blue t-shirts at an outdoor picnic.">
-  </section>
+    </section>
 
   <section id="printing-methods">
     <h2>Printing Technology: DTG, Screen Printing, and Vinyl Explained</h2>
@@ -64,7 +63,7 @@ read_time: "5 min read"
     <h3>Sublimation</h3>
     <p>If you're looking for those "all-over" prints or high-performance moisture-wicking shirts for a family 5K run, sublimation is the answer. The ink actually turns into a gas and bonds with the polyester fibers. You can't feel the print at all—it's part of the fabric. The catch? It only works on high-polyester content (usually white or very light colors).</p>
 
-    <p><a href="/internal-link-to-printing-process-guide">Read our deep dive on printing durability here.</a></p>
+    <p>Read our deep dive on printing durability here.</p>
   </section>
 
   <section id="fabric-guide">
@@ -77,8 +76,7 @@ read_time: "5 min read"
       <li><strong>Tri-Blends:</strong> A mix of polyester, cotton, and rayon. These are the "vintage soft" shirts that everyone fights over. They have a great drape and won't shrink, though they are more expensive.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Close up of fabric textures showing the difference between standard cotton and a soft tri-blend weave.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison: Customization Methods at a Glance</h2>

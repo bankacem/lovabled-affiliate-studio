@@ -4,7 +4,7 @@ slug: "p-the-art-of-the-snark-why-funny-saying-shirts-are-dominating-modern-stre
 description: "Create funny saying shirts with practical advice on concise wording, readable typography, audience fit, visual timing, and responsible humor."
 category: "Style Guides"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/724fb2c93a8a8ad09b18.webp"
 image_alt: "The Art of the Snark: Why Funny Saying Shirts Are Dominating Modern Streetwear"
 date: "2026-07-14"
@@ -46,8 +46,7 @@ read_time: "5 min read"
     <p>When you wear a shirt with a witty quip, you aren't just getting dressed; you're performing a social filter. You are essentially signaling your sense of humor, your political leanings, or your pop-culture literacy to every passerby. According to behavioral psychologists, this is a form of "enclothed cognition"—the idea that the clothes we wear influence our own psychological processes and how others perceive our status and personality.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A man at a casual outdoor cafe wearing a minimalist black t-shirt with a white witty text design, looking relaxed and engaging in conversation.">
-    </div>
+      </div>
 
     <p>What’s interesting is how the "humor" has evolved. In the early 2000s, it was all about the "Big Box" store puns. Today, the market has shifted toward "hyper-specific" humor. The more niche the joke, the higher the social currency. If only five people in a room understand your shirt, those five people are now your "tribe." It’s a powerful way to build instant rapport in an increasingly disconnected world.</p>
   </section>
@@ -140,8 +139,7 @@ read_time: "5 min read"
     </ul>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A flat-lay photography showing a funny slogan shirt paired with a leather jacket, dark denim, and clean white sneakers.">
-    </div>
+      </div>
   </section>
 
   <section id="marketing">

@@ -48,8 +48,7 @@ read_time: "5 min read"
 
     <p>What's interesting is how the movement has shifted from niche skate shops in Manhattan to the runways of Paris. We aren't just talking about clothes anymore; we're talking about <strong>cultural currency</strong>. According to a 2023 industry report by Bain & Company, the luxury streetwear market has grown by nearly 15% annually, driven largely by Gen Z's obsession with "drop culture." To dress like a hypebeast is to signal that you are "in the know"—that you possess the resources, the timing, and the taste to acquire the unattainable.</p>
 
-    <img src="/placeholder.svg" alt="A high-angle shot of a person wearing a Supreme box logo hoodie, baggy cargo pants, and limited edition Off-White sneakers standing in an urban environment.">
-  </section>
+    </section>
 
   <section id="foundations">
     <h2>The Essential Pillars of a Hypebeast Wardrobe</h2>
@@ -71,8 +70,7 @@ read_time: "5 min read"
 
     <p>You might be wondering which pair to start with. If you're going for the classic look, the <strong>Nike Dunk Low</strong> or <strong>Jordan 1</strong> are essential. If you want to lean into the "ugly-cool" dad shoe aesthetic, the <strong>New Balance 990 series</strong> or <strong>Yeezy 700s</strong> are the way to go. What I've found is that the "heat" on your feet dictates the energy of the entire look. If the shoes are loud (like the <em>Ben & Jerry’s Chunky Dunkys</em>), keep the rest of the outfit muted.</p>
 
-    <img src="/placeholder.svg" alt="A collection of rare sneakers including Nike x Off-White, Adidas Yeezy, and New Balance collaborations arranged on a minimalist shelf.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Brand Battle: Comparing the Industry Titans</h2>
@@ -147,8 +145,7 @@ read_time: "5 min read"
 
     <p>Before you drop $500 on a pair of shoes, check the <strong>Last Sold</strong> price on multiple platforms. Use <em>Grailed</em> for used vintage pieces and <em>GOAT</em> for authenticated new kicks. What’s interesting is how "Veblen goods"—items where demand increases as the price goes up—dictate this market. The more expensive and harder to find an item is, the more the community wants it. It's irrational, yes, but it’s the engine that drives the hype.</p>
 
-    <img src="/placeholder.svg" alt="A smartphone screen showing the StockX app with price volatility graphs for a popular sneaker.">
-  </section>
+    </section>
 
   <section id="mistakes">
     <h2>Common Pitfalls: How Not to Look Like a Walking Billboard</h2>

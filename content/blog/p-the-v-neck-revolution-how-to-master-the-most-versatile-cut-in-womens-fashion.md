@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>In my years of consulting on wardrobe builds, I’ve noticed that people often overlook the "depth" of the V. A shallow V-neck offers a subtle, conservative look, while a deep plunge acts as a bold focal point. According to retail data from 2023, V-neck styles accounted for nearly 35% of all basic tee sales in the premium segment, proving their enduring popularity. What’s interesting is how this single cut can shift from "gym wear" to "gala wear" simply by changing the textile and the fit.</p>
 
-    <img src="/placeholder.svg" alt="A woman wearing a white high-quality pima cotton v-neck shirt tucked into high-waisted denim jeans with a gold pendant necklace.">
-  </section>
+    </section>
 
   <section id="casual-styling">
     <h2>Casual Comfort: Weekend V-Neck Vibes</h2>
@@ -68,8 +67,7 @@ read_time: "5 min read"
 
     <p>Here's the thing about office styling: it's all about the neckline depth. For a conservative environment, ensure the point of the V sits no lower than four inches below your collarbone. Pair a crisp black V-neck with high-waisted wide-leg trousers and a pointed-toe heel. This creates a long, lean silhouette that screams authority. Industry statistics suggest that "Business Casual" now makes up over 60% of modern office environments, and the elevated V-neck is the cornerstone of that shift.</p>
 
-    <img src="/placeholder.svg" alt="A professional woman wearing a charcoal grey silk v-neck blouse tucked into tailored navy trousers with a blazer draped over her shoulders.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>V-Neck Material & Style Comparison</h2>
@@ -137,8 +135,7 @@ read_time: "5 min read"
 
     <p>In my experience, if you want a shirt that lasts more than one season, look for <strong>Mercerized Cotton</strong>. This process increases the fabric's luster and its ability to take dye, meaning your black V-neck will actually stay black rather than turning a dusty charcoal after three washes. Sustainability is also a growing factor; organic cotton usage in basic apparel has seen a 20% year-over-year increase, reflecting a shift toward conscious consumption.</p>
 
-    <img src="/placeholder.svg" alt="Close up of different fabric textures: ribbed knit, smooth silk, and textured linen v-neck shirts.">
-  </section>
+    </section>
 
   <section id="accessorizing">
     <h2>The Art of the Necklace: Choosing the Right Jewelry</h2>

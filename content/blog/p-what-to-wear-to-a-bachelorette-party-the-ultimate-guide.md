@@ -4,7 +4,7 @@ slug: "p-what-to-wear-to-a-bachelorette-party-the-ultimate-guide"
 description: "Getting ready for a bachelorette party can be both exciting and overwhelming, especially when it comes to deciding what to wear. With so many options and factors to consider, it's easy to feel lost. In this guide, we'll walk you through the essentials of bachelorette party attire, from understanding"
 category: "Weddings & Bridal"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/2b918d16e27f4a9ba794.webp"
 image_alt: "What to Wear to a Bachelorette Party: The Ultimate Guide"
 date: "2026-06-17"

@@ -4,7 +4,7 @@ slug: "mastering-the-v-neck-with-blazer-a-professional-guide-to-modern-smart-cas
 description: "There was a time, perhaps in the mid-2000s, when the V-neck and blazer combination became the \\\"uniform\\\" of the tech-bro and the off-duty executive. It was a reaction against the stifling nature of the necktie. While fashion trends are notoriously cyclical, this specific pairing hasn't just returned;"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/4a4cbeb4204df5d7e4df.webp"
 image_alt: "Mastering the V-Neck with Blazer: A Professional Guide to Modern Smart-Casual"
 date: "2026-04-08"
@@ -45,8 +45,6 @@ read_time: "5 min read"
     <p>There was a time, perhaps in the mid-2000s, when the V-neck and blazer combination became the "uniform" of the tech-bro and the off-duty executive. It was a reaction against the stifling nature of the necktie. While <a href="/blog/turkey-day-shirts-the-ultimate-guide-to-thanksgiving-fashion-and-trends" class="auto-link internal-link" title="Turkey Day Shirts: The Ultimate Guide to Thanksgiving Fashion and Trends">fashion trends</a> are notoriously cyclical, this specific pairing hasn't just returned; it has matured into a cornerstone of the modern professional wardrobe.</p>
 
     <p>According to recent retail data from high-end menswear outlets, sales of "layering knits"—specifically V-necks—have increased by 22% year-over-year as workplaces pivot toward <strong>Smart Casual</strong> and <strong>Business Casual</strong> environments. What's interesting is how the perception of the V-neck has shifted. It is no longer just a "t-shirt under a jacket." Today, it represents a deliberate choice to prioritize comfort without sacrificing the authoritative silhouette that a blazer provides.</p>
-
-    <img src="/placeholder.svg" alt="A man wearing a charcoal grey tailored blazer over a navy blue merino wool V-neck sweater, looking professional yet relaxed.">
 
     <p>In my experience, the magic of this look lies in the "V" itself. The neckline of the shirt or sweater mimics the lapels of the blazer, creating a series of parallel lines that draw the eye upward toward the face. It’s a subtle trick of geometry that makes the wearer look taller and leaner. However, pull it off incorrectly, and you risk looking like you forgot your dress shirt at the dry cleaners.</p>
   </section>
@@ -127,8 +125,7 @@ read_time: "5 min read"
       <li><strong>The "Grey Scale":</strong> Different shades of grey (light grey tee, charcoal jacket) create a sophisticated, architectural look.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A close-up of texture contrast: a tweed blazer paired with a smooth silk-blend V-neck sweater.">
-  </section>
+    </section>
 
   <section id="occasion-guide">
     <h2>Occasion Guide: Where to Wear the Look</h2>

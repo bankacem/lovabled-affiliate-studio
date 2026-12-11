@@ -4,7 +4,7 @@ slug: "p-zero-capital-high-style-how-to-start-a-t-shirt-business-with-no-money-i
 description: "Let’s cut through the fluff right away. Most business \\\"gurus\\\" tell you that starting a business is free, but they usually forget to mention the cost of your time. When we talk about starting a t-shirt business with no money, we are specifically talking about zero financial capital. You won’t be buyi"
 category: "Phone Cases & Accessories"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/946c933ea16cdb11734f.webp"
 image_alt: "Zero Capital, High Style: How to Start a T-Shirt Business with No Money in 2026"
 date: "2026-05-06"

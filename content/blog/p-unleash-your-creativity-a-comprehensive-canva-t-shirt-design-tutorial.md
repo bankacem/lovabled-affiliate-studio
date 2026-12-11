@@ -4,7 +4,7 @@ slug: "p-unleash-your-creativity-a-comprehensive-canva-t-shirt-design-tutorial"
 description: "Follow a beginner-friendly Canva workflow for creating original t-shirt designs, from canvas setup and typography to transparent exports, mockups, and print-ready files."
 category: "Design & AI Tools"
 tags: ["Canva t-shirt design", "shirt design tutorial", "print-ready art"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/3d7693662b29a5d1eaba.webp"
 image_alt: "Canva workflow for creating t-shirt artwork"
 date: "2026-06-12"

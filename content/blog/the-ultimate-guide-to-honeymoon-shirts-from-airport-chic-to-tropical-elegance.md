@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What's interesting is how honeymoon fashion has shifted. In the early 2000s, it was all about matching tracksuits. Today, the trend leans toward "Quiet Luxury" mixed with personalized touchpoints. Whether you are heading to the Maldives or a cozy cabin in the Dolomites, your shirts serve as the foundation of your travel aesthetic. You want to look back at these photos in twenty years without cringing at a poorly chosen graphic tee.</p>
 
-    <img src="/placeholder.svg" alt="Newlywed couple walking on a beach wearing matching white linen button-down shirts">
-
     <p>In my experience, the biggest mistake couples make is over-packing trendy items that only work for one specific photo op. A truly great honeymoon shirt should be a workhorse. It needs to handle the humidity of a tropical climate while still looking sharp enough for a sunset cocktail. According to a 2023 travel survey, nearly 65% of vacationers feel more confident when wearing clothes specifically purchased for their trip. That confidence is exactly what you need when navigating a foreign city or lounging poolside.</p>
   </section>
 
@@ -63,8 +61,7 @@ read_time: "5 min read"
     <h3>3. The "<a href="/blog/the-ultimate-guide-to-just-married-shirts-how-to-celebrate-your-new-status-in-style" class="auto-link internal-link" title="The Ultimate Guide to Just Married Shirts: How to Celebrate Your New Status in Style">Just Married</a>" Graphic Tee</h3>
     <p>These are perfect for the airport. Why? Because flight attendants and hotel staff are suckers for romance. While it's never guaranteed, wearing a subtle "Wifey," "Hubby," or "Est. 2026" shirt often leads to a cheeky glass of champagne on the house or a room upgrade. Keep the font clean and the material soft—premium combed cotton is your friend here.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a custom embroidered shirt cuff with wedding date in minimalist font">
-  </section>
+    </section>
 
   <section id="materials">
     <h2>Fabric Science: Why Material Choice is Everything</h2>
@@ -138,8 +135,6 @@ read_time: "5 min read"
     <p>Custom honeymoon shirts are a massive industry on platforms like Etsy, but there is a fine line between "cute" and "cluttered." If you’re going the custom route, consider the "Minimalist Approach." Instead of a giant screen-print on the back, why not try small embroidery on the pocket? A subtle "The Millers" or your wedding date in a tonal thread looks significantly more expensive than a neon-colored graphic.</p>
 
     <p>Another trend gaining traction is "Matching, Not Identical." Rather than wearing the exact same shirt, choose a shared color palette. For example, he wears a navy linen shirt with white stripes, and she wears a white linen shirt with navy embroidery. It creates a cohesive look for photos <a href="/blog/p-the-v-neck-dilemma-how-men-with-large-chests-can-master-the-cut-without-looking-sloppy" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> like a synchronized dance troupe.</p>
-
-    <img src="/placeholder.svg" alt="Two honeymoon shirts hanging together, one saying 'Always' and the other 'Forever' in elegant script">
 
     <p>Internal linking: For more ideas on how to style these for your trip, check out our guide on <a href="/packing-essentials">Packing Essentials for Couples</a>.</p>
   </section>

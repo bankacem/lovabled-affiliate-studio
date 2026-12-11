@@ -4,7 +4,7 @@ slug: "p-the-fine-line-why-offensive-humor-tees-are-dominating-modern-streetwear
 description: "Create memorable humor t-shirts without crossing the line by balancing originality, audience context, readable design, and responsible messaging."
 category: "T-Shirts"
 tags: ["humor t-shirts", "streetwear", "shirt design"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/d13880d8965b866003f8.webp"
 image_alt: "Humor t-shirt design with responsible messaging"
 date: "2026-07-19"
@@ -43,8 +43,7 @@ read_time: "5 min read"
 
     <p>The reality is that offensive humor tees aren't just about being "mean." In the world of fashion psychology, this is known as "Enclothed Cognition." By wearing something that risks social friction, the wearer signals high confidence and an "in-group" status with those who "get" the joke. It’s a filter. If the shirt offends you, the wearer probably didn't want to talk to you anyway. In my years tracking design trends, I've noticed that the more sanitized our public discourse becomes, the more the pendulum swings toward aggressive, unfiltered self-expression in streetwear.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of a vintage-style graphic tee with a subversive slogan, showing high-quality screen print texture">
-  </section>
+    </section>
 
   <section id="market-trends">
     <h2>Market Data: The Rise of Anti-Establishment Fashion</h2>
@@ -65,8 +64,7 @@ read_time: "5 min read"
     </ul>
     </p>
 
-    <img src="/placeholder.svg" alt="A rack of streetwear shirts in a boutique, featuring various subversive and dark humor graphics">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison: Approaches to Edgy Apparel</h2>

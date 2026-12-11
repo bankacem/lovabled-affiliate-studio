@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>Historically, the V-neck was designed as an undershirt. The goal was to hide the collar of the undershirt when the top button of a dress shirt was undone. Fast forward to today, and it has evolved into a standalone staple. However, the rise of "fast fashion" has led to a wild variance in what manufacturers consider a standard depth. You might buy three medium shirts from three different brands and end up with three entirely different levels of sternum exposure.</p>
 
-    <img src="/placeholder.svg" alt="Illustration showing different V-neck depths from shallow to deep on a male torso">
-  </section>
+    </section>
 
   <section id="golden-rule">
     <h2>The Golden Rule of Depth</h2>
@@ -128,8 +127,7 @@ read_time: "5 min read"
       <li><strong>Summer Holidays:</strong> Linen V-necks often run deeper because the fabric is meant to drape. A 3.5-inch drop is acceptable here, as the context is leisure.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Comparison of a man in a professional blazer with a shallow V-neck vs a casual setting with a slightly deeper V-neck">
-  </section>
+    </section>
 
   <section id="layering">
     <h2>The Art of Layering: When the V-Neck is the Understudy</h2>

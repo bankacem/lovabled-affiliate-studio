@@ -44,8 +44,7 @@ read_time: "5 min read"
 
     <p>What's interesting is that the most appreciated gifts often fall into two categories: things that solve a workplace problem and things that help them forget about work entirely. You might be wondering if a simple gift card is too "easy." In my experience, a $25 Starbucks card or a DoorDash credit is often preferred over a decorative knick-knack that will just collect dust on a shelf. Why? Because it fuels them through a double shift or provides a meal they didn't have to cook after 13 hours on their feet.</p>
 
-    <img src="/placeholder.svg" alt="A close-up of a nurse's station with a handwritten thank you note and a high-quality insulated tumbler.">
-  </section>
+    </section>
 
   <section id="practical-essentials">
     <h2>Practical Essentials: Tools for the 12-Hour Shift</h2>
@@ -68,8 +67,7 @@ read_time: "5 min read"
       <li><strong>Subscription Services:</strong> Think beyond physical goods. A subscription to a meditation app like Calm or Headspace can help a nurse decompress after a particularly traumatic shift.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A relaxation gift basket featuring lavender candles, premium hand cream, and a plush eye mask.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Top Gift Categories</h2>

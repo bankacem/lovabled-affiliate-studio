@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is that this discrepancy isn't just a mistake; it’s often a result of "vanity sizing" or specific brand "blocks" (the baseline patterns used for manufacturing). If you want to stop the endless cycle of returns and the disappointment of a poorly fitting collar, you have to master the art of the tape measure. It sounds tedious, but once you have your numbers, you become a much more powerful consumer.</p>
 
-    <img src="/placeholder.svg" alt="A person measuring a t-shirt laid flat on a wooden table with a yellow measuring tape.">
-  </section>
+    </section>
 
   <section id="tools">
     <h2>The Essential Toolkit for Accurate Measurements</h2>
@@ -76,8 +75,7 @@ read_time: "5 min read"
     <h3>3. Torso Length</h3>
     <p>Start the tape at the highest point of your shoulder (where the neck seam would be) and let it drop straight down to where you want the shirt to end. For a standard fit, this is usually mid-fly on your jeans. If you're tall, this "HPS" (High Point Shoulder) measurement is the difference between a shirt that stays tucked and one that turns into a crop top the moment you reach for something on a high shelf.</p>
 
-    <img src="/placeholder.svg" alt="Diagram showing exactly where to place the measuring tape for chest, shoulder, and length measurements.">
-  </section>
+    </section>
 
   <section id="garment-method">
     <h2>The Flat-Lay Method: Measuring Your Best-Fitting Shirt</h2>

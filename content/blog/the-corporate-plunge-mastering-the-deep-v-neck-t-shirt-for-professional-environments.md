@@ -4,7 +4,7 @@ slug: "the-corporate-plunge-mastering-the-deep-v-neck-t-shirt-for-professional-e
 description: "There was a time, not too long ago, when wearing a t-shirt to the office was considered a radical act of rebellion. If you weren't a Silicon Valley wunderkind, a suit and tie (or a formal blouse) were the non-negotiable uniform. Fast forward to the post-pandemic era, and the \\\"Business Casual\\\" landsc"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/2e01c07fbfe6746780f9.webp"
 image_alt: "The Corporate Plunge: Mastering the Deep V-Neck T-Shirt for Professional Environments"
 date: "2026-02-13"

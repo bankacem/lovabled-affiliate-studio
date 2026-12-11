@@ -45,8 +45,7 @@ read_time: "5 min read"
 
     <p>Beyond the sentiment, there's the practical side. Logistics during a wedding weekend are chaotic. Having your bridal party in distinctive shirts during the rehearsal or the morning-of setup allows the wedding planner or venue staff to identify the "inner circle" instantly. Statistics from the promotional products industry suggest that 85% of people remember the advertiser that gave them a shirt, but in a wedding context, that "advertiser" is the couple. It’s a tangible memory of a high-stress, high-joy event.</p>
 
-    <img src="/placeholder.svg" alt="A group of bridesmaids wearing matching silk-screened t-shirts during a champagne toast">
-  </section>
+    </section>
 
   <section id="choosing-the-right-fabric">
     <h2>Fabric and Fit: Avoiding the 'Cardboard' Tee</h2>
@@ -86,8 +85,7 @@ read_time: "5 min read"
     <h3>Heat Transfer Vinyl (HTV)</h3>
     <p>This is common for many Etsy sellers using Cricut machines. It involves cutting the design out of a sheet of vinyl and pressing it onto the shirt with heat. It allows for those shiny, metallic, or glitter finishes that ink can't replicate. The risk here is "peeling." If not applied with the correct pressure and temperature, the letters may start to lift after a few trips through the dryer.</p>
 
-    <img src="/placeholder.svg" alt="Close-up comparison of screen printed ink vs. heat transfer vinyl texture">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: <a href="/blog/p-the-definitive-guide-to-the-best-t-shirt-brands-of-2026-fabric-fit-and-longevity" class="auto-link internal-link" title="The Definitive Guide to the Best T-Shirt Brands of 2026: Fabric, Fit, and Longevity">Best T-Shirt Brands</a> for Wedding Groups</h2>

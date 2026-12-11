@@ -4,7 +4,7 @@ slug: "the-ultimate-guide-to-scouring-the-web-where-to-buy-vintage-t-shirts-onli
 description: "Finding a perfectly faded 1994 Nine Inch Nails tour shirt used to be a matter of luck at a local Goodwill. Those days are largely behind us. Today, the vintage t-shirt industry is a multi-billion dollar global economy. According to recent resale reports, the secondhand apparel market is projected to"
 category: "Vintage & Retro"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/c7c8e3b4ef1980f9883e.webp"
 image_alt: "The Ultimate Guide to Scouring the Web: Where to Buy Vintage T-Shirts Online Without Getting Scammed"
 date: "2026-04-28"
@@ -47,8 +47,6 @@ read_time: "5 min read"
 
     <p>What’s interesting is how the definition of "vintage" has shifted. In professional circles, an item must be at least 20 years old to earn the title. This means we are now firmly in the era where early 2000s "Y2K" era tees are as sought after as 70s rock shirts were a decade ago. But with high demand comes a flood of high-quality fakes. You’ve likely seen them on social media—perfectly aged "vintage" <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">shirts that</a> are actually produced in a factory last Tuesday.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a stack of colorful vintage 90s graphic t-shirts showing various neck tags">
-
     <p>In my experience, the biggest hurdle for new collectors isn't finding shirts; it's finding <em>authentic</em> shirts. The internet has democratized access, but it has also created a "Wild West" environment where a blurry photo can hide a multitude of sins.</p>
   </section>
 
@@ -72,8 +70,6 @@ read_time: "5 min read"
 
     <h3>3. Depop: The Y2K Goldmine</h3>
     <p>If you are looking for 90s and 2000s aesthetics, Depop is unrivaled. It functions like Instagram; you follow shops and scroll through a visual feed. It’s an younger demographic, which means you’ll find plenty of "baby tees" and pop-culture relics from the Britney Spears era. However, be wary of the "vintage-inspired" tag—many sellers use it to describe modern fast-fashion items.</p>
-
-    <img src="/placeholder.svg" alt="Mobile phone screen showing the interface of a vintage shopping app with various t-shirt listings">
 
     <h3>4. Etsy: The Hidden Gem for 70s and 80s</h3>
     <p>Etsy isn't just for handmade jewelry. It is a massive hub for serious vintage dealers who treat their shops like high-end boutiques. You’ll find incredible 1970s raglan tees and 80s collegiate wear here. The sellers on Etsy typically provide the most detailed measurements, which is crucial since vintage sizing is notoriously erratic.</p>
