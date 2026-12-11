@@ -10,7 +10,7 @@ tags:
   - "print on demand"
   - "t-shirt printing"
 author: "Emma Carter"
-image: "/blog-images/63db68a8420826960313.webp"
+image: "/blog-images/dtf-gang-sheets-guide.webp"
 image_alt: "The Ultimate Guide to DTF Gang Sheets: Maximizing ROI in Custom Apparel"
 date: "2026-06-19"
 updated: "2026-12-11"
