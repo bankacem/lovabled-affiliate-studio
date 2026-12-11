@@ -1,7 +1,7 @@
 ---
 title: "What to Wear With a Graphic T-Shirt: Outfit Ideas for Men & Women"
 slug: "the-art-of-the-statement-master-what-to-wear-with-a-printed-shirt"
-description: "Walking into a room wearing a printed shirt is a definitive power move, but it requires a level of finesse that many men find daunting. Whether it’s a bold Hawaiian floral, a sophisticated micro-dot, or a classic vertical stripe, the printed shirt serves as the \\\"hero piece\\\" of your ensemble. The gol"
+description: "Walking into a room wearing a printed shirt is a definitive power move, but it requires a level of finesse that many men find daunting."
 category: "Phone Cases & Accessories"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Statement: Master What to <a href="/blog/mastering-the-plunge-the-best-necklaces-to-wear-with-a-deep-v-neck-top" class="auto-link internal-link" title="Mastering the Plunge: The Best Necklaces to Wear With a Deep V-Neck Top">Wear With</a> a Printed Shirt</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

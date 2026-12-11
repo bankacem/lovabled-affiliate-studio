@@ -1,7 +1,7 @@
 ---
 title: "How to Shrink a Vintage T-Shirt Without Ruining It (Safe Methods)"
 slug: "p-the-art-of-the-perfect-fit-how-to-shrink-a-vintage-t-shirt-without-ruining-it"
-description: "Finding a grail-status 1994 Nine Inch Nails tour shirt only to realize it fits like a nightgown is a heart-wrenching experience. But before you crank the water heater to its maximum setting, you need to understand what you're actually holding. Not all vintage shirts are created equal."
+description: "Finding a grail-status 1994 Nine Inch Nails tour shirt only to realize it fits like a nightgown is a heart-wrenching experience."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Perfect Fit: How to Shrink a Vintage T-Shirt Without Ruining It</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

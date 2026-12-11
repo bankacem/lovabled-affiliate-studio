@@ -1,7 +1,7 @@
 ---
 title: "Funny Dad Shirts from Daughters: Best Designs & Gift Ideas 2026"
 slug: "p-the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move"
-description: "There is a specific brand of courage required to walk into a grocery store wearing a t-shirt that says, \\\"I'm not sleeping, I'm just inspecting the insides of my eyelids.\\\" That courage is fueled by a father’s innate desire to be the funniest person in the room—even if he’s the only one laughing. When"
+description: "There is a specific brand of courage required to walk into a grocery store wearing a t-shirt that says, \\\"I'm not sleeping, I'm just inspecting the."
 category: "Gifts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

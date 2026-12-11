@@ -1,7 +1,7 @@
 ---
 title: "The Comfort Colors 1717 Deep Dive: Why This Heavyweight Tee Rules the Custom Apparel World"
 slug: "p-the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world"
-description: "Walk into any high-end boutique, a college Greek life event, or a trendy brewery, and you are almost guaranteed to spot the distinct, muted tones of the Comfort Colors 1717. It’s a bit of a phenomenon in the garment world. While most promotional t-shirts are treated as disposable commodities, the 17"
+description: "Walk into any high-end boutique, a college Greek life event, or a trendy brewery, and you are almost guaranteed to spot the distinct, muted tones of the."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Comfort Colors 1717 Deep Dive: Why This Heavyweight Tee Rules the Custom Apparel World</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

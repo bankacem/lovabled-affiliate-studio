@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the Art: How to Layer a <a href="/blog/the-modern-gentlemans-guide-to-v-neck-sweater-outfits-from-office-power-moves-to-weekend-ease" class="auto-link internal-link" title="The Modern Gentleman's Guide to V-Neck Sweater Outfits: From Office Power Moves to Weekend Ease">V-Neck Sweater</a> Over a Collared Shirt for Women</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

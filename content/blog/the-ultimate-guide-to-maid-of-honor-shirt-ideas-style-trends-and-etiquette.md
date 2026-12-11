@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Maid of Honor Shirt Ideas: Style, Trends, and Etiquette"
 slug: "the-ultimate-guide-to-maid-of-honor-shirt-ideas-style-trends-and-etiquette"
-description: "Being chosen as the Maid of Honor is a massive vote of confidence. It’s a role that bridges the gap between \\\"best friend\\\" and \\\"unpaid event coordinator.\\\" While the focus is rightfully on the bride, the apparel the bridal party wears during the bachelorette party, the bridal shower, or the morning of"
+description: "Being chosen as the Maid of Honor is a massive vote of confidence. It’s a role that bridges the gap between \\\"best friend\\\" and \\\"unpaid event."
 category: "Weddings & Bridal"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Maid of Honor <a href="/blog/p-mothers-day-shirt-ideas-2026-the-ultimate-guide-to-trends-tech-and-timeless-gifts" class="auto-link internal-link" title="Mother’s Day Shirt Ideas 2026: The Ultimate Guide to Trends, Tech, and Timeless Gifts">Shirt Ideas</a>: Style, Trends, and Etiquette</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

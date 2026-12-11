@@ -1,7 +1,7 @@
 ---
 title: "How to Style Vintage T-Shirts: Outfit Ideas for Men and Women"
 slug: "p-the-art-of-the-archive-a-masterclass-in-styling-vintage-t-shirts"
-description: "There is a specific kind of magic found in the thin, slightly cracked graphic of a 1994 concert tee or the perfectly faded heather gray of an 80s collegiate shirt. Unlike modern \\\"distressed\\\" fast fashion, true vintage carries a tangible history. But here is the challenge: without the right approach,"
+description: "There is a specific kind of magic found in the thin, slightly cracked graphic of a 1994 concert tee or the perfectly faded heather gray of an 80s."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Archive: A Masterclass in Styling Vintage T-Shirts</h1>
-
   <p>There is a specific kind of magic found in the thin, slightly cracked graphic of a 1994 concert tee or the perfectly faded heather gray of an 80s collegiate shirt. Unlike modern "distressed" fast fashion, true vintage carries a tangible history. But here is the challenge: without the right approach, wearing a 30-year-old shirt can easily look like you’ve simply given up on laundry day or are heading to a basement band practice.</p>
 
   <div class="toc">

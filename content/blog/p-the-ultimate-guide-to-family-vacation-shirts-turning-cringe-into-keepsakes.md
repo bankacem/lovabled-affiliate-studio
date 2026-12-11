@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Family Vacation Shirts: Turning Cringe into Keepsakes"
 slug: "p-the-ultimate-guide-to-family-vacation-shirts-turning-cringe-into-keepsakes"
-description: "We’ve all seen them: the sea of matching neon green shirts at Disney World or the \\\"Smith Family Cruise 2024\\\" tees at the airport. At first glance, you might roll your eyes. But after coordinating logistics for a multi-generational group of twelve, I’ve realized these shirts aren't just about the 'Gr"
+description: "We’ve all seen them: the sea of matching neon green shirts at Disney World or the \\\"Smith Family Cruise 2024\\\" tees at the airport."
 category: "Gifts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Family Vacation Shirts: Turning Cringe into Keepsakes</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "Custom Team Sports Shirts: How to Design & Order in Bulk"
 slug: "performance-and-identity-the-professional-guide-to-custom-team-shirts-for-sports"
-description: "Step onto any field, court, or pitch, and the first thing you notice isn't the skill level—it's the visual presence. There is a deep-seated psychological shift that occurs when an athlete pulls on a custom team shirt. It isn't merely about aesthetics; it's about the transition from individual to uni"
+description: "Step onto any field, court, or pitch, and the first thing you notice isn't the skill level—it's the visual presence."
 category: "Print on Demand Business"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Performance and Identity: The <a href="/blog/p-how-to-design-a-t-shirt-from-scratch-a-professional-guide-to-wearable-art" class="auto-link internal-link" title="How to Design a T-Shirt From Scratch: A Professional Guide to Wearable Art">Professional Guide</a> to Custom Team Shirts for Sports</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

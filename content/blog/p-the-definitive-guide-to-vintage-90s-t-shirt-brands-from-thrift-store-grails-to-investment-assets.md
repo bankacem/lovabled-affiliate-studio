@@ -1,7 +1,7 @@
 ---
 title: "The Definitive Guide to Vintage 90s T-Shirt Brands: From Thrift Store Grails to Investment Assets"
 slug: "p-the-definitive-guide-to-vintage-90s-t-shirt-brands-from-thrift-store-grails-to-investment-assets"
-description: "Walk into any high-end boutique in SoHo or Silver Lake today, and you’ll likely see a faded, cracked Nirvana tee behind glass with a price tag exceeding $1,000. It seems absurd to the uninitiated, but for the seasoned collector, the 1990s represented a \\\"perfect storm\\\" in textile manufacturing. This "
+description: "Walk into any high-end boutique in SoHo or Silver Lake today, and you’ll likely see a faded, cracked Nirvana tee behind glass with a price tag exceeding."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Definitive Guide to Vintage 90s T-Shirt Brands: From Thrift Store Grails to Investment Assets</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

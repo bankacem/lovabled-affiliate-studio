@@ -1,7 +1,7 @@
 ---
 title: "The Foundation of Style: Why the Classic White V-Neck Is Your Wardrobe’s MVP"
 slug: "the-foundation-of-style-why-the-classic-white-v-neck-is-your-wardrobes-mvp"
-description: "Let’s be honest: the fashion industry spends billions of dollars trying to convince us that we need the \\\"next big thing.\\\" But if you peek into the closets of the world’s most effortlessly stylish people, you won’t find a mountain of fast-fashion trends. You’ll find high-quality basics. At the absolu"
+description: "Let’s be honest: the fashion industry spends billions of dollars trying to convince us that we need the \\\"next big thing.\\\" But if you peek into the."
 category: "Style Guides"
 tags: []
 author: " Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Foundation of Style: Why the Classic <a href="/blog/p-the-art-of-invisibility-what-to-wear-under-a-sheer-white-v-neck-top" class="auto-link internal-link" title="The Art of Invisibility: What to Wear Under a Sheer White V-Neck Top">White V-Neck</a> Is <a href="/blog/p-manifestation-journal-cover-design-shirts-why-your-wardrobe-is-the-new-vision-board" class="auto-link internal-link" title="Manifestation Journal Cover Design Shirts: Why Your Wardrobe is the New Vision Board">Your Wardrobe</a>’s MVP</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

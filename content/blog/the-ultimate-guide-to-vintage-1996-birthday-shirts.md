@@ -13,8 +13,6 @@ status: "published"
 scheduled_at: ""
 read_time: "5 min read"
 ---
-<h1>Why Being Born in 1996 is a <a href="/blog/we-ride-at-dawn-funny-frog-and-goose-chaotic-meme-retro-shir" class="auto-link internal-link" title="We Ride at Dawn Funny Frog and Goose - Chaotic Meme Retro Shirt: The Ultimate Fashion Statement for Meme Lovers">Fashion Statement</a></h1>
-
 <p>In the world of custom apparel, nothing hits quite like the year you were born. A <strong>vintage 1996 birthday shirt</strong> isn't just clothing; it's a badge of honor.</p>
 
 <h2>Our Quality Promise</h2>

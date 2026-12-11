@@ -1,7 +1,7 @@
 ---
 title: "Worn-Out Vintage Band T-Shirts: Why They're Worth It & Where to Find Them"
 slug: "the-art-of-the-fade-why-worn-out-vintage-band-t-shirts-are-the-ultimate-style-flex"
-description: "There is a specific kind of magic in a shirt that looks like it barely survived a 1987 Metallica mosh pit. Walk into any high-end boutique in Soho or West Hollywood, and you’ll see brand-new shirts intentionally riddled with holes and faded to a charcoal grey, retailing for North of $200. It seems c"
+description: "There is a specific kind of magic in a shirt that looks like it barely survived a 1987 Metallica mosh pit."
 category: "Vintage & Retro"
 tags: []
 author: " Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Fade: Why Worn-Out <a href="/blog/the-definitive-guide-to-sourcing-authentic-vintage-band-tees-for-the-ultimate-grunge-aesthetic" class="auto-link internal-link" title="The Definitive Guide to Sourcing Authentic Vintage Band Tees for the Ultimate Grunge Aesthetic">Vintage Band</a> T-Shirts Are the <a href="/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026" class="auto-link internal-link" title="The Ultimate Style Guide: 10 Fresh Ways to Wear Graphic Tees in 2026">Ultimate Style</a> Flex</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

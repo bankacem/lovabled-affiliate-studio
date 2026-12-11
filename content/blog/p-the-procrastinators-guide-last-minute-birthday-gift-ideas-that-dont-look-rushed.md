@@ -1,7 +1,7 @@
 ---
 title: "The Procrastinator’s Guide: Last-Minute Birthday Gift Ideas That Don’t Look Rushed"
 slug: "p-the-procrastinators-guide-last-minute-birthday-gift-ideas-that-dont-look-rushed"
-description: "We have all been there. You wake up, check your calendar, and realize with a jolt of adrenaline that it is your best friend’s or sibling’s birthday. Panic sets in. According to a study by Criteo, nearly 20% of shoppers buy gifts just 24 to 48 hours before an event. You are not alone, but the goal he"
+description: "We have all been there. You wake up, check your calendar, and realize with a jolt of adrenaline that it is your best friend’s or sibling’s birthday."
 category: "Birthdays & Parties"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Procrastinator’s Guide: Last-Minute Birthday Gift Ideas That Don’t Look Rushed</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

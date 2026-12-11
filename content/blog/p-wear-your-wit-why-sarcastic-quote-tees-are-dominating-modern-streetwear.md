@@ -1,7 +1,7 @@
 ---
 title: "Wear Your Wit: Why Sarcastic Quote Tees Are Dominating Modern Streetwear"
 slug: "p-wear-your-wit-why-sarcastic-quote-tees-are-dominating-modern-streetwear"
-description: "Walk into any local coffee shop or tech hub, and you’re bound to see it: a crisp black t-shirt that says something like, \\\"I’m not arguing, I’m just explaining why I’m right.\\\" It’s a classic. But why do we, as a collective society, have such an obsession with wearing our cynicism on our sleeves—liter"
+description: "Walk into any local coffee shop or tech hub, and you’re bound to see it: a crisp black t-shirt that says something like, \\\"I’m not arguing, I’m just."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Wear Your Wit: Why Sarcastic Quote Tees Are Dominating Modern Streetwear</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

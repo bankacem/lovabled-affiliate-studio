@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Tucking: When to Let Your T-Shirt Fly and When to Reel It In"
 slug: "the-ultimate-guide-to-tucking-when-to-let-your-t-shirt-fly-and-when-to-reel-it-in"
-description: "Style is rarely about the clothes themselves and almost always about the message they send. For decades, the tucked-in t-shirt was the hallmark of the \\\"nerd\\\" or the \\\"dad at a barbecue.\\\" It felt rigid, forced, and frankly, a bit dated. But look at any high-end menswear lookbook today, and you’ll see "
+description: "Style is rarely about the clothes themselves and almost always about the message they send. For decades, the tucked-in t-shirt was the hallmark of the."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Tucking: When to Let Your T-Shirt Fly and When to Reel It In</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Storing Vintage T-Shirts: Preserving Textile History"
 slug: "p-the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history"
-description: "Owning a 1980s Screen Stars single-stitch tee isn't just a fashion statement; it’s a custodial responsibility. Most people don't realize that cotton, while durable, is a cellulose fiber that remains \\\"alive\\\" in a chemical sense. Over time, factors like UV radiation, oxidation, and acidic breakdown tu"
+description: "Owning a 1980s Screen Stars single-stitch tee isn't just a fashion statement; it’s a custodial responsibility."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Storing Vintage T-Shirts: Preserving Textile History</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

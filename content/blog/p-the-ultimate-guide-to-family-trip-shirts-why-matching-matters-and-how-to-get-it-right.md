@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Family Trip Shirts: Why Matching Matters (and How to Get It Right)"
 slug: "p-the-ultimate-guide-to-family-trip-shirts-why-matching-matters-and-how-to-get-it-right"
-description: "Walking through a crowded terminal at Orlando International or navigating the bustle of a cruise ship terminal, you’ve likely seen them: the \\\"Smith Family Vacation 2024\\\" crew. To some, it’s a bit of kitsch. To those of us who have managed a group of twelve spanning three generations, it is a tactica"
+description: "Walking through a crowded terminal at Orlando International or navigating the bustle of a cruise ship terminal, you’ve likely seen them: the \\\"Smith."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Family Trip Shirts: Why Matching Matters (and How to Get It Right)</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

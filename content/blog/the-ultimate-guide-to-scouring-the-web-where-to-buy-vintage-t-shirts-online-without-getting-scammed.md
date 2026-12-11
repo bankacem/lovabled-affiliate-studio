@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Scouring the Web: Where to Buy Vintage T-Shirts Online Without Getting Scammed"
 slug: "the-ultimate-guide-to-scouring-the-web-where-to-buy-vintage-t-shirts-online-without-getting-scammed"
-description: "Finding a perfectly faded 1994 Nine Inch Nails tour shirt used to be a matter of luck at a local Goodwill. Those days are largely behind us. Today, the vintage t-shirt industry is a multi-billion dollar global economy. According to recent resale reports, the secondhand apparel market is projected to"
+description: "Finding a perfectly faded 1994 Nine Inch Nails tour shirt used to be a matter of luck at a local Goodwill. Those days are largely behind us."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Scouring the Web: Where to Buy <a href="/blog/p-the-art-of-the-archive-a-masterclass-in-styling-vintage-t-shirts" class="auto-link internal-link" title="The Art of the Archive: A Masterclass in Styling Vintage T-Shirts">Vintage T-Shirts</a> Online Without Getting Scammed</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

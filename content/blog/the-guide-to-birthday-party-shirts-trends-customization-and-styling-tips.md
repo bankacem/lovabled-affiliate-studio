@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Birthday Party Shirts: Trends, Customization, and Styling Tips"
 slug: "the-guide-to-birthday-party-shirts-trends-customization-and-styling-tips"
-description: "In the age of social media and highly curated events, the humble birthday party shirt has evolved from a simple novelty item into a central element of the celebration experience. Whether it’s a toddler’s first birthday or a grandfather’s 80th, custom apparel serves as a visual anchor for the event."
+description: "In the age of social media and highly curated events, the humble birthday party shirt has evolved from a simple novelty item into a central element of the."
 category: "Birthdays & Parties"
 tags: []
 author: "Writer"

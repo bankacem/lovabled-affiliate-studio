@@ -1,7 +1,7 @@
 ---
 title: "Cheap Custom T-Shirts No Minimum: How to Compare Real Cost, Quality, and Delivery"
 slug: "p-cheap-custom-t-shirts-no-minimum-a-comprehensive-guide"
-description: "Looking for cheap custom t-shirts with no minimum? Compare one-shirt printing, blank quality, DTG, DTF, screen printing, shipping, proofing, and total delivered cost before ordering."
+description: "Looking for cheap custom t-shirts with no minimum? Compare one-shirt printing, blank quality, DTG, DTF, screen printing, shipping, proofing, and total."
 category: "T-Shirts"
 tags: ["cheap custom t-shirts", "no minimum t-shirts", "custom shirt printing"]
 author: "Jordan Ellis"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "10 min read"
 ---
 <article>
-<h1>Cheap Custom T-Shirts With No Minimum: How to Compare the Real Cost</h1>
-
 <div class="toc">
   <h2>In this guide</h2>
   <ul>

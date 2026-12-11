@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Free AI T-Shirt Design Generators: From Prompt to Print"
 slug: "p-the-ultimate-guide-to-free-ai-t-shirt-design-generators-from-prompt-to-print"
-description: "Ten years ago, starting a t-shirt brand required either a degree in Graphic Design or a significant budget to hire a freelancer. You’d spend weeks iterating on a single concept, dealing with back-and-forth emails and revisions. Today, the landscape has shifted dramatically. With the emergence of gen"
+description: "Ten years ago, starting a t-shirt brand required either a degree in Graphic Design or a significant budget to hire a freelancer."
 category: "Design & AI Tools"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Free AI T-Shirt Design Generators: From Prompt to Print</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

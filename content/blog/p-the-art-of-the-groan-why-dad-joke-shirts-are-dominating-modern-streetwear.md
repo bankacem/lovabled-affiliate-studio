@@ -1,7 +1,7 @@
 ---
 title: "The Art of the Groan: Why Dad Joke Shirts are Dominating Modern Streetwear"
 slug: "p-the-art-of-the-groan-why-dad-joke-shirts-are-dominating-modern-streetwear"
-description: "There is a specific, almost scientific frequency to a good dad joke. It’s that sweet spot between clever and catastrophic. For years, these jokes were confined to the dinner table or car rides, but we’ve seen a massive shift. According to recent consumer behavior data in the apparel industry, \\\"humor"
+description: "There is a specific, almost scientific frequency to a good dad joke. It’s that sweet spot between clever and catastrophic."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Groan: Why Dad Joke Shirts are Dominating Modern Streetwear</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

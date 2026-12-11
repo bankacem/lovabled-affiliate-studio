@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Snark: Why Funny Saying Shirts Are Dominating Modern Streetwear</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

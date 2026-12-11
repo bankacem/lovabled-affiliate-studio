@@ -1,7 +1,7 @@
 ---
 title: "Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication"
 slug: "p-single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication"
-description: "Walking through a thrift store or browsing curated vintage shops on Grailed, you’ll often see sellers shouting \\\"SINGLE STITCH\\\" in all caps as if they’ve found a gold bar. To the uninitiated, it sounds like technical jargon. However, in the world of textile archaeology, these tiny threads are the DNA"
+description: "Walking through a thrift store or browsing curated vintage shops on Grailed, you’ll often see sellers shouting \\\"SINGLE STITCH\\\" in all caps as if."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

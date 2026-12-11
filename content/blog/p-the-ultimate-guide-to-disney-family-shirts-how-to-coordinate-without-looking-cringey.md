@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Disney Family Shirts: How to Coordinate Without Looking Cringey"
 slug: "p-the-ultimate-guide-to-disney-family-shirts-how-to-coordinate-without-looking-cringey"
-description: "Walk into the Magic Kingdom at 9:00 AM, and you’ll see them: a sea of \\\"Smith Family Vacation 2024\\\" shirts. While some cynical park-goers might roll their eyes, there is a legitimate psychological upside to the matching shirt phenomenon. For one, it provides an instant sense of belonging. In a park t"
+description: "Walk into the Magic Kingdom at 9:00 AM, and you’ll see them: a sea of \\\"Smith Family Vacation 2024\\\" shirts."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Disney Family Shirts: How to Coordinate Without Looking Cringey</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

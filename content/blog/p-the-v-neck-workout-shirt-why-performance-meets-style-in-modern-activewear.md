@@ -1,7 +1,7 @@
 ---
 title: "The V-Neck Workout Shirt: Why Performance Meets Style in Modern Activewear"
 slug: "p-the-v-neck-workout-shirt-why-performance-meets-style-in-modern-activewear"
-description: "For decades, the humble crew neck dominated the gym floor. It was the standard, the \\\"safe\\\" choice, and frankly, a bit boring. But as fitness culture evolved into a lifestyle, the demand for apparel that performs under pressure while looking sharp at a post-workout brunch skyrocketed. Enter the V-nec"
+description: "For decades, the humble crew neck dominated the gym floor. It was the standard, the \\\"safe\\\" choice, and frankly, a bit boring."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The V-Neck Workout Shirt: Why Performance Meets Style in Modern Activewear</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

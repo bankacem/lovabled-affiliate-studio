@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to DTF Gang Sheets: Maximizing ROI in Custom Apparel"
 slug: "p-the-ultimate-guide-to-dtf-gang-sheets-maximizing-roi-in-custom-apparel"
-description: "Walk into any modern garment decoration shop today, and you’ll likely hear the rhythmic hum of a DTF printer. Direct-to-Film (DTF) has fundamentally disrupted the industry, bridging the gap between the high-volume efficiency of screen printing and the intricate detail of Direct-to-Garment (DTG). But"
+description: "Walk into any modern garment decoration shop today, and you’ll likely hear the rhythmic hum of a DTF printer."
 category: "Printing Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to DTF Gang Sheets: Maximizing ROI in Custom Apparel</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

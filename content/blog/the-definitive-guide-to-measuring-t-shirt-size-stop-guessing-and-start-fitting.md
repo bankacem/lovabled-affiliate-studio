@@ -1,7 +1,7 @@
 ---
 title: "The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting"
 slug: "the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting"
-description: "We’ve all been there: you order a \\\"Large\\\" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like it was designed for a toddler—or perhaps a giant. The reality of modern fashion is that a \\\"Medium\\\" is not a universal constant. In fact, research into a"
+description: "We’ve all been there: you order a \\\"Large\\\" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-mastering-the-press-the-definitive-guide-to-professional-iron-on-transfers-at-home" class="auto-link internal-link" title="Mastering the Press: The Definitive Guide to Professional Iron-On Transfers at Home">Definitive Guide</a> to Measuring T-Shirt Size: Stop Guessing and Start Fitting</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

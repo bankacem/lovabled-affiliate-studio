@@ -1,7 +1,7 @@
 ---
 title: "Dark Academia Fashion: Building a Thoughtful Wardrobe"
 slug: "the-definitive-guide-to-dark-academia-fashion-curating-your-intellectual-wardrobe"
-description: "Build a dark academia wardrobe with guidance on color, texture, layering, proportions, accessories, and graphic details that feel refined rather than costume-like."
+description: "Build a dark academia wardrobe with guidance on color, texture, layering, proportions, accessories, and graphic details that feel refined rather than."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to Dark Academia Fashion: Curating Your Intellectual Wardrobe</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

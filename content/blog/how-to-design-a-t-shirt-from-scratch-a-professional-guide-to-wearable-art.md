@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>How to Design a T-Shirt From Scratch: A <a href="/blog/performance-and-identity-the-professional-guide-to-custom-team-shirts-for-sports" class="auto-link internal-link" title="Performance and Identity: The Professional Guide to Custom Team Shirts for Sports">Professional Guide</a> to Wearable Art</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

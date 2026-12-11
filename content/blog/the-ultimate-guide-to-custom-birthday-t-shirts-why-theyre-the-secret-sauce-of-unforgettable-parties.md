@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Custom Birthday T-Shirts: Why They’re the Secret Sauce of Unforgettable Parties"
 slug: "the-ultimate-guide-to-custom-birthday-t-shirts-why-theyre-the-secret-sauce-of-unforgettable-parties"
-description: "Think about the last time you saw a group of people wearing matching shirts at a theme park or a brewery. What was your first thought? Likely, it was: \\\"They’re together.\\\" Custom t-shirts for a birthday party act as a visual shorthand for belonging. In the events industry, we often talk about \\\"social"
+description: "Think about the last time you saw a group of people wearing matching shirts at a theme park or a brewery. What was your first thought?"
 category: "Birthdays & Parties"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to <a href="/blog/the-guide-to-custom-birthday-shirts-trends-design-tips-and-printing-methods" class="auto-link internal-link" title="The Guide to Custom Birthday Shirts: Trends, Design Tips, and Printing Methods">Custom Birthday</a> T-Shirts: Why They’re the Secret Sauce of Unforgettable Parties</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

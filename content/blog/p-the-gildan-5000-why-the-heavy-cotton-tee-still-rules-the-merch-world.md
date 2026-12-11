@@ -1,7 +1,7 @@
 ---
 title: "The Gildan 5000: Why the \"Heavy Cotton\" Tee Still Rules the Merch World"
 slug: "p-the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world"
-description: "Walk into any concert venue, local 5K run, or trade show, and you are almost guaranteed to see a Gildan 5000. It is the silent workhorse of the promotional world. While high-end fashionistas might scoff at its lack of \\\"hand-feel\\\" compared to Pima cotton, the 5000 manages to do something most brands "
+description: "Walk into any concert venue, local 5K run, or trade show, and you are almost guaranteed to see a Gildan 5000."
 category: "Print on Demand Business"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Gildan 5000: Why the "Heavy Cotton" Tee Still Rules the Merch World</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

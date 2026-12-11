@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to DTF Printers: Is Direct-to-Film the Future of Custom Apparel?"
 slug: "p-the-ultimate-guide-to-dtf-printers-is-direct-to-film-the-future-of-custom-apparel"
-description: "If you've spent any time in the custom apparel world lately, you’ve likely heard the acronym \\\"DTF\\\" whispered with both excitement and a bit of skepticism. Direct-to-Film printing is, quite frankly, the biggest shake-up the industry has seen in a decade. But what is it? Simply put, it's a process whe"
+description: "If you've spent any time in the custom apparel world lately, you’ve likely heard the acronym \\\"DTF\\\" whispered with both excitement and a bit of."
 category: "Printing Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to DTF Printers: Is Direct-to-Film the Future of Custom Apparel?</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

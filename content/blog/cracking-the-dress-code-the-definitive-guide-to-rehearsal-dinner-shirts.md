@@ -1,7 +1,7 @@
 ---
 title: "Rehearsal Dinner Shirts: A Practical Dress Code Guide"
 slug: "cracking-the-dress-code-the-definitive-guide-to-rehearsal-dinner-shirts"
-description: "Choose rehearsal dinner shirts that balance comfort and dress code, with advice on fabrics, colors, personalization, group coordination, and venue-appropriate style."
+description: "Choose rehearsal dinner shirts that balance comfort and dress code, with advice on fabrics, colors, personalization, group coordination, and."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Cracking the Dress Code: The <a href="/blog/p-the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to Rehearsal Dinner Shirts</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

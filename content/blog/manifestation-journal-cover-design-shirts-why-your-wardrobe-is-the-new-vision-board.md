@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Manifestation Journal Cover Design Shirts: Why Your Wardrobe is the New Vision Board</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

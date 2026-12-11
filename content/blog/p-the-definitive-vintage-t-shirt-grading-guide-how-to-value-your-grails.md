@@ -1,7 +1,7 @@
 ---
 title: "The Definitive Vintage T-Shirt Grading Guide: How to Value Your Grails"
 slug: "p-the-definitive-vintage-t-shirt-grading-guide-how-to-value-your-grails"
-description: "Walking into a flea market or scrolling through a high-end vintage app can be overwhelming. You see a 1994 Pink Floyd shirt for $300 and another for $50. Why the discrepancy? It almost always boils down to grading. In the world of vintage apparel, grading isn't just about how \\\"clean\\\" a shirt looks; "
+description: "Walking into a flea market or scrolling through a high-end vintage app can be overwhelming. You see a 1994 Pink Floyd shirt for $300 and another for $50."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Definitive Vintage T-Shirt Grading Guide: How to Value Your Grails</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

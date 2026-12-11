@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Birthday King Shirts: Dominating Your Big Day with Style"
 slug: "the-guide-to-birthday-king-shirts-dominating-your-big-day-with-style"
-description: "Walking into a room wearing a shirt that literally labels you as \\\"The King\\\" might feel bold, perhaps even a bit audacious. But there’s a psychological underpinning to why this trend has exploded over the last decade. It’s what experts call \\\"enclothed cognition.\\\" This concept suggests that the clothe"
+description: "Walking into a room wearing a shirt that literally labels you as \\\"The King\\\" might feel bold, perhaps even a bit audacious."
 category: "Birthdays & Parties"
 tags: []
 author: "Writer"

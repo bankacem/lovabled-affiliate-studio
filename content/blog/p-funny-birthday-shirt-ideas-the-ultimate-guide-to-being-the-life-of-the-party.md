@@ -1,7 +1,7 @@
 ---
 title: "Funny Birthday Shirt Ideas for Every Celebration"
 slug: "p-funny-birthday-shirt-ideas-the-ultimate-guide-to-being-the-life-of-the-party"
-description: "Find funny birthday shirt ideas for different ages and personalities, with tips for choosing humor, typography, colors, group designs, sizing, and party styling."
+description: "Find funny birthday shirt ideas for different ages and personalities, with tips for choosing humor, typography, colors, group designs, sizing, and party."
 category: "Birthdays & Parties"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Funny Birthday Shirt Ideas: The Ultimate Guide to Being the Life of the Party</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "The Fine Line of Funny: A Deep Dive into Dark Humor Designs and Market Trends"
 slug: "p-the-fine-line-of-funny-a-deep-dive-into-dark-humor-designs-and-market-trends"
-description: "Humor is often a defense mechanism, a way for the human brain to process the absurdity of existence. When we look at dark humor designs—those t-shirts featuring a cheerful grim reaper or a coffee mug that says \\\"This could have been an email\\\" next to a guillotine—we are engaging in what psychologists"
+description: "Humor is often a defense mechanism, a way for the human brain to process the absurdity of existence."
 category: "Design & AI Tools"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Fine Line of Funny: A Deep Dive into Dark Humor Designs and Market Trends</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
