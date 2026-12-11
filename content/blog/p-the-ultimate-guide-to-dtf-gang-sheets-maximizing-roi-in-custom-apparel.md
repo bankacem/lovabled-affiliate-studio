@@ -43,6 +43,24 @@ read_time: "5 min read"
     </ul>
   </div>
 
+  <section id="dtf-gang-sheets-2026">
+    <h2>2026 DTF Gang Sheet Pricing &amp; Heat Press Settings</h2>
+    <p>Standard DTF gang sheets print on a <strong>22-inch-wide roll</strong> and are priced by film area—not per logo—dropping your effective cost to <strong>~$0.05–$0.06 per square inch</strong> when packed efficiently:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Supplier (2026)</th><th>22&quot; × 60&quot; (5ft) Sheet</th><th>Free Shipping Threshold</th><th>Recommended Press Settings</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Ninja Transfers</strong></td><td>~$49.99</td><td>Orders $75+</td><td>310°F (155°C), medium-high pressure, 12s + 15s final press</td></tr>
+          <tr><td><strong>Jiffy Transfers</strong></td><td>~$52.00 ($10.40/ft)</td><td>Orders $29+</td><td>300–310°F, 12–15s, warm peel (15–20s), 5s lock-in press</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>File Prep Rule:</strong> Export at <strong>300 DPI</strong> with a transparent PNG background and leave at least 0.25–0.5 inches between designs for clean scissor cutting.</p>
+  </section>
+
+
   <section id="understanding-dtf">
     <h2>Decoding Direct-to-Film Technology</h2>
     <p>Walk into any modern garment decoration shop today, and you’ll likely hear the rhythmic hum of a DTF printer. Direct-to-Film (DTF) has fundamentally disrupted the industry, bridging the gap between the high-volume efficiency of screen printing and the intricate detail of Direct-to-Garment (DTG). But what’s the secret sauce?</p>
@@ -195,5 +213,13 @@ read_time: "5 min read"
         <p itemprop="text">A high-resolution PNG with a transparent background is the industry standard. However, some printers also accept PDF or TIFF files, provided the transparency is preserved and the resolution is 300 DPI.</p>
       </div>
     </div>
+  </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Suppliers:</strong> Check live gang sheet pricing on <a href="https://ninjatransfers.com/products/premium-dtf-gang-sheets" target="_blank" rel="noopener noreferrer">Ninja Transfers</a> and <a href="https://www.jiffy.com/transfers" target="_blank" rel="noopener noreferrer">Jiffy Transfers</a>.</li>
+      <li><strong>Related Guides:</strong> Compare transfer methods in our <a href="/blog/sublimation-vs-dtf-which-printing-method-wins-in-2024">Sublimation vs DTF Guide</a> and choose blanks in our <a href="/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world">Gildan 5000</a> and <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001</a> reviews.</li>
+    </ul>
   </section>
 </article>

@@ -44,6 +44,25 @@ read_time: "7 min read"
     </ul>
   </div>
 
+  <section id="embroidery-vs-screen-2026">
+    <h2>2026 Cost Breakdown: Embroidery vs. Screen Printing</h2>
+    <p>In 2026, on-demand embroidery has zero minimums (Printful embroidered tees start at <strong>$9.95</strong>), while screen printing only becomes cheaper per shirt on bulk runs of 24–50+ units:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Factor</th><th>Embroidery (On-Demand / Bulk)</th><th>Screen Printing</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Minimum Order</strong></td><td>1 unit on Printful (bulk discounts at 25+)</td><td>Typically 24–36+ units per design</td></tr>
+          <tr><td><strong>Setup / Digitization Fee</strong></td><td>$6.50 one-time ($3.95 text; waived on 25+ bulk or Growth samples)</td><td>$15–$40 per screen/color</td></tr>
+          <tr><td><strong>Color Limits</strong></td><td>Standard thread palette; unlimited color adds $3.95</td><td>Priced per ink color (best for 1–4 solid colors)</td></tr>
+          <tr><td><strong>Best Garments</strong></td><td>Heavyweight tees (6+ oz), hoodies, caps, polos</td><td>Light/midweight tees, large back graphics, event bulk</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
   <section id="introduction">
     <h2>The short answer: match the decoration to the garment</h2>
     <p>Trying to settle the <strong>embroidery vs. screen printing</strong> question by price alone is a reliable way to order the wrong product. The better test is simple: where will the design sit, what does the artwork contain, how many pieces do you need, and how will the garment be washed?</p>
