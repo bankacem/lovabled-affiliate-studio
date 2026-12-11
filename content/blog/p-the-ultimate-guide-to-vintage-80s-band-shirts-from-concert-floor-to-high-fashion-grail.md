@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What's fascinating is how these items transitioned from $10 souvenirs to blue-chip alternative assets. According to recent auction data from platforms like Sotheby's and specialized vintage marketplaces, the "vintage tee" market has seen a 300% increase in valuation over the last decade. It isn't just nostalgia driving this; it's the scarcity of the "paper-thin" cotton-poly blends that modern manufacturing simply cannot replicate.</p>
 
-    <img src="/placeholder.svg" alt="A collection of authentic 1980s heavy metal tour shirts showing faded graphics and cracked screen printing.">
-
     <p>In my years of scouring bins and estate sales, I’ve found that the 80s represent a "sweet spot" in textile history. We moved away from the heavy, boxy 100% cotton of the 70s toward the soft, breathable 50/50 blends. These shirts drape differently. They feel like a second skin. If you’ve ever touched a 1986 Metallica <em>Damage, Inc.</em> tour shirt, you know exactly what I’m talking about—it’s light, airy, and carries the ghosts of a thousand mosh pits.</p>
   </section>
 
@@ -63,7 +61,7 @@ read_time: "5 min read"
     <h3>3. Screen Print Cracking</h3>
     <p>Back then, we used plastisol inks that were thick and sat on top of the fabric. Over 40 years, that ink dries out and develops a characteristic "fever" or "spider-web" cracking. Modern "distressed" prints often look too uniform. Real vintage cracking is organic and follows the stretch of the fabric.</p>
 
-    <p><a href="/internal-link--collecting-guide">Learn more about identifying vintage tags in our deep-dive guide.</a></p>
+    <p>Learn more about identifying vintage tags in our deep-dive guide.</p>
   </section>
 
   <section id="iconic-genres">
@@ -76,8 +74,7 @@ read_time: "5 min read"
       <li><strong>Hardcore Punk:</strong> Black Flag, Bad Brains, and Minor Threat. Because these were often printed in tiny batches on whatever cheap blanks were available, they are incredibly rare. Finding a 1981 Black Flag "Bars" shirt is the equivalent of finding a unicorn.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Close up of a 1988 Guns N' Roses Appetite for Destruction shirt with legitimate single-stitch detailing.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison: Original vs. Modern Reissue</h2>

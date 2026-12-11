@@ -46,8 +46,6 @@ read_time: "5 min read"
 
     <p>Interestingly, data from the American Pet Products Association (APPA) shows that Americans spent over $147 billion on their pets in 2023. A significant portion of this involves "humanization" products—items that bridge the gap between human comfort and pet utility. Here’s the thing: most dog owners are more likely to splurge on their dogs than on themselves. By providing a high-quality gift for their pup, you’re often fulfilling a wish they were too frugal to indulge in personally.</p>
 
-    <img src="/placeholder.svg" alt="A happy dog owner unboxing a gift with a golden retriever looking on curiously">
-
     <p>What I've found over years of covering the pet industry is that the best gifts fall into three distinct buckets: the sentimental, the functional, and the experiential. Balancing these is the secret to moving beyond the "another-coffee-mug-with-a-paw-print" cliché.</p>
   </section>
 
@@ -133,8 +131,6 @@ read_time: "5 min read"
     <p>Let's be honest: no one wants to unwrap a bag of poop bags. However, there is a way to give practical gifts that feel premium. The key is to look for "elevated utility." This means picking the version of a product that the owner wouldn't buy for themselves because it feels like a "luxury" rather than a "need."</p>
 
     <p>Take, for example, the walking kit. A standard nylon leash works fine, but a waterproof, odor-resistant, "hands-free" leash set in a trendy terra cotta or sage green color? That's a lifestyle upgrade. Brands like Wild One have mastered this aesthetic, turning mundane walks into a fashion statement.</p>
-
-    <img src="/placeholder.svg" alt="A stylish, minimalist dog walking kit with harness, leash, and poop bag dispenser">
 
     <p>Another often-overlooked practical gift is the high-end portable paw cleaner. If you live in a rainy climate (like the Pacific Northwest), the "MudBuster" is a godsend. It’s a small, silicone-lined cup that cleans paws in seconds. It’s the kind of thing people think is a gimmick until they use it—and then they can't live without it.</p>
   </section>

@@ -49,8 +49,7 @@ read_time: "5 min read"
 
     <p>Polyester, on the other hand, is essentially plastic. It is heat-set. If you have a thin, scratchy 50/50 blend from the 80s, it is significantly harder to shrink than a beefy 90s All Sport or Brockum tag 100% cotton tee. If you try to force a poly-blend to shrink with extreme heat, you risk "scorching" the fibers, which gives the fabric a shiny, plastic-like sheen and a brittle hand-feel.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a vintage 100 percent cotton single stitch t-shirt tag showing fabric composition">
-  </section>
+    </section>
 
   <section id="preparation">
     <h2>Preparation: The "Point of No Return" Checklist</h2>
@@ -86,8 +85,7 @@ read_time: "5 min read"
 
     <p>The dryer is where the magic (or the tragedy) happens. Turn the shirt inside out. Use the "High Heat" setting. Check the shirt every 10 minutes. <strong>Pro tip:</strong> Don't let it bone-dry until it's crispy. Pull it out while it's still 5% damp and let it air dry the rest of the way to prevent the fabric from becoming "crunchy."</p>
 
-    <img src="/placeholder.svg" alt="Vintage t-shirt inside a modern front-load dryer showing the inside-out graphic">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison of Shrinking Methods</h2>

@@ -4,7 +4,7 @@ slug: "the-power-of-one-why-minimalist-one-word-quote-t-shirts-are-dominating-mo
 description: "Walk through any urban center today—be it SoHo, Shoreditch, or Shibuya—and you'll notice a distinct shift away from the loud, maximalist logos of the early 2000s. We are witnessing the era of the \\\"Micro-Statement.\\\" But why would someone pay specifically for a t-shirt that features just a single word"
 category: "Style Guides"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/d805135701e953dd0f51.webp"
 image_alt: "The Power of One: Why Minimalist One-Word Quote T-Shirts Are Dominating Modern Fashion"
 date: "2026-03-27"
@@ -58,7 +58,7 @@ read_time: "5 min read"
 
     <p>You might be wondering if the color of the text matters as much as the font. Data from color psychology experts suggests that black text on a white or "bone" colored shirt remains the <a href="/blog/p-the-plastic-free-revolution-why-sustainability-awareness-tote-bags-are-the-new-corporate-gold-standa" class="auto-link internal-link" title="The Plastic-Free Revolution: Why Sustainability Awareness Tote Bags are the New Corporate Gold Standard">gold standard</a> for minimalism. It provides the highest contrast ratio (21:1), ensuring the word is legible even from a distance. However, we are seeing a rise in "tone-on-tone" embroidery—black thread on a black shirt—which appeals to the ultra-minimalist who wants a "secret" message only visible upon close inspection.</p>
 
-    <p><a href="/internal-link-typography-guides">Explore our deep dive into font psychology for apparel designers.</a></p>
+    <p>Explore our deep dive into font psychology for apparel designers.</p>
   </section>
 
   <section id="styling">
@@ -158,7 +158,7 @@ read_time: "5 min read"
 
     <p>In my experience, the best minimalist shirts are the ones where the wearer has a personal story attached to the word. If someone asks, "Why does your shirt say <em>'Patience'</em>?", you should have a better answer than "I liked the font."</p>
 
-    <p><a href="/internal-link-custom-minimalist-design-tool">Try our custom typography tool to see your word in different fonts.</a></p>
+    <p>Try our custom typography tool to see your word in different fonts.</p>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

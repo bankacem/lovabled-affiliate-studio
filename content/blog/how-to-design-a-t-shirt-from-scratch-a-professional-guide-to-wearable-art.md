@@ -47,8 +47,7 @@ read_time: "5 min read"
 
     <p>Before you even open a software program, you have to consider the "hand" of the print—that's industry speak for how the ink feels on the fabric. A massive, solid block of ink (a "sweat shield") is uncomfortable to wear. <a href="/blog/the-resurgence-of-americana-why-vintage-college-style-font-stickers-are-dominating-modern-design" class="auto-link internal-link" title="The Resurgence of Americana: Why Vintage College Style Font Stickers are Dominating Modern Design">Modern design</a> is as much about the negative space—the color of the shirt itself—as it is about the ink you lay down.</p>
 
-    <img src="/placeholder.svg" alt="A professional designer sketching t-shirt concepts on a tablet with fabric swatches nearby">
-  </section>
+    </section>
 
   <section id="concept">
     <h2>Phase 1: Concept Development and Market Research</h2>
@@ -84,8 +83,7 @@ read_time: "5 min read"
     <h3>Step 3: Refining and Inking</h3>
     <p>Once your sketch is solid, create your final lines. If you're doing screen printing, keep your color count low. Every new color requires a new screen, which increases production costs. For Direct-to-Garment (DTG) printing, you have more freedom with gradients and unlimited colors.</p>
 
-    <img src="/placeholder.svg" alt="Infographic showing the difference between Vector and Raster graphics for t-shirt printing">
-  </section>
+    </section>
 
   <section id="comparison">
     <h2>Comparison: Design Software and Methods</h2>

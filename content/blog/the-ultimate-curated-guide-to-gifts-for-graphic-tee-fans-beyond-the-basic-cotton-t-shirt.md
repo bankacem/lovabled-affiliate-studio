@@ -46,8 +46,6 @@ read_time: "5 min read"
 
     <p>What's interesting is how the "blank" matters just as much as the print. A true enthusiast can tell the difference between a cheap promotional gildan and a high-end 10-oz heavyweight cotton blank just by touch. If you want to impress them, you need to look for "single-stitch" vintage finds or contemporary "boxy fit" silhouettes that dominate current street <a href="/blog/turkey-day-shirts-the-ultimate-guide-to-thanksgiving-fashion-and-trends" class="auto-link internal-link" title="Turkey Day Shirts: The Ultimate Guide to Thanksgiving Fashion and Trends">fashion trends</a>.</p>
 
-    <img src="/placeholder.svg" alt="A stack of high-quality folded graphic t-shirts showing various textures and vibrant screen-printed designs">
-
     <p>In my experience, the biggest mistake gift-givers make is choosing a design that is too "loud" without checking the recipient's existing wardrobe. Most fans prefer subtle, well-executed typography or abstract illustrations over generic memes. Think of it as art curation rather <a href="/blog/the-stick-on-revolution-why-mental-health-awareness-stickers-are-more-than-just-decor" class="auto-link internal-link" title="The Stick-on Revolution: Why Mental Health Awareness Stickers Are More Than Just Decor">than just</a> clothes shopping.</p>
   </section>
 
@@ -81,8 +79,7 @@ read_time: "5 min read"
 
     <p><strong>Professional Folding Boards:</strong> If your recipient likes the "retail look," a plastic folding board (like the ones used in boutiques) allows them to keep their shelves perfectly uniform. It sounds nerdy, but for someone with a serious collection, the organizational "crunch" is incredibly satisfying.</p>
 
-    <img src="/placeholder.svg" alt="A person using a t-shirt folding board to create perfectly uniform stacks of graphic tees for a closet shelf">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison: Different Gift Strategies for Tee Fans</h2>

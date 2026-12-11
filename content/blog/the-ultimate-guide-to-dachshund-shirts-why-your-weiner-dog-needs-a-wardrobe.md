@@ -48,8 +48,7 @@ read_time: "5 min read"
 
     <p>Beyond the cold, there is the "anxiety factor." Many owners find that a snug-fitting shirt acts similarly to a Thundershirt, providing mild compression that can soothe a nervous Doxie during storms or firework displays. It's about creating a sense of security for a breed that—let's be honest—can be a bit high-strung.</p>
 
-    <img src="/placeholder.svg" alt="A miniature smooth-haired dachshund wearing a striped cotton t-shirt sitting on a park bench">
-  </section>
+    </section>
 
   <section id="the-anatomy-challenge">
     <h2>The Anatomy Challenge: Finding the Right Fit</h2>
@@ -73,8 +72,7 @@ read_time: "5 min read"
 
     <p><strong>Fleece:</strong> Great for winter, but be wary of static electricity. A static shock while putting on a shirt can make a Dachshund "garment shy" for life. Look for anti-static treated fleece for those dry winter months.</p>
 
-    <img src="/placeholder.svg" alt="Close up of fabric texture on a high-quality dachshund sweater showing reinforced stitching">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Dachshund Shirt Types</h2>

@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What changed? The focus shifted from "showing skin" to "functional elegance." Today, the deep V-neck serves two primary purposes: a sleek, minimalist standalone piece for the fit-conscious man, and the ultimate invisible undershirt. Statistics from the fashion retail industry show a 15% year-over-year increase in "low-profile" men's innerwear, proving that men are becoming more tactical about their layering.</p>
 
-    <img src="/placeholder.svg" alt="Evolution of men's necklines showing the transition from standard crew neck to deep V-neck styles">
-  </section>
+    </section>
 
   <section id="anatomy">
     <h2>Anatomy of the Perfect V: Depth and Fabric</h2>
@@ -79,8 +78,7 @@ read_time: "5 min read"
       <li><strong>The Layered Look:</strong> Wear a deep V under an unbuttoned flannel shirt or a lightweight bomber jacket. It provides more visual interest than a standard tee.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Man wearing a charcoal deep V-neck shirt with a leather jacket and denim">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Top Deep V-Neck Brands</h2>

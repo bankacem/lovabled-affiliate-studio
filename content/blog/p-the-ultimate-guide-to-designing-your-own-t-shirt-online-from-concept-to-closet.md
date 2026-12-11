@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-designing-your-own-t-shirt-online-from-concept-to
 description: "Follow a step-by-step workflow for designing a t-shirt online, from concept and typography to artwork export, mockups, sizing, and print review."
 category: "Design & AI Tools"
 tags: ["design your own t-shirt", "shirt design", "print-ready artwork"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/65e4d53ef2ff59b26143.webp"
 image_alt: "Online workflow for designing a custom t-shirt"
 date: "2026-05-22"

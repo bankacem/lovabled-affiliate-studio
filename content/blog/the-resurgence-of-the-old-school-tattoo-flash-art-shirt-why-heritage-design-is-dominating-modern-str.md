@@ -4,7 +4,7 @@ slug: "the-resurgence-of-the-old-school-tattoo-flash-art-shirt-why-heritage-desi
 description: "Long before Instagram feeds were filled with minimalist fine-line tattoos, the walls of tattoo parlors were covered in \\\"flash.\\\" These hand-painted sheets of paper offered sailors and soldiers a menu of designs they could get on the fly—hence the name. It was a utilitarian way to handle high volume i"
 category: "Design & AI Tools"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/d635ab94d58be6cee103.webp"
 image_alt: "Tattoo Flash Art T-Shirts 2026: Old School Style Designs & Where to Buy"
 date: "2026-03-09"

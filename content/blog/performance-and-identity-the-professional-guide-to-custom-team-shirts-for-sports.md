@@ -46,8 +46,7 @@ read_time: "5 min read"
     <p>Research in sports psychology suggests that "enclothed cognition"—the influence that clothes have on the wearer's psychological processes—can actually impact performance. When you look like a pro, you tend to hold yourself to a higher standard. ومن زاوية أخرى مكملة, a cohesive look acts as a visual shorthand for opponents, signaling discipline and organization before the first whistle even blows.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A unified basketball team in a huddle wearing matching moisture-wicking custom jerseys with bold typography">
-    </div>
+      </div>
   </section>
 
   <section id="fabric-science">
@@ -135,8 +134,7 @@ read_time: "5 min read"
     <p><strong>Pro Tip:</strong> Always use a high-contrast stroke (outline) around numbers. A white number on a light grey heather shirt is a referee's nightmare. According to NCAA guidelines—which serve as a great benchmark for any level—numbers should be at least 6 inches on the front and 8 inches on the back for maximum visibility.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A split screen showing poor vs. good color contrast for sports jersey numbers">
-    </div>
+      </div>
 
     <h3>Vector vs. Raster</h3>
     <p>I cannot stress this enough: provide your printer with vector files (.AI, .EPS, or .SVG). Raster images (.JPG, .PNG) are made of pixels and will look blurry or "pixelated" when blown up to fit a chest print. Using vector art ensures your logo remains crisp whether it's on a sleeve or a giant stadium banner.</p>

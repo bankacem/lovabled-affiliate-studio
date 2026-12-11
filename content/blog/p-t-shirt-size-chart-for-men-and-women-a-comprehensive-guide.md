@@ -4,7 +4,7 @@ slug: "p-t-shirt-size-chart-for-men-and-women-a-comprehensive-guide"
 description: "Use a practical t-shirt size guide to compare measurements, fits, garment dimensions, shrinkage, and ordering tips for men’s and women’s shirts."
 category: "Style Guides"
 tags: ["t-shirt size chart", "shirt fit", "apparel sizing"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/6bc1a343bb652ec5bd2b.webp"
 image_alt: "T-shirt measurement guide for choosing the right size"
 date: "2026-06-11"

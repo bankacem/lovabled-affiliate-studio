@@ -4,7 +4,7 @@ slug: "p-ai-t-shirt-design-how-to-use-artificial-intelligence-to-build-a-profita
 description: "Learn a practical AI t-shirt design workflow covering prompts, composition, editing, file preparation, and print checks before publishing apparel."
 category: "Design & AI Tools"
 tags: ["AI t-shirt design", "print-ready artwork", "apparel design"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/2b64042fc1bc39740dad.webp"
 image_alt: "AI-assisted t-shirt design prepared for printing"
 date: "2026-06-30"
@@ -43,8 +43,6 @@ read_time: "5 min read"
     <p>Ten years ago, starting a t-shirt brand required a very specific set of skills: you either had to be a wizard in Adobe Illustrator or have the budget to hire one. If you wanted to test a niche—say, "cyberpunk cats drinking coffee"—you’d spend days perfecting the vector lines or $200 on a freelance designer. Today? That entire process has been compressed into a thirty-second interaction with a neural network.</p>
 
     <p>What’s interesting is that AI hasn't just made things faster; it has democratized creativity. We are seeing a shift from <em>artistic execution</em> to <em>artistic direction</em>. In my experience, the most successful apparel brands launching today aren't necessarily run by traditional artists, but by "curators" who know how to guide AI to produce commercially viable aesthetics.</p>
-
-    <img src="/placeholder.svg" alt="A high-quality mockup of a t-shirt featuring a complex AI-generated floral skull design">
 
     <p>According to recent industry data, the global custom t-shirt printing market was valued at approximately $4.31 billion in 2022 and is expected to expand at a compound annual growth rate (CAGR) of 11.1% through 2030. AI is the fuel for this growth, allowing creators to flood marketplaces like Etsy, Redbubble, and Amazon Merch on Demand with hyper-targeted designs that would have been too expensive to produce manually.</p>
   </section>
@@ -135,8 +133,7 @@ read_time: "5 min read"
       <li><strong>The "Cute" Look:</strong> "Kawaii aesthetic, pastel colors, thick outlines, sticker art style, white background."</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A screenshot of a prompt being entered into an AI tool with the resulting t-shirt graphic">
-  </section>
+    </section>
 
   <section id="legalities">
     <h2>Copyright and Legal Landmines: What You Need to Know</h2>

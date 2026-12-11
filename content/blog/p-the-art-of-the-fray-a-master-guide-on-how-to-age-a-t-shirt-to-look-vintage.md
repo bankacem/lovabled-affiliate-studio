@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>Achieving that perfect "thrashed" look without spending $300 at a curated boutique requires a mix of chemistry, elbow grease, and patience. You aren't just ruining a shirt; you are accelerating the natural degradation of textile fibers in a controlled manner. What’s interesting is that the most sought-after vintage tees—those thin, almost translucent 80s screen prints—achieved their status through literal decades of neglect. We're going to do it in a weekend.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of a distressed vintage t-shirt neckline showing natural fraying and faded dye">
-  </section>
+    </section>
 
   <section id="fabric-science">
     <h2>Fabric Science: Why Some Shirts Age Better Than Others</h2>
@@ -72,8 +71,7 @@ read_time: "5 min read"
     <h3>Controlled Bleach Fading</h3>
     <p>Instead of straight bleach, use a 1:10 ratio of bleach to water. Submerge the shirt for no more than 10-15 minutes. The goal is a subtle "sun-bleached" look, not a tie-dye disaster. <strong>Crucial Step:</strong> Immediately after removing the shirt, soak it in a mixture of water and hydrogen peroxide. Peroxide neutralizes the sodium hypochlorite in the bleach, stopping the chemical reaction instantly.</p>
 
-    <img src="/placeholder.svg" alt="A t-shirt soaking in a plastic bin for salt weathering process">
-  </section>
+    </section>
 
   <section id="mechanical-distressing">
     <h2>Mechanical Distressing: Sandpaper and Pumice</h2>
@@ -143,8 +141,7 @@ read_time: "5 min read"
 
     <p>Lay your shirt flat on a roof or a clean concrete driveway. Secure the corners with stones. Leave it for 3-5 days, flipping it once. To accelerate this, spray the shirt with a light mist of lemon juice and water. The acidity of the lemon reacts with the UV rays to bleach the fabric more aggressively but still looks more natural than any chemical bath could achieve.</p>
 
-    <img src="/placeholder.svg" alt="A black t-shirt laid out in the sun to naturally fade the pigment">
-  </section>
+    </section>
 
   <section id="finishing-touches">
     <h2>Finishing Touches: Cracking the Print</h2>

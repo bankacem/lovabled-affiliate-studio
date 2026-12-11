@@ -4,7 +4,7 @@ slug: "p-how-to-remove-heat-transfer-vinyl-a-step-by-step-guide"
 description: "Learn how to remove heat transfer vinyl from clothing with the right tools, controlled heat, patience, and fabric-safe cleanup steps."
 category: "Printing Guides"
 tags: ["heat transfer vinyl", "shirt repair", "fabric care"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/39fe00eb1658e572f934.webp"
 image_alt: "Removing heat transfer vinyl from a cotton shirt"
 date: "2026-06-10"

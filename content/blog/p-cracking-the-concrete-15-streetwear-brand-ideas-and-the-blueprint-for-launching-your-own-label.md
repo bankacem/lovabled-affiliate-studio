@@ -4,7 +4,7 @@ slug: "p-cracking-the-concrete-15-streetwear-brand-ideas-and-the-blueprint-for-l
 description: "Explore 15 streetwear brand ideas and a practical launch plan covering audience, visual identity, product selection, sampling, pricing, and promotion."
 category: "Ecommerce & Marketing"
 tags: ["streetwear brands", "apparel business", "brand ideas"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/223af8e1af0b26dd5134.webp"
 image_alt: "Streetwear brand concept board with apparel design ideas"
 date: "2026-06-27"
@@ -43,8 +43,7 @@ read_time: "5 min read"
 
     <p>Here’s the thing about the modern market: consumers are smarter than ever. They can smell a "get rich quick" T-shirt brand from a mile away. If you’re just slapping a cool font on a Gildan blank, you’re not building a brand; you’re selling a commodity. To win, you need a perspective. Whether it's sustainability, a specific subculture, or technical innovation, your brand needs a reason to exist in an overcrowded closet.</p>
 
-    <img src="/placeholder.svg" alt="A high-quality flat lay of various streetwear items including a hoodie, sneakers, and a branded beanie on a concrete background">
-  </section>
+    </section>
 
   <section id="niche-ideas">
     <h2>15 Creative Streetwear Brand Ideas to Spark Your Design</h2>
@@ -80,8 +79,7 @@ read_time: "5 min read"
     <h3>10. Upcycled Luxury</h3>
     <p>Every piece is unique. You source vintage garments and "reconstruct" them into new streetwear silhouettes. It’s labor-intensive but allows for a very high price point and incredible brand loyalty.</p>
 
-    <img src="/placeholder.svg" alt="A sewing machine stitching a custom patch onto a vintage denim jacket, showing the upcycling process">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Production Methods</h2>

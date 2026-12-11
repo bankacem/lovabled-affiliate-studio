@@ -4,7 +4,7 @@ slug: "p-unlock-your-creativity-the-ultimate-guide-to-custom-hoodie-design-maker
 description: "Design custom hoodies with practical guidance on artwork size, typography, color contrast, placement, garment choices, mockups, and print checks."
 category: "Design & AI Tools"
 tags: ["custom hoodies", "hoodie design", "apparel design"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/e5566fd893a2ca902159.webp"
 image_alt: "Custom hoodie artwork prepared for printing"
 date: "2026-06-16"

@@ -47,7 +47,7 @@ read_time: "5 min read"
 
     <p>When you see a non-2xx code, the platform is essentially saying, "Something went wrong inside the black box, and the function couldn't finish its handshake with the user." It could be a 404, a 401, or the dreaded 500 Internal Server Error. The trick is figuring out which one it is and why the platform swallowed the specific error message.</p>
 
-    <p><a href="/internal-link--debugging-tools">Read more about our favorite debugging tools for serverless environments.</a></p>
+    <p>Read more about our favorite debugging tools for serverless environments.</p>
   </section>
 
   <section id="common-culprits">
@@ -129,7 +129,7 @@ read_time: "5 min read"
       <li><strong>Check Regional Latency:</strong> Use a tool like Checkly to see if the error is global or regional. If it's only failing in <code>sin1</code> (Singapore) but working in <code>iad1</code> (Virginia), you likely have a database connection issue in that specific region.</li>
     </ol>
 
-    <p><a href="/internal-link--serverless-monitoring">Discover our guide on setting up professional monitoring for serverless apps.</a></p>
+    <p>Discover our guide on setting up professional monitoring for serverless apps.</p>
   </section>
 
   <section id="optimization-tips">

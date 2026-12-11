@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-family-squad-shirts-from-cringe-to-cool-in-2024"
 description: "Create family squad shirts that feel coordinated rather than forced with guidance on themes, typography, color, garment choices, and group sizing."
 category: "T-Shirts"
 tags: ["family squad shirts", "family group shirts", "matching shirts"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/e6ef34421ee668ca6cb4.webp"
 image_alt: "Family squad shirt designs with coordinated colors and lettering"
 date: "2026-07-10"
@@ -42,8 +42,6 @@ read_time: "5 min read"
     <p>Walk into any major airport or theme park, and you'll see them: "The Miller Family Vacation 2024" or "Birthday Squad" emblazoned across a dozen chests. While some onlookers might chuckle, there’s a fascinating psychological reason behind the phenomenon. Humans possess an inherent "tribal" instinct. Wearing matching gear acts as a visual signal of belonging, reinforcing the family bond during high-stress travel movements.</p>
 
     <p>From a practical standpoint, it's about safety. According to security experts, having a "uniform" makes it significantly easier to spot a wandering toddler or a grandparent who took a wrong turn at a crowded intersection. In my years of observing family dynamics at scale, the families who lean into the "squad shirt" culture often report a higher sense of collective excitement. It marks the transition from "daily life" to "vacation mode."</p>
-
-    <img src="/placeholder.svg" alt="Large multi-generational family wearing matching teal squad shirts at a reunion park setting">
 
     <p>What's interesting is how the terminology has shifted. We've moved away from the stiff "Family Reunion 1998" vibe into the "Squad" and "Crew" era. This shift reflects a desire for the clothing to feel more like streetwear and less like a mandatory work uniform. You want your teenagers to actually wear the shirt without rolling their eyes so hard they see their brains, right?</p>
   </section>
@@ -122,8 +120,7 @@ read_time: "5 min read"
 
     <p><strong>Pro Tip:</strong> Always order two "blank" shirts in common sizes (one Large, one XL). Someone will inevitably spill coffee on themselves before the group photo, or a cousin will show up who forgot to RSVP. Having a backup makes you the hero of the trip.</p>
 
-    <img src="/placeholder.svg" alt="Infographic showing a timeline for ordering family shirts: Design 6 weeks out, Order 4 weeks out, Distribute 1 week out">
-  </section>
+    </section>
 
   <section id="sustainability">
     <h2>Eco-Friendly Squads: The Rise of Sustainable Merch</h2>

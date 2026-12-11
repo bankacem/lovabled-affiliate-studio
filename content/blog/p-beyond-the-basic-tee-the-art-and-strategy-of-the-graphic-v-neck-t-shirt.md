@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What makes a graphic V-neck different from your standard crew neck? It’s all about the lines. A V-neck creates a vertical focal point. It draws the eye downward, which can be incredibly flattering for various body types. In my experience working with apparel design, the "V" depth is the most debated element—too shallow and it looks like a mistake; too deep and you're venturing into 2010 club-wear territory. The sweet spot? Usually about 2 to 3 inches below the collarbone.</p>
 
-    <img src="/placeholder.svg" alt="Man wearing a charcoal grey graphic v-neck t-shirt with a minimalist geometric design, styled under a light denim jacket">
-
     <p>In terms of market data, the global T-shirt market is projected to grow significantly, with custom-printed apparel taking a massive slice of the pie. According to Grand View Research, the custom t-shirt printing market size was valued at USD 4.31 billion in 2022 and is expected to expand at a compound annual growth rate (CAGR) of 11.1% through 2030. The V-neck variant remains a top choice for consumers who want something slightly more "dressed up" than a standard skater tee.</p>
   </section>
 
@@ -69,8 +67,6 @@ read_time: "5 min read"
     <p>Here’s the thing about graphic V-necks: they are deceptively difficult to style if you don't consider the "visual weight" of the graphic. Because the neckline is already a design feature, a graphic that is too busy or too high up can clash with the collar.</p>
 
     <p>What's interesting is how the "V" acts as a frame. If you're wearing a blazer or a cardigan, the graphic is partially obscured, creating a "peek-a-boo" effect. In my experience, the most successful looks involve <strong>low-contrast graphics</strong>. Think charcoal ink on a light grey shirt, or a weathered navy print on a cream background. It feels intentional rather than accidental.</p>
-
-    <img src="/placeholder.svg" alt="Close up of a mitered V-neck collar showing high-quality stitching and a screen-printed vintage logo">
 
     <p>For a modern silhouette, try these combinations:</p>
     <ol>

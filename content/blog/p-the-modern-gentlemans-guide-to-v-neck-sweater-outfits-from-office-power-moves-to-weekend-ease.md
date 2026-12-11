@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is how the V-neck serves a dual purpose. From an architectural standpoint, the "V" shape mimics the lapels of a suit jacket, drawing the eyes upward toward the face and creating an illusion of height and a slimmer torso. According to retail data from 2023, V-neck sweaters still account for nearly 35% of all men’s knitwear sales, proving that despite shifting trends, this classic remains a non-negotiable staple.</p>
 
-    <img src="/placeholder.svg" alt="A man wearing a charcoal grey V-neck sweater over a white dress shirt with a navy blue tie, showcasing a professional business casual look.">
-  </section>
+    </section>
 
   <section id="fit-matters">
     <h2>Mastering the Fit: Shoulders, Chest, and Length</h2>
@@ -73,8 +72,7 @@ read_time: "5 min read"
     <h3>3. Cotton and Silk Blends</h3>
     <p>These are your transitional pieces. Perfect for spring or early autumn, cotton V-necks are breathable and easy to wash. However, stay away from cheap 100% cotton knits, as they tend to lose their shape much faster than wool-blends.</p>
 
-    <img src="/placeholder.svg" alt="Close-up texture comparison of Merino wool versus Cashmere knit, highlighting the difference in weave density and softness.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>V-Neck Sweater Materials Comparison Table</h2>
@@ -152,8 +150,7 @@ read_time: "5 min read"
 
     <p>Wait, what about patterns? While Argyle V-necks were the height of fashion in the early 2000s, they can feel a bit dated now. If you want a pattern, look for subtle textures like a cable knit or a bird’s eye weave. These add visual interest without making you look like a 1950s golfer.</p>
 
-    <img src="/placeholder.svg" alt="A flat lay of three V-neck sweaters in navy, burgundy, and camel, paired with different shirt and pant combinations to demonstrate color versatility.">
-  </section>
+    </section>
 
   <section id="care-guide">
     <h2>Maintenance: Keeping Your Knitwear Sharp</h2>

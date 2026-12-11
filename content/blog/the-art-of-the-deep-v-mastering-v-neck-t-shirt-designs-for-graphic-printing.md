@@ -58,7 +58,7 @@ read_time: "5 min read"
     <h3>The "V" Harmony Rule</h3>
     <p>Have you ever noticed how some designs just "fit" the shirt? This is usually because the designer utilized the natural lines of the garment. For V-necks, triangular or diamond-shaped compositions work exceptionally well. They mimic the downward angle of the neckline, creating a sense of intentionality. Pocket prints are also a fantastic alternative, as they move the focus away from the neckline conflict entirely.</p>
 
-    <p><a href="/internal-link--printing-placement-guide">Looking for more details on exact measurements? Check our comprehensive placement guide.</a></p>
+    <p>Looking for more details on exact measurements? Check our comprehensive placement guide.</p>
   </section>
 
   <section id="printing-methods">

@@ -4,7 +4,7 @@ slug: "p-double-the-trouble-why-funny-couple-matching-shirts-are-the-ultimate-re
 description: "Explore funny matching shirt ideas for couples, from subtle inside jokes to bold graphics, with tips for choosing a shared theme, fit, color, and occasion."
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/93e2f22cb0af58b2cedc.webp"
 image_alt: "Double the Trouble: Why Funny Couple Matching Shirts are the Ultimate Relationship Flex"
 date: "2026-05-26"

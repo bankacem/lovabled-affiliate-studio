@@ -53,8 +53,7 @@ read_time: "5 min read"
     <p>The <strong>v-neck</strong>, conversely, emerged as an evolution of the undershirt. Its primary purpose was invisibility. As men began wearing button-down shirts with the top button undone, the standard crew neck undershirt would peek out—a look considered unrefined at the time. The "V" was carved out so the undershirt would remain hidden. It wasn't until the mid-20th century that the v-neck stepped out from the shadows to become a standalone fashion statement.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A side-by-side historical comparison of vintage crew neck athletic wear and early v-neck undershirts from the 1940s">
-    </div>
+      </div>
   </section>
 
   <section id="anatomy-crew-neck">
@@ -96,8 +95,7 @@ read_time: "5 min read"
     <p>For those with a broader chest, a larger neck (the "no-neck" look from heavy lifting), or a rounder face, the <strong>v-neck</strong> is a game changer. It provides visual "breathing room." By drawing the eye downward, it creates a sharper, more angular appearance that balances out softness in the face or bulk in the upper body.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="Infographic showing how v-necks elongate the torso while crew necks broaden the shoulders on different body types">
-    </div>
+      </div>
   </section>
 
   <section id="comparison" class="comparison-section">
@@ -174,8 +172,7 @@ read_time: "5 min read"
     <p>Focus on fabric. A cheap, thin v-neck can look "sloppy" because the neckline loses its shape and sags. If you go for a V, ensure it has a bit of weight or a blend with a touch of elastane to maintain that sharp point. For crew necks, watch out for "bacon neck"—that wavy, stretched-out collar that occurs in low-quality cotton. Look for "double-needle stitching" on the collar to ensure longevity.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="Close-up of high-quality neck ribbing on a cotton crew neck vs. a reinforced v-neck seam">
-    </div>
+      </div>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

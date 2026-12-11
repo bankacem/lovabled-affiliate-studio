@@ -4,7 +4,7 @@ slug: "the-ultimate-guide-to-mothers-day-floral-initial-letter-shirts-why-this-p
 description: "Every year, the same dilemma resurfaces: how do you find a Mother's Day gift that feels deeply personal without being overly sentimental or, frankly, cheesy? Enter the Mother’s Day Floral Initial Letter Shirt. It’s a design staple that has seen a 45% increase in search volume over the last three fis"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/daae30ef95b5a2a99aaf.webp"
 image_alt: "The Ultimate Guide to Mother’s Day Floral Initial Letter Shirts: Why This Personalized Trend is Dominating 2026"
 date: "2026-04-28"

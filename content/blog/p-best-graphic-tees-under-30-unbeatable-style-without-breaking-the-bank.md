@@ -4,7 +4,7 @@ slug: "p-best-graphic-tees-under-30-unbeatable-style-without-breaking-the-bank"
 description: "Shop for graphic tees under $30 by comparing fabric, print quality, fit, construction, design originality, and total value instead of price alone."
 category: "T-Shirts"
 tags: ["graphic tees", "affordable fashion", "t-shirt shopping"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/5a2fdcd860409f102ef4.webp"
 image_alt: "Affordable graphic tee styles under thirty dollars"
 date: "2026-06-14"

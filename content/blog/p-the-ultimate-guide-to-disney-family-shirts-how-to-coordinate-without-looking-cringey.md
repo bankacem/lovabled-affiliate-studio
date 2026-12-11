@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-disney-family-shirts-how-to-coordinate-without-lo
 description: "Walk into the Magic Kingdom at 9:00 AM, and you’ll see them: a sea of \\\"Smith Family Vacation 2024\\\" shirts. While some cynical park-goers might roll their eyes, there is a legitimate psychological upside to the matching shirt phenomenon. For one, it provides an instant sense of belonging. In a park t"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/297f8d43bd482f6ff6ba.webp"
 image_alt: "The Ultimate Guide to Disney Family Shirts: How to Coordinate Without Looking Cringey"
 date: "2026-07-07"
@@ -54,7 +54,7 @@ read_time: "5 min read"
 
     <p>Another massive trend is the "Cast Member" aesthetic. Families are designing shirts that look like they belong to a specific attraction—"Jungle Cruise Skipper in Training" or "Haunted Mansion Maid Service." It adds a layer of roleplay and storytelling to the vacation that standard retail shirts simply can't match. According to recent retail data, custom apparel sales for theme park vacations have grown by 22% annually since 2021, proving that the "Personalized" touch is here to stay.</p>
 
-    <p><a href="/internal-link--disney-outfit-ideas/">Looking for more outfit inspiration? Check out our guide to Disney Bounding.</a></p>
+    <p>Looking for more outfit inspiration? Check out our guide to Disney Bounding.</p>
   </section>
 
   <section id="fabric-matters">
@@ -124,7 +124,7 @@ read_time: "5 min read"
     <h3>The "Main Character" Approach</h3>
     <p>If you're celebrating a specific milestone—like a first visit or a 50th anniversary—make that person the focal point. Their shirt should be a different color than the rest of the group. It makes them pop in the PhotoPass shots and tells a clear story to everyone who sees you. For example, for a 40th birthday, the "Birthday Girl" wears white while the "squad" wears black.</p>
 
-    <p><a href="/internal-link--tips-for-large-groups/">Planning for a group of 10+? See our guide on Disney group logistics.</a></p>
+    <p>Planning for a group of 10+? See our guide on Disney group logistics.</p>
   </section>
 
   <section id="photography">

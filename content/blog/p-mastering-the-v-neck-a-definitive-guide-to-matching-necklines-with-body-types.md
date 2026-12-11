@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>In my years of consulting on professional wardrobes, I've noticed a recurring pattern: men and women with broader faces or shorter necks often feel "stifled" in standard collars. Data from retail fit studies suggests that approximately 65% of consumers find V-necks more comfortable for daily wear because they alleviate pressure on the trachea. But the real magic lies in the <strong>Verticality Principle</strong>. By exposing a small portion of the upper chest, you’re adding perceived inches to your stature.</p>
 
-    <img src="/placeholder.svg" alt="Comparison of crew neck vs v-neck showing the elongating effect on the neck and torso">
-
     <p>What's interesting is how this neckline interacts with facial structure. If you have a square jawline or a round face, the angularity of the "V" provides a sharp contrast that balances out soft or overly boxy features. It’s a subtle architectural trick that most people use without realizing why it works.</p>
   </section>
 
@@ -82,8 +80,6 @@ read_time: "5 min read"
     <p>The way a V-neck hangs on your body is 90% determined by the fabric. You could have the perfect cut, but if the material is too thin, it will cling to every "imperfection" you’re trying to hide. Conversely, a fabric that is too stiff won't allow the V-shape to lay flat against the skin.</p>
 
     <p><strong>Pima and Supima Cotton:</strong> These are the gold standards. With longer fibers than standard cotton, they offer a smoother drape and higher durability. They won't lose their shape after three washes—a common frustration with budget-tier shirts. Statistics from textile manufacturers show that Supima cotton is 45% stronger than traditional cotton, which helps the neckline maintain its crisp "V" shape over time.</p>
-
-    <img src="/placeholder.svg" alt="Close-up of high-quality cotton weave versus low-quality blend">
 
     <p><strong>Tri-Blends:</strong> Usually a mix of polyester, cotton, and rayon. These are incredibly soft and have a "vintage" feel. They are great for athletic builds because they stretch and recover. However, if you are looking to hide a bit of a belly, tri-blends can be unforgiving as they tend to be quite clingy.</p>
   </section>

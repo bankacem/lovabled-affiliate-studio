@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>When shopping for a true aficionado, simply buying another graphic tee is often the "lazy" route. What if they already have that design? What if the fit isn't quite right? To truly impress a collector, you have to look at the ecosystem surrounding the shirt—how it’s cared for, how it’s displayed, and how it’s curated. According to recent market data, the global custom t-shirt printing market size was valued at USD 4.31 billion in 2022 and is expected to expand significantly. This tells us one thing: people are more attached to their shirts than ever before.</p>
 
-    <img src="/placeholder.svg" alt="A neatly organized drawer of folded t-shirts using the KonMari method, showing various colors and textures">
-  </section>
+    </section>
 
   <section id="storage">
     <h2>Organization & Storage: Respect the Fabric</h2>
@@ -70,8 +69,7 @@ read_time: "5 min read"
 
     <p>Consider a <strong>Professional Garment Steamer</strong>. Irons can be dangerous; they use direct heat that can melt plastic-based inks (plastisol) common in graphic tees. A steamer uses moist heat to relax fibers without ever touching the print. Pair this with a pH-neutral, cold-water detergent specifically formulated for dark colors. Statistics show that washing in cold water and air-drying can extend the life of a garment by up to 50% compared to high-heat cycles.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a person using a handheld garment steamer on a black graphic t-shirt">
-  </section>
+    </section>
 
   <section id="display">
     <h2>Displaying the Collection: Shirts as Art</h2>
@@ -147,8 +145,7 @@ read_time: "5 min read"
 
     <p>Brands that offer "Cradle to Cradle" certification or Fair Trade sewing are excellent choices. What I've found is that these shirts often use better dyes as well, which means they don't bleed as much in the wash and retain their color longer. It's a win for the planet and a win for the wardrobe.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a clothing tag that says '100% Organic Cotton' and 'Product of Fair Trade'">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>

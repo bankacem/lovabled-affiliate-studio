@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What's interesting is that the very thing we love—that paper-thin feel—is actually the result of microscopic fiber loss over decades. In my experience, the most common killer of vintage collections isn't wear; it's neglectful storage. According to textile conservationists, chemical degradation doubles with every 10-degree increase in temperature. If you’re keeping your collection in a hot attic, you are essentially fast-forwarding the aging process by years.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a vintage t-shirt showing 50/50 blend texture and single stitch hem details">
-  </section>
+    </section>
 
   <section id="cleaning-first">
     <h2>The Golden Rule: Never Store Dirty</h2>
@@ -62,7 +61,7 @@ read_time: "5 min read"
 
     <p><strong>Folding is almost always superior for long-term storage.</strong> However, how you fold matters. A tight "ranger roll" might save space, but it can crack old plastisol prints. The goal is a loose, flat fold with minimal pressure on the graphics. If you absolutely must hang your shirts for display, use wide, padded hangers that mimic the shape of human shoulders. Never, under any circumstances, use thin wire hangers from the dry cleaners.</p>
 
-    <p><a href="/internal-link-vintage-grading-guide">Learn more about grading the condition of vintage garments here.</a></p>
+    <p>Learn more about grading the condition of vintage garments here.</p>
   </section>
 
   <section id="comparison" class="comparison-section">
@@ -121,8 +120,7 @@ read_time: "5 min read"
       <li><strong>Airflow:</strong> While you want to keep dust out, fabric needs to "breathe." Total airtight sealing can sometimes trap residual moisture, leading to "dry rot"—the nightmare scenario where the fabric literally turns to dust.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Graphic showing the ideal temperature and humidity range for textile storage">
-  </section>
+    </section>
 
   <section id="archival-methods">
     <h2>Professional Archival Methods</h2>
@@ -139,7 +137,7 @@ read_time: "5 min read"
 
     <p>Instead, use cedar blocks or lavender sachets. While they don't kill larvae, they act as natural deterrents. For moisture control, I highly suggest placing silica gel packets inside your storage bins—just make sure they don't directly touch the fabric. They are incredibly effective at keeping the relative humidity stable within a micro-environment.</p>
 
-    <p><a href="/internal-link-removing-stains-vintage-tees">Check out our guide on safely removing stains from vintage shirts.</a></p>
+    <p>Check out our guide on safely removing stains from vintage shirts.</p>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

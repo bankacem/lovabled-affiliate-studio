@@ -46,8 +46,6 @@ read_time: "5 min read"
 
     <p>Statistically, the average retiree will spend roughly 20 to 30 years in this new phase. That is a massive chunk of time. When we choose a gift, we should be looking at the <strong>Self-Determination Theory</strong>, which suggests that human well-being hinges on autonomy, competence, and relatedness. A unique retirement gift should touch on one of these pillars. Does it help them master a new skill? Does it connect them with their family? Or does it give them the freedom to explore?</p>
 
-    <img src="/placeholder.svg" alt="A happy retiree packing a suitcase for a new adventure, symbolizing the start of a second act.">
-
     <p>What's interesting is how much the "Gold Watch" trope has died out. In a 2023 survey of HR professionals, only 4% recommended traditional jewelry or timepieces. Modern retirees want utility, adventure, and legacy. They want something that acknowledges they aren't "finishing"—they're pivoting.</p>
   </section>
 
@@ -136,8 +134,6 @@ read_time: "5 min read"
 
     <h3>The "Tribute" Video</h3>
     <p>In the digital age, one of the most powerful gifts is a collaborative video. Using platforms like Tribute or VidDay, you can collect video messages from colleagues past and present, clients, and family members. I’ve seen grown men cry over these. It’s a physical manifestation of their professional impact—something a paycheck never fully captures.</p>
-
-    <img src="/placeholder.svg" alt="A high-quality personalized leather journal with the retiree's initials, symbolizing a new chapter.">
 
     <h3>A Legacy Journal</h3>
     <p>StoryWorth is a brilliant service that emails the retiree a question every week about their life (e.g., "What was your first car?" or "What is the bravest thing you've ever done?"). At the end of the year, their answers are bound into a beautiful hardcover book. It’s a gift for the retiree, but ultimately, it’s a gift for their descendants.</p>

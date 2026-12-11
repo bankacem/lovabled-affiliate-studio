@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What started as a fashion statement has transformed into a functional necessity. Modern athletes realized that the restrictive nature of high-collared shirts wasn't just uncomfortable; it was a thermal bottleneck. By lowering the neckline, manufacturers tapped into a simple physiological reality: the upper chest is a primary heat dissipation zone. When you're crushing a set of heavy deadlifts or sprinting through a HIIT circuit, that extra bit of skin exposure translates to better thermoregulation.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of a high-performance V-neck workout shirt showing the reinforced stitching and breathable fabric texture">
-
     <p>In my years observing fitness trends, the shift toward V-necks hasn't just been about aesthetics. It’s about the "V-taper"—that coveted silhouette where the shoulders look wide and the waist looks narrow. The geometry of a V-neck naturally draws the eye downward and outward, emphasizing the deltoids. It's a subtle psychological boost; when you look better in the mirror, you often train harder.</p>
   </section>
 
@@ -139,8 +137,7 @@ read_time: "5 min read"
 
     <p>For a traditional gym look, pair a heathered grey V-neck with black 7-inch inseam shorts. It's a classic combination that never fails. If you’re heading out after, swapping the gym shorts for a pair of tapered joggers or dark denim instantly elevates the look. Just ensure the "V" isn't too deep—aim for a cut that ends no more than two inches below your collarbone for a professional, athletic appearance.</p>
 
-    <img src="/placeholder.svg" alt="Man wearing a charcoal V-neck workout shirt with black joggers in a modern gym setting">
-  </section>
+    </section>
 
   <section id="care-guide">
     <h2>Maintenance and Longevity Tips</h2>

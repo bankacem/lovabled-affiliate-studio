@@ -46,8 +46,6 @@ read_time: "5 min read"
 
     <p>In my years of observing consumer trends, I’ve seen the "Experience Economy" shift into the "Personalization Economy." According to a study by Deloitte, 1 in 4 consumers are willing to pay more for a personalized product. When you put a cherished memory—perhaps a grainy photo of a 1980s family road trip or a high-def shot of a beloved pet—onto a wearable garment, you aren't just giving clothes. You’re giving a conversation starter.</p>
 
-    <img src="/placeholder.svg" alt="A person smiling while opening a gift box containing a custom T-shirt featuring a photo of their dog">
-
     <p>What’s interesting is that these shirts often outlast the trends. While a fashionable jacket might go out of style in two seasons, a shirt featuring a daughter’s first steps or a vintage wedding photo becomes a family heirloom. It’s functional nostalgia.</p>
   </section>
 
@@ -132,8 +130,7 @@ read_time: "5 min read"
       <li><strong>Transparent Backgrounds:</strong> If you only want the person or pet in the photo (and not the messy living room background), use a tool to remove the background and save it as a PNG. This creates a much cleaner, professional "merch" look.</li>
     </ol>
 
-    <img src="/placeholder.svg" alt="Side-by-side comparison of a low-resolution blurry photo print vs a high-resolution sharp photo print on a t-shirt">
-  </section>
+    </section>
 
   <section id="occasions">
     <h2>When to Gift a Photo Shirt: Beyond Birthdays</h2>

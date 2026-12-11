@@ -59,8 +59,7 @@ read_time: "5 min read"
     <p><em>A word of caution:</em> This is a one-way street. Once you've shrunk those fibers, "un-shrinking" them is a tedious process involving baby shampoo and a lot of prayer. If the shirt has a screen-printed graphic, turn it inside out to prevent the design from cracking under the intense heat.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="Close up of cotton fabric fibers showing the weave density before and after shrinking">
-    </div>
+      </div>
   </section>
 
   <section id="knots-and-ties">
@@ -88,8 +87,7 @@ read_time: "5 min read"
     </ul>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="Demonstration of using a cinch clip on the back of an oversized linen shirt to create a fitted waist">
-    </div>
+      </div>
   </section>
 
   <section id="adhesive-solutions">

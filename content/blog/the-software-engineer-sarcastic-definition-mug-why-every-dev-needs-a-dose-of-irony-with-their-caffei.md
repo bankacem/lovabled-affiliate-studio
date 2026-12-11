@@ -4,7 +4,7 @@ slug: "the-software-engineer-sarcastic-definition-mug-why-every-dev-needs-a-dose
 description: "Walk into any high-growth tech firm—from the giants in Mountain View to a three-person startup in a garage—and you’ll likely see a specific brand of humor sitting on the desks. It’s dry, slightly cynical, and usually printed on a 15oz ceramic vessel. But why do software engineers gravitate toward sa"
 category: "Mugs & Drinkware"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/bb583948183af242bb82.webp"
 image_alt: "The Software Engineer Sarcastic Definition Mug: Why Every Dev Needs a Dose of Irony with Their Caffeine"
 date: "2026-03-07"

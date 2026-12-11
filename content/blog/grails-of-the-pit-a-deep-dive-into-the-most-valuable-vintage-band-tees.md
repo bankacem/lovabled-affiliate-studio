@@ -4,7 +4,7 @@ slug: "grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees"
 description: "Walking through a flea market a decade ago, you might have snagged a thrashed 1992 Nirvana \\\"Sliver\\\" shirt for twenty bucks. Today? That same piece of cotton could easily net you $2,000 or more. The vintage band tee market has transitioned from a subculture obsession into a high-stakes investment are"
 category: "Vintage & Retro"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/85e7d2b0d0d15a411c49.webp"
 image_alt: "Grails of the Pit: A Deep Dive Into the Most Valuable Vintage Band Tees"
 date: "2026-04-24"
@@ -47,8 +47,7 @@ read_time: "5 min read"
 
     <p>What’s fascinating is the psychological shift in what we value. Collectors aren't looking for pristine, "deadstock" items anymore. They want the "thrashed" look—the dry rot, the holes, the cracked ink, and the "paper-thin" feel that only comes from thirty years of wear and wash cycles. This "patina" tells a story that a modern reprint simply cannot replicate.</p>
 
-    <img src="/placeholder.svg" alt="A rack of faded vintage band t-shirts showing various rock and metal graphics from the 1980s and 1990s">
-  </section>
+    </section>
 
   <section id="what-makes-value">
     <h2>Anatomy of a Grail: What Drives the Price?</h2>
@@ -63,8 +62,7 @@ read_time: "5 min read"
     <h3>3. Graphic Complexity</h3>
     <p>All-over prints (AOP) are the undisputed kings of the market. These are shirts where the graphic covers the entire front, back, and sometimes the sleeves. Brands like <em>Liquid Blue</em> mastered this in the 90s, and their Grateful Dead and Iron Maiden prints are now legendary. The more ink on the shirt, the higher the price tag.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of a single-stitch hem and a vintage Giant brand tag on a black t-shirt">
-  </section>
+    </section>
 
   <section id="heavy-hitters">
     <h2>The Heavy Hitters: Rock, Metal, and Grunge Icons</h2>
@@ -140,8 +138,7 @@ read_time: "5 min read"
 
     <p>Another red flag? The smell. <a href="/blog/the-digital-time-machine-how-to-use-ai-to-create-authentic-vintage-graphics" class="auto-link internal-link" title="The Digital Time Machine: How to Use AI to Create Authentic Vintage Graphics">Authentic vintage</a> has a specific "old" scent—a mix of dust and aged cotton. If a shirt looks 30 years old but smells like fresh factory chemicals, walk away.</p>
 
-    <img src="/placeholder.svg" alt="Difference between a real vintage screen print crackle and a modern fake distressing">
-  </section>
+    </section>
 
   <section id="preservation">
     <h2>Preserving Your Investment: Care and Storage</h2>

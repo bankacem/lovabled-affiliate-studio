@@ -4,7 +4,7 @@ slug: "p-canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning
 description: "Follow a practical Canva t-shirt design workflow covering canvas size, typography, layers, transparent exports, mockups, and print-ready artwork."
 category: "Design & AI Tools"
 tags: ["Canva t-shirt design", "print-ready artwork", "shirt design tutorial"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/557ee090afb7b65ca4ee.webp"
 image_alt: "Canva workflow for creating a print-ready t-shirt design"
 date: "2026-06-08"

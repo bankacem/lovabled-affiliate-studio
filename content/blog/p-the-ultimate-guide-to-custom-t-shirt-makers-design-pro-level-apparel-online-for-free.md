@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-custom-t-shirt-makers-design-pro-level-apparel-on
 description: "Compare custom t-shirt makers by templates, editing controls, file export, personalization, mockups, pricing, and print readiness before ordering."
 category: "Design & AI Tools"
 tags: ["custom t-shirt makers", "shirt design tools", "print on demand"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/3ae2e833cd06c81fca85.webp"
 image_alt: "Custom t-shirt maker interface for preparing apparel artwork"
 date: "2026-05-02"

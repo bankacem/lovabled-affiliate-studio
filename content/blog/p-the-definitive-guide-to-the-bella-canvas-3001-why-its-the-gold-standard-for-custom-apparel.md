@@ -4,7 +4,7 @@ slug: "p-the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard
 description: "Walk into any high-end boutique or scroll through a successful merch shop, and you’re likely staring at a Bella Canvas 3001. It’s the shirt that effectively ended the \\\"heavyweight, boxy t-shirt\\\" era of the 90s. Often referred to as the Unisex Jersey Short Sleeve Tee, this garment was designed to bri"
 category: "Home Decor"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/4c2075bdab7505d255c6.webp"
 image_alt: "The Definitive Guide to the Bella Canvas 3001: Why It’s the Gold Standard for Custom Apparel"
 date: "2026-06-23"
@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What's interesting is how the industry shifted because of this specific SKU. Before the 3001 became ubiquitous, custom t-shirts were often stiff, scratchy, and fit like a cardboard box. Bella Canvas pivoted toward a slim-profile, soft-hand feel that made people actually want to wear "swag" on the weekend. In my experience, if a client is worried about their brand looking "cheap," the 3001 is the immediate antidote.</p>
 
-    <img src="/placeholder.svg" alt="Model wearing a black Bella Canvas 3001 showing the modern retail fit and side seams">
-  </section>
+    </section>
 
   <section id="material-science">
     <h2>Material Science: Airlume Combed and Ring-Spun Cotton</h2>
@@ -71,8 +70,7 @@ read_time: "5 min read"
 
     <p>Side seams allow the shirt to be tailored to the body. It features a slightly fitted sleeve and a torso that doesn't flare out at the waist. In the industry, we call this a "Retail Fit." It’s designed to look like something you’d buy at Nordstrom or Urban Outfitters rather than a gas station. If you’re between sizes, I usually recommend sizing up, as the 3001 leans toward a modern, slimmer cut.</p>
 
-    <img src="/placeholder.svg" alt="Close up detail of the side-seaming and shoulder taping on a Bella Canvas 3001">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: How the 3001 Stacks Up</h2>
@@ -147,8 +145,7 @@ read_time: "5 min read"
 
     <p>What I've found is that the "Heather CVC" colors (a blend of cotton and poly) are actually some of the softest shirts on the planet. If you are looking for that "favorite old t-shirt" feel right out of the box, the 3001 Heather Navy or Dark Grey Heather is the way to go.</p>
 
-    <img src="/placeholder.svg" alt="A grid of various Bella Canvas 3001 color swatches including heathers and solids">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>

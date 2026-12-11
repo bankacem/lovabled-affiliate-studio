@@ -46,8 +46,6 @@ read_time: "5 min read"
 
     <p>What’s interesting is that the 90s occupied a sweet spot where screen printing technology became advanced enough to handle complex, oversized graphics (the "all-over print"), yet the base garments were still built to last. According to industry resale data from platforms like Gem and eBay, the vintage t-shirt market has seen a 450% increase in search volume over the last five years. We aren't just buying old clothes; we’re buying "wearable real estate."</p>
 
-    <img src="/placeholder.svg" alt="A collection of faded 90s vintage t-shirts hanging on a rack showing various brand tags like Giant and Brockum">
-
     <p>In my experience, the appeal lies in the <strong>hand-feel</strong>. A 30-year-old cotton shirt has undergone thousands of microscopic structural changes. The fibers have relaxed, the neck ribbing has softened, and the ink has integrated into the fabric rather than sitting on top of it. You simply cannot replicate this with modern "distressed" replicas.</p>
   </section>
 
@@ -125,8 +123,6 @@ read_time: "5 min read"
     <p>While band tees get the most headlines, the 90s saw the birth of modern streetwear. Brands like <strong>Stüssy</strong>, <strong>FUBU</strong>, and <strong>Pelle Pelle</strong> redefined what a t-shirt could represent. Stüssy, in particular, utilized "International Stüssy Tribe" graphics that are now worth thousands.</p>
 
     <p>Here's the thing: 90s streetwear was characterized by the "oversized" movement. In the late 90s, brands shifted away from the standard blanks and started "cut and sew" operations. This meant the fits became much larger. A 1998 <strong>Ecko Unltd</strong> or <strong>Tommy Hilfiger</strong> shirt in size Large will often fit like a modern XXL. This "big fit" is currently the most sought-after silhouette in the vintage community.</p>
-
-    <img src="/placeholder.svg" alt="Close up of a 1990s Stüssy tag with the signature script logo">
 
     <p>You might be wondering: <em>"Why do people care about a Tommy Hilfiger t-shirt?"</em> It’s about the cultural crossover. In the 90s, Hilfiger was adopted by the hip-hop community (famously by Grand Puba and Aaliyah), turning a "preppy" sailing brand into an urban staple. That friction—between the brand's intended audience and its actual users—is what gives 90s vintage its soul.</p>
   </section>

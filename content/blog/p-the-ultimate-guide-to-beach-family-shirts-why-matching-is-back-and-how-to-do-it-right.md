@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-beach-family-shirts-why-matching-is-back-and-how-
 description: "Walking down the boardwalk, you’ve seen them: the family of six clad in identical hibiscus prints. While some might dismiss it as \\\"cheesy,\\\" there is a deep-rooted psychological driver behind the matching beach shirt phenomenon. It’s about identity and belonging. When a family dresses in a cohesive t"
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/e0fd14bd5de7c854be41.webp"
 image_alt: "The Ultimate Guide to Beach Family Shirts: Why Matching is Back and How to Do It Right"
 date: "2026-07-08"
@@ -46,8 +46,7 @@ read_time: "5 min read"
 
     <p>What's interesting is how this trend has shifted from the rigid "everyone wears the exact same white t-shirt" to a more nuanced approach. Modern families are opting for color palettes or complementary patterns. According to retail data from 2023, the market for "coordinated family apparel" saw a 14% year-over-year increase, largely driven by the "Instagrammability" of vacations. But beyond the likes on social media, these shirts act as a functional safety tool. In a crowded seaside resort, spotting your three-year-old in a sea of tourists is significantly easier when they are wearing a unique, high-visibility family pattern.</p>
 
-    <img src="/placeholder.svg" alt="A multi-generational family walking on the beach wearing coordinated blue and white linen shirts">
-  </section>
+    </section>
 
   <section id="fabrics">
     <h2>Fabric Science: Choosing Comfort Over "Itchy"</h2>
@@ -139,8 +138,7 @@ read_time: "5 min read"
 
     <p>Instead, aim for 20 minutes before sunset. The light is soft, warm, and flattering for all skin tones. If your shirts have a busy pattern, keep the background simple—the dunes or the shoreline are better than a crowded boardwalk. Also, consider the "wind factor." If you are wearing loose linen shirts, they will catch the breeze. This can look majestic and airy, or it can make you look twice your size if the wind blows toward the camera. Always stand at a slight angle to the wind to allow the fabric to drape naturally.</p>
 
-    <img src="/placeholder.svg" alt="A family of four laughing on the beach at sunset, wearing coordinated light blue patterned shirts">
-  </section>
+    </section>
 
   <section id="shopping-tips">
     <h2>Smart Shopping: Quality vs. Disposable Fashion</h2>

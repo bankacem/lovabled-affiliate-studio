@@ -4,7 +4,7 @@ slug: "the-renaissance-of-the-great-outdoors-why-retro-national-park-souvenir-st
 description: "There is something deeply grounding about a 1970s-style sunset over a jagged mountain range. In a world characterized by rapid technological shifts and digital fatigue, the \\\"Retro National Park\\\" aesthetic has moved beyond simple souvenirs into a dominant force in graphic design. Why is this happenin"
 category: "Gifts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/35a1555a45a774f93049.webp"
 image_alt: "The Renaissance of the Great Outdoors: Why Retro National Park Souvenir Stickers Are Dominating Design Trends"
 date: "2026-03-13"

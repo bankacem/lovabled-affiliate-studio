@@ -47,8 +47,7 @@ read_time: "5 min read"
 
     <p>Historically, T-shirt construction was a simpler affair. Before the mid-1990s, the machinery used to finish hems—the bottom of the shirt and the ends of the sleeves—typically utilized a single needle. This produced a visible line of thread on the outside and a "blind stitch" or overlock pattern on the inside. As global manufacturing scaled and consumer demand for "rugged" clothing grew, brands shifted toward the double-needle coverstitch. This change wasn't just a stylistic choice; it was an industrial evolution.</p>
 
-    <img src="/placeholder.svg" alt="Close-up comparison of a single stitch hem versus a double stitch hem on a cotton T-shirt">
-  </section>
+    </section>
 
   <section id="what-is-single-stitch">
     <h2>The Single Stitch: A Relic of the 20th Century</h2>
@@ -144,8 +143,7 @@ read_time: "5 min read"
       <li><strong>International Manufacturing:</strong> Some smaller factories in Southeast Asia continued using single-needle machines well into the 2000s for local markets.</li>
     </ol>
 
-    <img src="/placeholder.svg" alt="Internal view of a blind stitch hem showing the interlocking overlock pattern found on vintage shirts">
-  </section>
+    </section>
 
   <section id="collectors-perspective">
     <h2>The Collector's Perspective: Value and Market Trends</h2>

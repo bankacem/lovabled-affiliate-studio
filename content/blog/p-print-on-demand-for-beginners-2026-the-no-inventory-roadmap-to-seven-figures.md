@@ -7,7 +7,7 @@ tags:
   - print on demand
   - POD business
   - Etsy print on demand
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/338f546e00983a897c3f.webp"
 image_alt: "Print-on-demand T-shirt sample with a centered graphic design"
 date: "2026-05-10"

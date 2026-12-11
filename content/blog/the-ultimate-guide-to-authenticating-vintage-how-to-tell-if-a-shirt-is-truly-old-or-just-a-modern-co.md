@@ -4,7 +4,7 @@ slug: "the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-tr
 description: "Walking into a thrift store or browsing an online marketplace can feel like a high-stakes scavenger hunt. With the \\\"vintage\\\" aesthetic currently dominating fashion trends, the market is flooded with \\\"retro-inspired\\\" shirts that look old but were actually printed in a factory last Tuesday. Distinguis"
 category: "Vintage & Retro"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/917e27f9bc3a30969787.webp"
 image_alt: "The Ultimate Guide to Authenticating Vintage: How to Tell if a Shirt is Truly Old or Just a Modern Copy"
 date: "2026-04-26"
@@ -47,8 +47,7 @@ read_time: "5 min read"
 
     <p>What's interesting is that the vintage market has seen an unprecedented surge in value. A rare 1990s Grateful Dead shirt can fetch upwards of $1,000, while a modern reproduction is worth essentially nothing to a collector. To navigate this world, you need to look at the "bones" of the shirt—the stitching, the fabric weight, and the specific brand of the blank tag used. This isn't just about fashion; it's about historical preservation and investment.</p>
 
-    <img src="/placeholder.svg" alt="A close-up of a vintage t-shirt collection showing various faded colors and cracked graphics.">
-  </section>
+    </section>
 
   <section id="single-stitch">
     <h2>The <a href="/blog/the-holy-grail-of-cotton-most-valuable-vintage-t-shirts-to-collect-in-2026" class="auto-link internal-link" title="The Holy Grail of Cotton: Most Valuable Vintage T-Shirts to Collect in 2026">Holy Grail</a>: <a href="/blog/p-single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication" class="auto-link internal-link" title="Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication">Single Stitch</a> Construction</h2>
@@ -67,8 +66,7 @@ read_time: "5 min read"
     <h3>Screen Stars and Blue Bars</h3>
     <p>Screen Stars is perhaps the most famous vintage blank brand. Their "Best" line (usually 50/50 cotton-poly) and the "blue bar" Champion tags are synonymous with the 1980s. By the 90s, tags became larger, often featuring more colorful branding and "Made in USA" prominently displayed. What I've found is that if the tag is printed directly onto the neck (tagless), the shirt is almost certainly made after 2005.</p>
 
-    <img src="/placeholder.svg" alt="Comparison of a 1980s Screen Stars tag versus a modern 2020s printed neck label.">
-  </section>
+    </section>
 
   <section id="fabric-composition">
     <h2>Material Evidence: Poly-Blends vs. Heavy Cotton</h2>
@@ -136,8 +134,7 @@ read_time: "5 min read"
 
     <p>For example, if you buy a Pink Floyd <i>Dark Side of the Moon</i> shirt at a mall today, the copyright will still say 1973. To verify the date of the shirt, you must cross-reference the copyright date with the stitching and the tag. If you see a 1980 copyright on a shirt with a "Made in Honduras" tag and double stitching, you are looking at a modern reprint of a classic design.</p>
 
-    <img src="/placeholder.svg" alt="A close-up of a copyright date at the bottom of a graphic, showing small text next to the artist's signature.">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>

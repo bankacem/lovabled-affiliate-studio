@@ -4,7 +4,7 @@ slug: "p-the-ultimate-guide-to-family-reunion-shirts-why-unity-never-goes-out-of
 description: "Plan family reunion shirts with practical advice on themes, wording, colors, sizing, order deadlines, and designs that work for every age group."
 category: "Birthdays & Parties"
 tags: ["family reunion shirts", "group shirts", "family event ideas"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/aa6564704b5520abd08c.webp"
 image_alt: "Coordinated family reunion shirt design ideas"
 date: "2026-07-04"
@@ -44,8 +44,6 @@ read_time: "5 min read"
 
     <p>When you put on that shirt, you’re adopting a temporary uniform that says, "I belong here." In sociology, this is known as <i>in-group signaling</i>. For children, it provides a sense of security in large crowds. For the elders, it’s a point of pride. From a practical standpoint, if you’re hosting a reunion at a theme park like Disney World or a crowded beach in Destin, these shirts are a tactical necessity. Spotting a wandering toddler or a stray uncle becomes exponentially easier when they are wearing a bright, identifiable design.</p>
 
-    <img src="/placeholder.svg" alt="Large multi-generational family wearing matching blue shirts laughing during a backyard barbecue">
-
     <p>What's interesting is how these garments evolve into heirlooms. A shirt from the 1998 Miller Family Reunion isn't just old cotton; it’s a time capsule. It represents the last time Great-Grandpa Joe was at the head of the table. In my years of consulting on group apparel, I’ve found that the most successful reunions are those where the shirt design tells a story rather than just listing names.</p>
   </section>
 
@@ -70,8 +68,7 @@ read_time: "5 min read"
       <li><strong>Heat Transfer/Vinyl:</strong> Best for "DIY" projects or adding individual names to the back of shirts. It’s durable but can feel like a "plastic plate" on your chest if the design is too large.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="Close up of a screen printing press with yellow ink being applied to a navy t-shirt">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison: Custom Apparel Methods</h2>

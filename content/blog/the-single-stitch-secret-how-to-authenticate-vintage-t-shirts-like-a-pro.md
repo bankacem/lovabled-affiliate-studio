@@ -4,7 +4,7 @@ slug: "the-single-stitch-secret-how-to-authenticate-vintage-t-shirts-like-a-pro"
 description: "If you've spent any time scouring thrift stores or browsing high-end vintage shops on Instagram, you've likely heard the term \\\"single stitch\\\" thrown around like it’s some kind of sacred relic. To the uninitiated, it sounds like technical jargon. To the collector, it’s the difference between a $5 thr"
 category: "Vintage & Retro"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/0516c69805888123c886.webp"
 image_alt: "The Single Stitch Secret: How to Authenticate Vintage T-Shirts Like a Pro"
 date: "2026-02-22"

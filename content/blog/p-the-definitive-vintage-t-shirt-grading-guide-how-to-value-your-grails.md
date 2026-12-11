@@ -45,8 +45,6 @@ read_time: "5 min read"
 
     <p>What’s fascinating is that unlike the comic book or coin world, "perfect" isn't always the highest value. In my years of sourcing, I’ve seen 90s grunge tees sell for double their deadstock price simply because they had the perfect "sun-fade" and neck fraying. This is what we call <em>character-based grading</em>. However, for the professional reseller or the serious collector, a standardized system is necessary to facilitate trust in online transactions.</p>
 
-    <img src="/placeholder.svg" alt="Close up of a vintage single stitch hem on a 1980s t-shirt showing thread texture">
-
     <p>According to recent market reports, the vintage second-hand market is projected to reach $82 billion by 2026. As the stakes get higher, the margin for error in grading gets thinner. If you mis-tag a shirt as "Mint" when it has a hidden pinhole under the arm, you aren't just losing a sale; you're losing your reputation.</p>
   </section>
 
@@ -78,8 +76,7 @@ read_time: "5 min read"
       <li><strong>The Side Seams:</strong> Is the shirt tubular (one piece of fabric) or does it have side seams? Many collectors prefer tubular construction as it prevents the "twisting" effect often seen in cheaper modern garments.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A side-by-side comparison of a cracked screen print versus a pristine puff print">
-  </section>
+    </section>
 
   <section id="cracking-vs-dry-rot">
     <h2>Fatal Flaws: Cracking, Patina, and the Dreaded Dry Rot</h2>
@@ -139,8 +136,6 @@ read_time: "5 min read"
     <p>Let's talk numbers. Data from auction houses specializing in pop culture memorabilia shows that a move from a C7 to a C9 can result in a 300% price increase. For example, a 1992 Iron Maiden "Fear of the Dark" tour shirt in C6 condition might fetch $150. That same shirt, if C10 Deadstock, has been known to clear $600+ at specialized auctions.</p>
 
     <p>But here is the kicker: <em>provenance</em> can override grading. If a shirt was owned by a band member or worn at a historic concert (with photo proof), the grade becomes secondary. In most cases, however, you aren't selling a piece of history; you're selling a garment. Accurate grading ensures you don't leave money on the table or deal with a headache-inducing return process.</p>
-
-    <img src="/placeholder.svg" alt="A stack of folded vintage t-shirts organized by color and fade level">
 
     <p>In my experience, the most successful sellers are the ones who are "brutally honest." If there is a hole the size of a grain of rice, find it, photograph it, and drop the grade. Transparency builds a loyal customer base that will trust your "Mint" claims when you actually have one.</p>
   </section>
