@@ -208,4 +208,12 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Specs:</strong> Check full color cards and garment specs on the <a href="https://www.bellacanvas.com/product/3001/Unisex-Jersey-Short-Sleeve-Tee.html" target="_blank" rel="noopener noreferrer">Bella+Canvas 3001 Official Product Page</a> and <a href="https://www.printful.com/custom/mens/t-shirts/unisex-staple-t-shirt-bella-canvas-3001" target="_blank" rel="noopener noreferrer">Printful 3001 Catalog</a>.</li>
+      <li><strong>Compare Blanks:</strong> See how the 3001 stacks up against the <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a> and <a href="/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world">Gildan 5000</a>, or pick a supplier in <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a>.</li>
+    </ul>
+  </section>
 </article>

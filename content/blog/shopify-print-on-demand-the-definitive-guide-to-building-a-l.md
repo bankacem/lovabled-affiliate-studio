@@ -183,4 +183,12 @@ read_time: "8 min read"
   </section>
 
   <p>For the broader business picture beyond Shopify, see our <a href="/blog/the-ultimate-guide-to-print-on-demand-in-2025-start-your-business-today">print on demand business guide</a>.</p>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Pricing:</strong> Verify current plan rates and payment fees on <a href="https://www.shopify.com/pricing" target="_blank" rel="noopener noreferrer">Shopify Official Pricing</a> and the <a href="https://apps.shopify.com/" target="_blank" rel="noopener noreferrer">Shopify App Store</a>.</li>
+      <li><strong>Build Your Catalog:</strong> Choose your fulfillment partner in <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a> and pick winning blanks in our <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001</a> and <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a> guides.</li>
+    </ul>
+  </section>
 </article>
