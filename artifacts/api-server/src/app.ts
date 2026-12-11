@@ -75,30 +75,4 @@ app.use("/api/designs", async (_req, _res, next) => {
 
 app.use("/api", router);
 
-app.use(
-  (
-    err: unknown,
-    _req: express.Request,
-    res: express.Response,
-    _next: express.NextFunction,
-  ) => {
-    logger.error({ err }, "Unhandled API error");
-    if (res.headersSent) return;
-    const status =
-      typeof err === "object" &&
-      err !== null &&
-      "status" in err &&
-      typeof (err as { status?: unknown }).status === "number"
-        ? (err as { status: number }).status
-        : 500;
-    const message =
-      process.env.NODE_ENV === "production" && status >= 500
-        ? "Internal server error"
-        : err instanceof Error
-          ? err.message
-          : "Internal server error";
-    res.status(status).json({ error: message });
-  },
-);
-
 export default app;
