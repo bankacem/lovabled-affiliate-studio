@@ -205,6 +205,37 @@ read_time: "5 min read"
     </div>
   </section>
 
+  
+  <section id="gildan5000-mistakes-2026">
+    <h2>3 Common Mistakes When Using Gildan 5000 for POD</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Mistake</th><th>Why It Hurts Conversions</th><th>2026 Fix</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Marketing It as "Ultra-Soft Boutique"</strong></td><td>Gildan 5000 is 5.3 oz open-end carded cotton—sturdy, not silky</td><td>Market it honestly as a classic, durable, midweight unisex tee (or upgrade to Gildan 64000 / Bella+Canvas 3001 for softness)</td></tr>
+          <tr><td><strong>Using Ultra-Fine Photographic DTG Art</strong></td><td>Coarser cotton fibers absorb fine details less crisply than ring-spun cotton</td><td>Use bold typography, screen-print style graphics, or DTF transfers for razor-sharp edges</td></tr>
+          <tr><td><strong>Ignoring Bulk Discounts for Events</strong></td><td>Paying 1-unit POD prices for 25+ family reunion or team shirts</td><td>Use Printful (up to 43% off at 25+ units) or Printify bulk orders to slash unit costs</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">What is the difference between Gildan 5000 and Gildan 64000?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Gildan 5000 is heavier (5.3 oz) carded cotton with a classic boxy fit, ideal for budget merch and bulk events. Gildan 64000 (Softstyle) is lighter (4.5 oz) ring-spun cotton with a noticeably softer hand-feel and smoother DTG print surface.</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How much does Gildan 5000 cost on Printful vs Printify in 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">In late 2026, Gildan 5000 starts around $9.44 on Printful (S–XL DTG) and from $8.80 on Printify (dropping to ~$5.92 with Printify Premium).</p>
+      </div>
+    </div>
+  </section>
   <section id="official-sources">
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
