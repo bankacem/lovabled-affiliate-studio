@@ -5,10 +5,10 @@ description: "Walking through a thrift store today, you might see a \\\"distress
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/5cba8245c578d4b7c1d1.webp"
+image: "/blog-images/vintage-80s-band-shirts-2026.webp"
 image_alt: "The Ultimate Guide to Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail"
 date: "2026-07-21"
-updated: "2026-07-21"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -36,6 +36,22 @@ read_time: "5 min read"
       <li>Proper care involves zero heat and minimal washing to preserve thinning fabric.</li>
     </ul>
   </div>
+
+  <section id="vintage-80s-band-2026">
+    <h2>1980s vs. 1990s Band Tee Quick Identification Chart (2026)</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>1980s Tour Merch</th><th>1990s Tour Merch</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Fabric Blend</strong></td><td>Mostly 50/50 cotton-polyester (paper-thin, soft)</td><td>Heavier 100% cotton (boxier streetwear fit)</td></tr>
+          <tr><td><strong>Sizing</strong></td><td>Runs 1–2 sizes smaller than modern US sizes</td><td>Closer to modern true-to-size / boxy</td></tr>
+          <tr><td><strong>Common Tags</strong></td><td>Screen Stars, Spring Ford, Ched, Knits by Hanes</td><td>Giant, Brockum, Winterland, Fruit of the Loom</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section id="cultural-significance">
     <h2>The Cultural Weight of the 80s Band Tee</h2>
@@ -181,5 +197,21 @@ read_time: "5 min read"
         <p itemprop="text">Absolutely. Dry rot occurs when a shirt (usually 100% black cotton) has been stored in a damp environment, causing the fibers to break down. If you pull the fabric and it rips like paper, it has dry rot and is unfortunately unwearable.</p>
       </div>
     </div>
+  </section>
+
+  <section id="vintage-80s-faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Why do authentic 1980s band t-shirts run so small?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">1980s 50/50 blanks (like Screen Stars) were cut slimmer and shorter than modern tees—an 80s XL often measures around 20–21 inches pit-to-pit, closer to a modern Medium or slim Large.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Related Vintage Band Guides</h2>
+    <ul>
+      <li>Compare eras in <a href="/blog/the-definitive-guide-to-vintage-90s-t-shirt-brands-from-thrift-store-grails-to-investment-assets">Vintage 90s T-Shirt Brands</a> and <a href="/blog/grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees">Most Valuable Vintage Band Tees</a>.</li>
+    </ul>
   </section>
 </article>
