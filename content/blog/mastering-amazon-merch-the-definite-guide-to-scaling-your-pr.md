@@ -192,4 +192,12 @@ read_time: "8 min read"
       </div>
     </div>
   </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Resources:</strong> Check current royalty tables and content policies directly on <a href="https://merch.amazon.com/resource/201858630" target="_blank" rel="noopener noreferrer">Amazon Merch on Demand Royalties</a> and the <a href="https://merch.amazon.com/landing" target="_blank" rel="noopener noreferrer">Amazon Merch Portal</a>.</li>
+      <li><strong>Diversify Your Income:</strong> Expand beyond Amazon with our <a href="/blog/teepublic-review-is-this-print-on-demand-giant-still-profita">TeePublic Review</a>, <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify POD Guide</a>, and <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful Comparison</a>.</li>
+    </ul>
+  </section>
 </article>

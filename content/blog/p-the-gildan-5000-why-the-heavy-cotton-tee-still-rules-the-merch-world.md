@@ -204,4 +204,12 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Specs:</strong> Check garment specifications on the <a href="https://www.gildan.com/us/en/5000-heavy-cotton-adult-t-shirt-en_us/" target="_blank" rel="noopener noreferrer">Gildan 5000 Official Product Page</a> and <a href="https://www.printful.com/custom/mens/t-shirts/unisex-classic-tee-gildan-5000" target="_blank" rel="noopener noreferrer">Printful Gildan 5000 Catalog</a>.</li>
+      <li><strong>Compare Blanks:</strong> See how the Gildan 5000 compares to the <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001</a> and <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a>, or compare suppliers in <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a>.</li>
+    </ul>
+  </section>
 </article>

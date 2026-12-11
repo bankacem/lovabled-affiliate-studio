@@ -230,4 +230,12 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Specs:</strong> Verify garment-dyed shades and sizing on the <a href="https://www.comfortcolors.com/us/en/1717-heavyweight-adult-tee-en_us/" target="_blank" rel="noopener noreferrer">Comfort Colors 1717 Official Page</a> and <a href="https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717" target="_blank" rel="noopener noreferrer">Printful 1717 Product Page</a>.</li>
+      <li><strong>Compare Blanks:</strong> Compare lightweight vs. budget options in our <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001 Review</a>, <a href="/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world">Gildan 5000 Review</a>, and <a href="/blog/sublimation-vs-dtf-which-printing-method-wins-in-2024">Sublimation vs DTF Guide</a>.</li>
+    </ul>
+  </section>
 </article>

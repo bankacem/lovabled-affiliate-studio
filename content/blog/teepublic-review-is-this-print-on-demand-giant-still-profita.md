@@ -196,4 +196,12 @@ read_time: "9 min read"
       </div>
     </div>
   </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Reference:</strong> Review current artist terms and royalty tables on the <a href="https://www.teepublic.com/faq" target="_blank" rel="noopener noreferrer">TeePublic Artist FAQ</a>.</li>
+      <li><strong>Related Guides:</strong> Compare marketplace payouts with <a href="/blog/mastering-amazon-merch-the-definite-guide-to-scaling-your-pr">Amazon Merch on Demand (2026–2027)</a> or build your own store with <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify Print on Demand</a> and <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a>.</li>
+    </ul>
+  </section>
 </article>

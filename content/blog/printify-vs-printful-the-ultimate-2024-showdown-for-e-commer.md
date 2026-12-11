@@ -215,4 +215,12 @@ read_time: "9 min read"
       </div>
     </div>
   </section>
+
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Pricing:</strong> Verify live catalog rates on <a href="https://www.printful.com/pricing" target="_blank" rel="noopener noreferrer">Printful Pricing</a> and <a href="https://printify.com/pricing/" target="_blank" rel="noopener noreferrer">Printify Pricing</a>.</li>
+      <li><strong>Next Steps:</strong> Compare the top blank tees in our <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001 Review</a>, <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717 Guide</a>, and <a href="/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world">Gildan 5000 Review</a>.</li>
+    </ul>
+  </section>
 </article>
