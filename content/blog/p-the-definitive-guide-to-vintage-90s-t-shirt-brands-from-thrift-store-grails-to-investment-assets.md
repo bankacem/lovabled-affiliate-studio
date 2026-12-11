@@ -5,10 +5,10 @@ description: "Walk into any high-end boutique in SoHo or Silver Lake today, and 
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/6ecdc872f95cab1f8611.webp"
+image: "/blog-images/vintage-90s-t-shirt-brands-2026.webp"
 image_alt: "The Definitive Guide to Vintage 90s T-Shirt Brands: From Thrift Store Grails to Investment Assets"
 date: "2026-07-20"
-updated: "2026-07-20"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -37,6 +37,24 @@ read_time: "5 min read"
       <li>Screen Stars and Fruit of the Loom dominated the "blank" market before 1995.</li>
     </ul>
   </div>
+
+  <section id="vintage-90s-tags-2026">
+    <h2>Top 1990s Vintage T-Shirt Tags &amp; Collector Value Chart (2026)</h2>
+    <p>In 2026, knowing the exact blank tag separates a $25 thrift find from a $400+ collector grail. Here are the most valuable 90s tags to spot:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>90s Tag / Blank</th><th>Peak Era</th><th>Known For</th><th>Key Authenticity Clue</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Giant by Tee Jays / Giant</strong></td><td>1992–1999</td><td>Nirvana, Smashing Pumpkins, 90s rock tours</td><td>Thick 100% cotton; double-sided woven tag on later 90s runs</td></tr>
+          <tr><td><strong>Brockum Worldwide</strong></td><td>1989–1997</td><td>Rolling Stones, Guns N&apos; Roses, Metallica</td><td>Boxy fit; often single stitch early 90s, double stitch mid-90s</td></tr>
+          <tr><td><strong>Screen Stars (Best)</strong></td><td>1980s–1994</td><td>50/50 cotton-poly promo &amp; band tees</td><td>Runs smaller than modern sizing; paper-thin soft vintage drape</td></tr>
+          <tr><td><strong>Hanes Beefy-T / Fruit of the Loom</strong></td><td>1990–1999</td><td>Streetwear, hip-hop, anime &amp; pop culture</td><td>Heavyweight Made in USA cotton with crisp woven care tags</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section id="market-landscape">
     <h2>The 1990s Market Landscape: Why the Obsession?</h2>
@@ -199,5 +217,21 @@ read_time: "5 min read"
         <p itemprop="text">For a classic boxy fit, Hanes Beefy-T is the winner. If you prefer a slimmer, rock-and-roll look, Brockum or Screen Stars are generally the go-to choices.</p>
       </div>
     </div>
+  </section>
+
+  <section id="vintage-90s-faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Which 1990s t-shirt tags are worth the most money in 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Giant, Brockum, Winterland, Liquid Blue, and early Made-in-USA Hanes Beefy-T tags carry the highest collector premiums when paired with sought-after 1990s rock, rap, anime, or movie graphics.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Related Vintage Collector Guides</h2>
+    <ul>
+      <li>Authenticate tags with <a href="/blog/the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-truly-old-or-just-a-modern-co">Authenticating Vintage T-Shirts</a>, check hems in <a href="/blog/single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication">Single Stitch vs Double Stitch</a>, and protect them with <a href="/blog/the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history">Storing Vintage T-Shirts</a>.</li>
+    </ul>
   </section>
 </article>
