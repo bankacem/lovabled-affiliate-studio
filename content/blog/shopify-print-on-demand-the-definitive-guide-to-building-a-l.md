@@ -1,14 +1,14 @@
 ---
-title: "Shopify Print on Demand: Setup Guide (2026)"
+title: "Shopify Print on Demand (2026–2027): Costs & Fees Guide"
 slug: "shopify-print-on-demand-the-definitive-guide-to-building-a-l"
-description: "Shopify print on demand setup guide: how the model works, comparing POD apps on features, store setup steps, product pages that convert, launch checklist."
+description: "Complete 2026–2027 Shopify Print on Demand guide: Basic ($29/mo yearly) vs Grow plans, real fee savings vs Etsy ($2.13/shirt), and Printify/Printful margins."
 category: "Print on Demand Business"
 tags: ["shopify", "print on demand", "ecommerce", "pod business", "online store"]
 author: "Emma Carter"
 image: "/blog-images/shopify-pod-guide.webp"
 image_alt: "Shopify Print on Demand: Setup Guide (2026)"
 date: "2026-07-03"
-updated: "2026-10-09"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "8 min read"
@@ -38,6 +38,32 @@ read_time: "8 min read"
       <li>Transparent shipping times and clear product pages prevent the chargebacks and bad reviews that kill new stores.</li>
     </ul>
   </div>
+
+  <section id="shopify-pod-2026-costs">
+    <h2>Shopify Print on Demand Pricing &amp; Real Fees (2026–2027)</h2>
+    <p>Most new POD brands should start on <strong>Shopify Basic</strong> ($39/month, or <strong>$29/month billed yearly</strong>) with <strong>Shopify Payments</strong> (2.9% + 30¢ per order, 0% extra Shopify transaction fee—using a third-party gateway adds a 2% penalty on Basic). Each product supports up to <strong>2,048 variants</strong> so all sizes and colors fit on one page.</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Channel (on a $29.99 Shirt)</th><th>Platform &amp; Payment Fees</th><th>Fee Savings per Shirt</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Shopify Basic (Shopify Payments)</strong></td><td>~<div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>Print on demand removes inventory risk, but not competition: design quality and niche focus do the heavy lifting.</li>
+      <li>Compare POD apps on catalog, print quality control, shipping footprint, and pricing model — not on star ratings from the apps' own marketing.</li>
+      <li>Always order samples before launch; mockups and real products can look very different.</li>
+      <li>Transparent shipping times and clear product pages prevent the chargebacks and bad reviews that kill new stores.</li>
+    </ul>
+  </div>.17 (2.9% + 30¢)</td><td><strong>Saves ~$2.13/shirt vs Etsy</strong></td></tr>
+          <tr><td><strong>Etsy Marketplace</strong></td><td>~$3.30 (6.5% transaction + ~3% + 25¢ + $0.20 listing)</td><td>Built-in marketplace traffic</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Margin Tip:</strong> Always price 2XL–5XL sizes $2–$6 higher than S–XL to cover supplier upcharges, and compare <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a> paid plans once you pass ~18–20 shirts per month.</p>
+  </section>
+
 
   <section id="how-it-works">
     <h2>How the Shopify POD Model Works</h2>
