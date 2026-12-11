@@ -193,6 +193,38 @@ read_time: "8 min read"
     </div>
   </section>
 
+  
+  <section id="amazon-merch-mistakes-2026">
+    <h2>4 Fatal Mistakes That Get Amazon Merch Accounts Terminated in 2026</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Mistake</th><th>Consequence</th><th>2026 Prevention Step</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Ignoring Trademarked Phrases &amp; Youth Sizes</strong></td><td>Instant rejection or permanent account termination</td><td>Check USPTO TESS for every title, bullet &amp; slogan; never enable Youth sizes on adult/alcohol/sarcastic niches</td></tr>
+          <tr><td><strong>Staying Stuck in the Creator Royalty Tier</strong></td><td>Leaving over $2.40+ per shirt on the table ($2.44 vs $4.88–$5.27)</td><td>Drive 15%+ non-organic traffic (Pinterest/TikTok/Amazon Ads) and hit 10+ monthly units to unlock Plus/Premium</td></tr>
+          <tr><td><strong>Leaving Slots Empty Below 80% Utilization</strong></td><td>Blocks automatic tier-ups even after hitting sales targets</td><td>Keep at least 80% of your tier slots filled with tested evergreen micro-niche designs</td></tr>
+          <tr><td><strong>Keyword Stuffing Bullet Points</strong></td><td>Suppresses search ranking and triggers content policy flags</td><td>Write natural, buyer-focused bullet points describing gift occasions and style</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How much does Amazon Merch pay per $19.99 shirt in late 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Under the June 1, 2026 US Royalty Groups, a $19.99 standard t-shirt pays $2.44 in the Creator group, $4.88 in Plus (15%+ non-organic traffic and 10+ units/mo), and $5.27 in Premium (35%+ non-organic traffic and 10+ units/mo).</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How long does Amazon Merch take to pay out royalties?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Amazon Merch on Demand pays royalties on a 60-day payout cycle after the end of the month in which the sale was completed.</p>
+      </div>
+    </div>
+  </section>
   <section id="official-sources">
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
