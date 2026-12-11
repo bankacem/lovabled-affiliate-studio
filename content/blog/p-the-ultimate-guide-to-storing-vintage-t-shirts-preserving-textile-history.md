@@ -5,10 +5,10 @@ description: "Owning a 1980s Screen Stars single-stitch tee isn't just a fashion
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/2f0354c590bc48e6d9dc.webp"
+image: "/blog-images/storing-vintage-t-shirts-2026.webp"
 image_alt: "The Ultimate Guide to Storing Vintage T-Shirts: Preserving Textile History"
 date: "2026-07-19"
-updated: "2026-07-19"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -37,6 +37,23 @@ read_time: "5 min read"
       <li>Plastic bins are acceptable for short-term use, but long-term preservation requires breathable natural fibers or archival boxes.</li>
     </ul>
   </div>
+
+  <section id="storing-vintage-2026">
+    <h2>Archive-Grade Storage Comparison: Preventing Collar Stretch &amp; Dry Rot</h2>
+    <p>Improper storage destroys thousands of dollars in vintage tees every year. Use this quick storage guide to protect delicate 1980s–1990s cotton:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Storage Method</th><th>Collar Safety</th><th>Humidity / Dry Rot Risk</th><th>Verdict</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Folded + Acid-Free Tissue in Breathable Box</strong></td><td>Zero stretch</td><td>Lowest (keeps 45–55% RH)</td><td>Best for $100+ collector grails</td></tr>
+          <tr><td><strong>Wire / Thin Plastic Hangers</strong></td><td>High shoulder bumps &amp; stretched necklines</td><td>Moderate</td><td>Avoid for heavyweight or 80s 50/50 tees</td></tr>
+          <tr><td><strong>Sealed Plastic Vacuum Bags</strong></td><td>Deep permanent print creases</td><td>High (traps moisture &amp; sulfur off-gassing)</td><td>Never use for long-term vintage storage</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section id="understanding-decay">
     <h2>Why Vintage Fabrics Fail: The Science of Decay</h2>
@@ -174,5 +191,21 @@ read_time: "5 min read"
         <p itemprop="text">Rolling is generally safe for modern t-shirts, but for vintage pieces with thick, aged screen prints, rolling can cause the ink to crack or flake. Flat folding with tissue paper is a much safer bet for preservation.</p>
       </div>
     </div>
+  </section>
+
+  <section id="storing-vintage-faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Should I hang or fold vintage t-shirts?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Always fold vintage t-shirts flat—especially heavyweight 1990s cotton and delicate 1980s 50/50 blends—with acid-free tissue paper between folds to prevent collar stretching and plastisol ink sticking.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Related Vintage Care Guides</h2>
+    <ul>
+      <li>Learn condition grading in <a href="/blog/the-definitive-vintage-t-shirt-grading-guide-how-to-value-your-grails">Vintage T-Shirt Grading Guide</a> and identify tags in <a href="/blog/the-definitive-guide-to-vintage-90s-t-shirt-brands-from-thrift-store-grails-to-investment-assets">Vintage 90s T-Shirt Brands</a>.</li>
+    </ul>
   </section>
 </article>
