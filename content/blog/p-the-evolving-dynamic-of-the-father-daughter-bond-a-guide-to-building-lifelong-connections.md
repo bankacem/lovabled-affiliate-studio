@@ -9,7 +9,7 @@ image: "/blog-images/c84d54e4c47d2407e13c.webp"
 image_alt: "The Evolving Dynamic of the Father-Daughter Bond: A Guide to Building Lifelong Connections"
 date: "2026-07-14"
 updated: "2026-07-22"
-status: "published"
+status: "draft"
 scheduled_at: ""
 read_time: "5 min read"
 ---

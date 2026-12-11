@@ -81,7 +81,8 @@ export function InternalLinkBridge({
           id="related-reads-heading"
           className="mt-4 font-display text-2xl font-bold text-foreground md:text-[1.75rem] md:leading-snug"
         >
-          Explore More <span className="text-primary">{topicLabel}</span> Guides
+          Explore More <span className="text-primary">{topicLabel}</span>
+          {topicLabel.toLowerCase().includes("guide") ? "" : " Guides"}
         </h3>
         <p className="mt-2 max-w-xl text-muted-foreground">
           Continue your journey with our latest expert insights

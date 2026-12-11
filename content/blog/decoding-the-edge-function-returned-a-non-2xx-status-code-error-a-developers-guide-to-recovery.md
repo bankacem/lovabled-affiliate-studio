@@ -9,7 +9,7 @@ image: "/blog-images/e4bed5dfe33c3055d5b6.webp"
 image_alt: "Decoding the \\\"Edge Function Returned a Non-2xx Status Code\\\" Error: A Developer’s Guide to Recovery"
 date: "2026-07-21"
 updated: "2026-10-10"
-status: "published"
+status: "draft"
 scheduled_at: ""
 read_time: "5 min read"
 ---

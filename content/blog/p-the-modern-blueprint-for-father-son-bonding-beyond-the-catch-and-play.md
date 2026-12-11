@@ -9,7 +9,7 @@ image: "/blog-images/c811815a8d78edf9c2a9.webp"
 image_alt: "The Modern Blueprint for Father-Son Bonding: Beyond the Catch and Play"
 date: "2026-07-13"
 updated: "2026-07-22"
-status: "published"
+status: "draft"
 scheduled_at: ""
 read_time: "5 min read"
 ---
