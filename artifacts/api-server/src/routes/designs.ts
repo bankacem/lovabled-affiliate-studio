@@ -23,11 +23,6 @@ router.get("/designs/stats", async (_req: Request, res: Response) => {
 
 router.get("/designs", async (req: Request, res: Response) => {
   const { category, featured, limit = "50", offset = "0" } = req.query as Record<string, string>;
-  const parsedLimit = Number(limit);
-  const parsedOffset = Number(offset);
-  const safeLimit = Number.isFinite(parsedLimit) ? Math.min(100, Math.max(1, Math.floor(parsedLimit))) : 50;
-  const safeOffset = Number.isFinite(parsedOffset) ? Math.max(0, Math.floor(parsedOffset)) : 0;
-
   const conditions = [];
   if (category && category !== "All") conditions.push(eq(designsTable.category, category));
   if (featured === "true") conditions.push(eq(designsTable.featured, true));
@@ -37,8 +32,8 @@ router.get("/designs", async (req: Request, res: Response) => {
   const designs = await db.select().from(designsTable)
     .where(where)
     .orderBy(desc(designsTable.created_at))
-    .limit(safeLimit)
-    .offset(safeOffset);
+    .limit(Number(limit))
+    .offset(Number(offset));
   res.json({ designs, total: Number(count) });
 });
 

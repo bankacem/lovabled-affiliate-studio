@@ -3,12 +3,11 @@ import { and, db, eq, userRolesTable, usersTable } from "@workspace/db";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import { getUserFromToken, requireAdmin } from "../middleware/requireAuth.js";
-import { supabaseAuthConfigured } from "../middleware/requireSupabaseAdmin.js";
 
 const router = Router();
 const JWT_SECRET = process.env.JWT_SECRET;
-if (!JWT_SECRET && process.env.NODE_ENV === "production" && !supabaseAuthConfigured()) {
-  throw new Error("JWT_SECRET or Supabase Auth must be configured in production");
+if (!JWT_SECRET && process.env.NODE_ENV === "production") {
+  throw new Error("JWT_SECRET must be set in production");
 }
 const _JWT_SECRET = JWT_SECRET || "aiprintverse-dev-secret-do-not-use-in-production";
 
@@ -96,7 +95,10 @@ router.post("/auth/bootstrap-admin", async (req, res) => {
   res.status(201).json({ success: true, message: "You are now an admin.", role: inserted ?? { user_id: user.id, role: "admin" } });
 });
 
-router.get("/auth/roles", requireAdmin, async (_req, res) => {
+router.get("/auth/roles", async (req, res) => {
+  const user = getUserFromToken(req.headers.authorization);
+  if (!user) { res.status(401).json({ error: "Unauthorized" }); return; }
+  if (!(await isAdmin(user.id))) { res.status(403).json({ error: "Forbidden" }); return; }
   const roles = await db.select().from(userRolesTable);
   res.json(roles);
 });

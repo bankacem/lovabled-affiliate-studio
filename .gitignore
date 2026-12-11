@@ -48,15 +48,6 @@ Thumbs.db
 .cache/
 .local/
 
-# Environment files
-.env
-.env.local
-.env.*.local
-!.env.example
-
-# Logs
-*.log
-
 # Generated blog JSON (built from content/blog at build time)
 artifacts/app/public/article/
 artifacts/app/public/blog-index.json
