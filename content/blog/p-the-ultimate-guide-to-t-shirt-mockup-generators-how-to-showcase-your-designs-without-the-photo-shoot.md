@@ -213,6 +213,37 @@ read_time: "5 min read"
     </div>
   </section>
 
+  
+  <section id="mockup-mistakes-2026">
+    <h2>3 Mockup Mistakes That Kill Etsy &amp; Shopify Click-Through Rate</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Mistake</th><th>Why Shoppers Scroll Past</th><th>2026 Fix</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Using Oversized Unrealistic Print Placement</strong></td><td>Buyers leave 1-star reviews when the real print looks smaller than the mockup</td><td>Match your mockup graphic width to the real 10–12 inch chest print zone</td></tr>
+          <tr><td><strong>Using the Exact Same Supplier Flatlay as 500 Competitors</strong></td><td>Looks like generic mass dropshipping on Etsy search</td><td>Use lifestyle model shots (Placeit / Canva Mockups) or Printful/Printify AI scenes</td></tr>
+          <tr><td><strong>Mismatching Blank Colors</strong></td><td>Showing a vintage washed mockup while fulfilling on a standard Gildan 5000</td><td>Always match your mockup blank (e.g., Comfort Colors 1717 vs Bella+Canvas 3001) to your actual SKU</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">What happened to Smartmockups in 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Smartmockups no longer operates as a standalone website—it has been integrated directly into Canva Mockups (canva.com/mockups), which offers 2,500+ free templates.</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">What is the best free t-shirt mockup generator in 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Printful (free built-in mockups + 10 free AI scenes/day on new products), Canva Mockups (2,500+ free templates), and Dynamic Mockups (50 free watermark-free credits) are the top free options.</p>
+      </div>
+    </div>
+  </section>
   <section id="official-sources">
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
