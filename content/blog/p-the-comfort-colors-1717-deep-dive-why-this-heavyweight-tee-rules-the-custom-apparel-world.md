@@ -43,6 +43,83 @@ read_time: "5 min read"
     </ul>
   </div>
 
+  <section id="cc1717-specs-2026">
+    <h2>Comfort Colors 1717 Specs, Pricing &amp; Print Method Guide (2026–2027)</h2>
+    <p>The <strong>Comfort Colors 1717</strong> is a heavyweight <strong>6.1 oz/yd² (206.8 GSM)</strong>, 20-singles garment-dyed ring-spun cotton tee. Because it is washed and dyed after sewing, home shrinkage stays minimal (<strong>2%–3%</strong> even in warm washes).</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Metric</th><th>Comfort Colors 1717</th><th>Bella+Canvas 3001</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Weight &amp; Feel</strong></td><td>6.1 oz/yd² (206.8 GSM) — thick, lived-in vintage feel</td><td>4.2 oz/yd² (142 GSM) — lightweight, soft retail fit</td></tr>
+          <tr><td><strong>Printful Base Cost (S–XL)</strong></td><td><strong><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>5.60</strong> (+$3.68 over 3001)</td><td><strong><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>1.92</strong></td></tr>
+          <tr><td><strong>Extended Sizes (2XL–4XL)</strong></td><td><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>7.60 to $21.60</td><td><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>3.92 to <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>7.92</td></tr>
+          <tr><td><strong>Neck Label</strong></td><td>Sewn-in signature twill label (not tear-away)</td><td>Tear-away label</td></tr>
+          <tr><td><strong>Best Print Method</strong></td><td><strong>DTG</strong> (soft breathable finish) or embroidery; avoid large heavy DTF transfers on the back</td><td>DTG, DTF, or embroidery</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Pricing Tip for POD Sellers:</strong> Because the 1717 costs $3.68 more per unit than the Bella+Canvas 3001, position it as a premium heavyweight tee at <strong>$32–$38 retail</strong> (especially in Pepper, Ivory, and garment-dyed vintage shades) to protect your <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>2–<div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The Comfort Colors 1717 is a 6.1 oz per sq yd, 100% ring-spun cotton tee.</li>
+      <li>Its signature "lived-in" look comes from a specialized pigment-dyeing process.</li>
+      <li>The shirt features a relaxed, tubular fit—ideal for "streetwear" and oversized aesthetics.</li>
+      <li>Unlike cheap promotional tees, the 1717 is pre-shrunk and features double-needle stitching for longevity.</li>
+    </ul>
+  </div>6 net margin.</p>
+  </section>
+
+
   <section id="intro">
     <h2>The Cult of the 1717: More Than Just a Shirt</h2>
     <p>Walk into any high-end boutique, a college Greek life event, or a trendy brewery, and you are almost guaranteed to spot the distinct, muted tones of the Comfort Colors 1717. It’s a bit of a phenomenon in the garment world. While most promotional t-shirts are treated as disposable commodities, the 1717 has managed to achieve a sort of "heritage" status. But why?</p>

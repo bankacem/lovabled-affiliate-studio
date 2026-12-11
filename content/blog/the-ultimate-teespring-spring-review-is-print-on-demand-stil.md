@@ -1,7 +1,7 @@
 ---
-title: "Spring (Teespring) Review (2026–2027): Still Worth It?"
+title: "Spring (Teespring) Shutdown (2026): Payouts & Alternatives"
 slug: "the-ultimate-teespring-spring-review-is-print-on-demand-stil"
-description: "Honest Spring (formerly Teespring) review for 2026–2027: creator payouts, print quality, YouTube/TikTok integrations, and how it compares to Printify."
+description: "Spring (formerly Teespring) shut down creator storefronts in late 2026 under Amaze Commerce. Here is how to claim payouts, move domains, and pick the best alternative."
 category: "Print on Demand Business"
 tags:
   - "teespring review"
@@ -44,6 +44,17 @@ read_time: "8 min read"
       <li>Redbubble, TeePublic, Printful, and Printify are the practical alternatives, depending on whether you want a marketplace or your own store.</li>
     </ul>
   </div>
+
+  <section id="spring-shutdown-2026">
+    <h2>Important 2026 Update: Spring (Teespring) Shut Down Storefronts</h2>
+    <p><strong>Spring (formerly Teespring) shut down its creator storefronts and selling tools in September–October 2026</strong> as parent company <strong>Amaze Commerce</strong> transitioned invited sellers to its new platform. If you are searching whether Spring is still worth starting in 2026–2027, the short answer is <strong>no—new stores are closed</strong>, and existing creators should take three immediate steps:</p>
+    <ol>
+      <li><strong>Claim outstanding payouts:</strong> Orders placed before the shutdown are still fulfilled and payable through Spring's dedicated payout portal—verify your PayPal/Payoneer and tax details immediately.</li>
+      <li><strong>Transfer custom domains:</strong> If you purchased a domain through Spring, use the Spring Account Center transfer tool before expiration; if you connected an external domain, repoint your DNS records to your new store.</li>
+      <li><strong>Move your catalog to a reliable alternative:</strong> Because Spring listings do not transfer automatically, rebuild your top-selling designs on <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify or Printful</a> (with Shopify/Etsy) or a free marketplace like <a href="/blog/teepublic-review-is-this-print-on-demand-giant-still-profita">TeePublic</a>.</li>
+    </ol>
+  </section>
+
 
   <section id="what-was">
     <h2>What Was Spring (TeeSpring)?</h2>
