@@ -5,10 +5,10 @@ description: "Build an Etsy print-on-demand workflow by choosing products, prepa
 category: "Ecommerce & Marketing"
 tags: ["Etsy print on demand", "Etsy seller guide", "online apparel business"]
 author: "Emma Carter"
-image: "/blog-images/4b30ea8f9e526de9b486.webp"
+image: "/blog-images/etsy-print-on-demand-guide.webp"
 image_alt: "Etsy print-on-demand workflow from design to listing"
 date: "2026-06-13"
-updated: "2026-07-22"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -29,6 +29,27 @@ read_time: "5 min read"
   <h2>Key Takeaways</h2>
   <p>Selling on Etsy with print on demand can be a lucrative business, but it requires careful planning and execution. In this article, we'll cover the basics of getting started with Etsy and print on demand, choosing a print on demand service, creating your Etsy shop, adding products, and marketing your shop. By the end of this article, you'll have a comprehensive understanding of how to sell on Etsy with print on demand.</p>
 </div>
+
+  <section id="etsy-pod-fees-2026">
+    <h2>2026 Etsy Print on Demand Fee Breakdown &amp; Profit Math</h2>
+    <p>Etsy allows print on demand in 2026 as long as your designs are original and you disclose your <strong>Production Partner</strong> (such as Printful or Printify) in every listing. Here are the exact Etsy fees to budget for:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Etsy Fee Type (2026)</th><th>Rate / Amount</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>New Shop Setup Fee</strong></td><td>$15–$29 (one-time)</td><td>Varies by seller location during onboarding</td></tr>
+          <tr><td><strong>Listing Fee</strong></td><td>$0.20 per listing</td><td>Valid for 4 months or renews on sale</td></tr>
+          <tr><td><strong>Transaction Fee</strong></td><td>6.5%</td><td>Applies to item price + shipping + gift wrap</td></tr>
+          <tr><td><strong>US Payment Processing</strong></td><td>3% + $0.25</td><td>~10% total combined Etsy fees on standard US orders</td></tr>
+          <tr><td><strong>Offsite Ads</strong></td><td>15% (12% above $10k/yr)</td><td>Only charged when a buyer clicks an Etsy offsite ad</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Worked 2026 Profit Example:</strong> A $32.00 POD t-shirt with $14.00 production + $4.50 shipping + ~$3.50 Etsy fees leaves roughly <strong>$10.00 net profit (~31.25% margin)</strong> before ads.</p>
+  </section>
+
 <section id="getting-started">
   <h2>Getting Started with Etsy and Print on Demand</h2>
   <p>So, you want to start selling on Etsy with print on demand? That's a great idea! Etsy is a popular online marketplace where you can sell handmade, vintage, and unique items, including print on demand products. But before you get started, let's talk about what print on demand is and how it works.</p>
