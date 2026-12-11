@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import type { Design as ApiDesign } from "@workspace/api-client-react";
+import { LOCAL_DESIGNS } from "@/data/localDesigns";
 
 export type Design = ApiDesign;
 
@@ -15,18 +16,37 @@ async function apiJson<T>(path: string, notFoundFallback?: T): Promise<T> {
   return payload as T;
 }
 
+function mergeDesigns(local: Design[], remote: Design[]): Design[] {
+  const seen = new Set<string>();
+  const merged: Design[] = [];
+  for (const item of [...local, ...remote]) {
+    const key = item.redbubble_url || item.id;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    merged.push(item);
+  }
+  return merged;
+}
+
 export function useDesigns(category?: string) {
   const selectedCategory = category && category !== "All" ? category : undefined;
   const result = useQuery({
     queryKey: ["designs", selectedCategory],
     queryFn: async () => {
-      const params = new URLSearchParams({ limit: "500", offset: "0" });
-      if (selectedCategory) params.set("category", selectedCategory);
-      const payload = await apiJson<{ designs: Design[]; total: number }>(
-        `/designs?${params.toString()}`,
-        { designs: [], total: 0 },
-      );
-      return payload.designs ?? [];
+      const filteredLocal = selectedCategory
+        ? LOCAL_DESIGNS.filter((d) => d.category === selectedCategory)
+        : LOCAL_DESIGNS;
+      try {
+        const params = new URLSearchParams({ limit: "500", offset: "0" });
+        if (selectedCategory) params.set("category", selectedCategory);
+        const payload = await apiJson<{ designs: Design[]; total: number }>(
+          `/designs?${params.toString()}`,
+          { designs: [], total: 0 },
+        );
+        return mergeDesigns(filteredLocal, payload.designs ?? []);
+      } catch {
+        return filteredLocal;
+      }
     },
   });
 
@@ -42,7 +62,11 @@ export function useDesign(id: string) {
   return useQuery({
     queryKey: ["design", id],
     enabled: !!id,
-    queryFn: () => apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, null),
+    queryFn: async () => {
+      const localMatch = LOCAL_DESIGNS.find((d) => d.id === id);
+      if (localMatch) return localMatch;
+      return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, null);
+    },
   });
 }
 
@@ -50,11 +74,16 @@ export function useFeaturedDesigns() {
   const result = useQuery({
     queryKey: ["featured-designs"],
     queryFn: async () => {
-      const payload = await apiJson<{ designs: Design[] }>(
-        "/designs?featured=true&limit=4&offset=0",
-        { designs: [] },
-      );
-      return payload.designs ?? [];
+      const localFeatured = LOCAL_DESIGNS.filter((d) => d.featured);
+      try {
+        const payload = await apiJson<{ designs: Design[] }>(
+          "/designs?featured=true&limit=4&offset=0",
+          { designs: [] },
+        );
+        return mergeDesigns(localFeatured, payload.designs ?? []).slice(0, 4);
+      } catch {
+        return localFeatured.slice(0, 4);
+      }
     },
   });
 
