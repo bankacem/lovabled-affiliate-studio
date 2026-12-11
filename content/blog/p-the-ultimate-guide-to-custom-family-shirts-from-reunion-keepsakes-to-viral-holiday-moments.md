@@ -5,7 +5,7 @@ description: "There is something undeniably powerful about a group of people mov
 category: "Gifts"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/custom-family-shirts-2026.webp"
+image: "/blog-images/custom-family-shirts-guide-2026.webp"
 image_alt: "The Ultimate Guide to Custom Family Shirts: From Reunion Keepsakes to Viral Holiday Moments"
 date: "2026-07-11"
 updated: "2026-12-11"
