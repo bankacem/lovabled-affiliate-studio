@@ -43,6 +43,83 @@ read_time: "5 min read"
     </ul>
   </div>
 
+  <section id="specs-2026">
+    <h2>Bella+Canvas 3001 Specs &amp; Real 2026 POD Base Costs</h2>
+    <p>Before pricing your store, compare the exact 2026 specs and Printful base costs of the <strong>Bella+Canvas 3001</strong> against Gildan 64000 Softstyle and Comfort Colors 1717:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Spec</th><th>Bella+Canvas 3001</th><th>Gildan 64000 Softstyle</th><th>Comfort Colors 1717</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Fabric</strong></td><td>100% Airlume combed &amp; ring-spun cotton (32 singles)</td><td>100% ring-spun cotton</td><td>100% ring-spun garment-dyed cotton</td></tr>
+          <tr><td><strong>Weight</strong></td><td>4.2 oz/yd² (142 GSM)</td><td>4.5 oz/yd² (153 GSM)</td><td>6.1 oz/yd² (206.8 GSM)</td></tr>
+          <tr><td><strong>Construction</strong></td><td>Side-seamed, retail unisex fit, tear-away label</td><td>Tubular, tear-away label</td><td>Tubular, boxy relaxed fit, twill label</td></tr>
+          <tr><td><strong>Printful Base Cost (S–XL)</strong></td><td><strong><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>1.92</strong> (2XL <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>3.92, 3XL <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>5.92)</td><td><strong>$9.63</strong> (2XL <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>1.63)</td><td><strong><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>5.60</strong> (2XL <div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>7.60)</td></tr>
+          <tr><td><strong>Real Shrinkage</strong></td><td>Pre-shrunk (~5% brand claim; ~5.8%–6.3% length in hot wash tests)</td><td>Moderate (~5%–7%)</td><td>Minimal (~2%–3%, factory garment-dyed)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>POD Seller Takeaway:</strong> At <strong><div class="summary">
+    <h3>Key Takeaways</h3>
+    <ul>
+      <li>The 3001 is a premium "retail-ready" tee known for its softness and durability.</li>
+      <li>It uses 100% Airlume combed and ring-spun cotton, which removes 2.5x more impurities than standard cotton.</li>
+      <li>Side-seamed construction ensures the shirt maintains its shape after dozens of washes.</li>
+      <li>It is arguably the best canvas for Direct-to-Garment (DTG) printing due to its smooth surface.</li>
+    </ul>
+  </div>1.92 on Printful</strong> (and lower via vetted Printify providers), the Bella+Canvas 3001 costs ~$2.29 more than Gildan 64000—a small gap that lets you charge $28–$34 retail with fewer fit complaints. Always advise buyers to wash cold and tumble dry low to preserve length.</p>
+  </section>
+
+
   <section id="introduction">
     <h2>What is the Bella Canvas 3001?</h2>
     <p>Walk into any high-end boutique or scroll through a successful merch shop, and you’re likely staring at a Bella Canvas 3001. It’s the shirt that effectively ended the "heavyweight, boxy t-shirt" era of the 90s. Often referred to as the <strong>Unisex Jersey Short Sleeve Tee</strong>, this garment was designed to bridge the gap between affordable promotional wear and luxury retail fashion.</p>
