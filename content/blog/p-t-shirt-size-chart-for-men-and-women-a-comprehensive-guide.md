@@ -183,8 +183,8 @@ read_time: "5 min read"
     </div>
   </div>
 </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>After choosing a fit, use the <a href="/blog/from-pixel-to-paper-the-ultimate-guide-to-high-quality-prints">high-quality print preparation guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for design inspiration.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-After choosing a fit, use the [high-quality print preparation guide](/blog/from-pixel-to-paper-the-ultimate-guide-to-high-quality-prints) and browse [AIPrintVerse designs](/designs) for design inspiration.

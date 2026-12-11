@@ -188,8 +188,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Read the <a href="/blog/grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

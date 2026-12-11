@@ -189,8 +189,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>For more gift planning, explore the <a href="/blog">AIPrintVerse blog</a> and browse <a href="/designs">personalized print designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-For more gift planning, explore the [AIPrintVerse blog](/blog) and browse [personalized print designs](/designs).

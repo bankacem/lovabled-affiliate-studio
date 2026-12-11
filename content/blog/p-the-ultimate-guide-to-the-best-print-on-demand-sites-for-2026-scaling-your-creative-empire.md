@@ -203,8 +203,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Before selecting products, review the <a href="/blog/the-ultimate-guide-to-selling-t-shirts-online-from-blank-canvas-to-six-figure-brand">guide to selling t-shirts online</a> and browse <a href="/designs">AIPrintVerse designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Before selecting products, review the [guide to selling t-shirts online](/blog/the-ultimate-guide-to-selling-t-shirts-online-from-blank-canvas-to-six-figure-brand) and browse [AIPrintVerse designs](/designs).

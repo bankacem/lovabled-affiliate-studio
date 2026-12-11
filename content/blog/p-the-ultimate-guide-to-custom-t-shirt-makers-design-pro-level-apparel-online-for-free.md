@@ -197,8 +197,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Before choosing a tool, review the <a href="/blog/from-pixel-to-paper-the-ultimate-guide-to-high-quality-prints">print preparation guide</a> and browse <a href="/designs">AIPrintVerse designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Before choosing a tool, review the [print preparation guide](/blog/from-pixel-to-paper-the-ultimate-guide-to-high-quality-prints) and browse [AIPrintVerse designs](/designs).

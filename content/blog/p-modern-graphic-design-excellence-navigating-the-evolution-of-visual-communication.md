@@ -185,8 +185,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Start with this <a href="/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know">graphic design 101 guide</a> and explore <a href="/designs">AIPrintVerse designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Start with this [graphic design 101 guide](/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know) and explore [AIPrintVerse designs](/designs).

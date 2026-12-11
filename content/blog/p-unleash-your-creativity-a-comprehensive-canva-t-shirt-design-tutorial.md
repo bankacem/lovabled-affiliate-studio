@@ -120,7 +120,3 @@ read_time: "5 min read"
 
 
 ---
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/p-canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

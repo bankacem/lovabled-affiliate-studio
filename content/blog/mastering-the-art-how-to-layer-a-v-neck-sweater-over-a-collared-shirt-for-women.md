@@ -185,8 +185,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Read the <a href="/blog/the-ultimate-guide-to-the-best-v-neck-t-shirts-for-women-with-curvy-figures">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-guide-to-the-best-v-neck-t-shirts-for-women-with-curvy-figures) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

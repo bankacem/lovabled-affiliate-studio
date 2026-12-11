@@ -176,7 +176,3 @@ read_time: "5 min read"
 
 
 ---
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/p-the-art-of-the-visual-groaner-why-punny-shirts-are-dominating-modern-streetwear) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

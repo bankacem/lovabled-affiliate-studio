@@ -117,8 +117,8 @@ read_time: "5 min read"
         </div>
     </div>
 </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>For more outfit planning, continue with these <a href="/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026">graphic tee styling ideas</a> and browse <a href="/designs">AIPrintVerse designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-For more outfit planning, continue with these [graphic tee styling ideas](/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026) and browse [AIPrintVerse designs](/designs).

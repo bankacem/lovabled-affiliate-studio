@@ -166,7 +166,3 @@ read_time: "5 min read"
 
 
 ---
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-guide-to-v-neck-shirts-how-to-style-them-for-any-occasion) and browse [AIPrintVerse designs](/designs) for more practical inspiration.
