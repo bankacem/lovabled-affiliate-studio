@@ -26,12 +26,9 @@ function bearerToken(req: Request): string | null {
 
 function metadataAdmin(user: SupabaseUser): boolean {
   const appMetadata = user.app_metadata;
-  const userMetadata = user.user_metadata;
   const roles = appMetadata?.roles;
   return (
     appMetadata?.role === "admin" ||
-    userMetadata?.role === "admin" ||
-    userMetadata?.isAdmin === true ||
     (Array.isArray(roles) && roles.includes("admin"))
   );
 }
