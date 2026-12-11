@@ -180,8 +180,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>For a personalized apparel option, browse <a href="/designs">AIPrintVerse designs</a> and continue with the <a href="/blog/from-pixel-to-paper-the-ultimate-guide-to-high-quality-prints">print preparation guide</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-For a personalized apparel option, browse [AIPrintVerse designs](/designs) and continue with the [print preparation guide](/blog/from-pixel-to-paper-the-ultimate-guide-to-high-quality-prints).

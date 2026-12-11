@@ -116,8 +116,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>For more design direction, compare these <a href="/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026">graphic tee styling ideas</a> and review the <a href="/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know">graphic design fundamentals</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-For more design direction, compare these [graphic tee styling ideas](/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026) and review the [graphic design fundamentals](/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know).

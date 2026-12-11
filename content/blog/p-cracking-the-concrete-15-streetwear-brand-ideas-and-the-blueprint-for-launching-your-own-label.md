@@ -199,8 +199,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>When refining the visual direction, use the <a href="/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know">graphic design principles for beginners</a> and browse <a href="/designs">AIPrintVerse designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-When refining the visual direction, use the [graphic design principles for beginners](/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know) and browse [AIPrintVerse designs](/designs).

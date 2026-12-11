@@ -161,6 +161,7 @@ read_time: "6 min read"
 
 ---
 
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026) and browse [AIPrintVerse designs](/designs) for more practical inspiration.
+<section class="related-guides">
+  <h2>Related AIPrintVerse Guides</h2>
+  <p>Read the <a href="/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+</section>

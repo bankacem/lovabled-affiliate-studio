@@ -197,8 +197,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Read the <a href="/blog/p-ai-t-shirt-design-how-to-use-artificial-intelligence-to-build-a-profitable-apparel-brand">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/p-ai-t-shirt-design-how-to-use-artificial-intelligence-to-build-a-profitable-apparel-brand) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

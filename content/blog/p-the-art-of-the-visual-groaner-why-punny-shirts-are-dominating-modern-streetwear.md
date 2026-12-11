@@ -178,8 +178,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Improve the visual execution with these <a href="/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know">graphic design principles</a> and browse <a href="/designs">graphic tee styles</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Improve the visual execution with these [graphic design principles](/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know) and browse [graphic tee styles](/designs).
