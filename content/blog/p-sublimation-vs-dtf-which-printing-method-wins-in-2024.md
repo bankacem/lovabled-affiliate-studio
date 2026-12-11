@@ -204,6 +204,38 @@ read_time: "6 min read"
     </div>
   </section>
 
+  
+  <section id="sublimation-dtf-mistakes-2026">
+    <h2>Pre-Press Fatal Errors: Sublimation vs. DTF Troubleshooting</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Fatal Error</th><th>Method Affected</th><th>Exact Fix</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Pressing on 100% Cotton or Black Shirts</strong></td><td>Sublimation</td><td>Sublimation ink only bonds to light-colored 65–100% polyester; switch to DTF for cotton or dark fabrics</td></tr>
+          <tr><td><strong>Skipping the 5–15s Second Lock-In Press</strong></td><td>DTF</td><td>Always cover with parchment paper and re-press after peeling so edges never lift in the wash</td></tr>
+          <tr><td><strong>Ghosting / Double Image</strong></td><td>Sublimation</td><td>Use heat-resistant tape and lift the press straight up without shifting the transfer paper</td></tr>
+          <tr><td><strong>Thick Plastic Feel on Large Chest Prints</strong></td><td>DTF</td><td>Knock out solid background areas (use shirt color as negative space) to keep prints breathable</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Can you sublimate on 100% cotton t-shirts?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">No. Sublimation dye permanently bonds only to polyester fibers. On 100% cotton, the ink washes out after the first cycle. Use DTF transfers or DTG printing for cotton shirts.</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Which lasts longer in the wash: sublimation or DTF?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Sublimation lasts the lifetime of a polyester garment because the dye becomes part of the fiber. Properly pressed DTF transfers last 50–60+ washes on cotton, blends, and dark fabrics without cracking.</p>
+      </div>
+    </div>
+  </section>
   <section id="official-sources">
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
