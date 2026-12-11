@@ -10,7 +10,7 @@ tags:
   - "ecommerce"
   - "t-shirt business"
 author: "Emma Carter"
-image: "/blog-images/338f546e00983a897c3f.webp"
+image: "/blog-images/print-on-demand-beginners-2026.webp"
 image_alt: "Print-on-demand T-shirt sample with a centered graphic design"
 date: "2026-05-10"
 updated: "2026-12-11"
