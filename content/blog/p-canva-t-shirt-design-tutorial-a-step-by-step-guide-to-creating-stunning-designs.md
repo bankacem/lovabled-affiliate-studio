@@ -101,10 +101,21 @@ read_time: "5 min read"
   <p>So, which design tool is right for you? If you're a beginner or looking for a user-friendly design tool, Canva may be the better choice. But if you're looking for advanced design capabilities and are willing to invest time and money into learning a new tool, Adobe Illustrator may be the way to go.</p>
 </section>
 <section id="tips-and-tricks">
-  <h2>Tips and Tricks for Creating Professional-Looking Designs</h2>
-  <p>Creating professional-looking designs takes time and practice, but there are a few tips and tricks you can use to get started. Here are a few of our favorites:</p>
-  <p>First, keep it simple. A simple design is often more effective than a complex one, so don't be afraid to strip away unnecessary elements and focus on the core message or image. Second, use high-quality images and graphics. Canva has a wide range of high-quality images and graphics to choose from, or you can upload your own. Finally, experiment with different colors and fonts to find a combination that works for your design.</p>
-  <p>Another tip is to use the rule of thirds. The rule of thirds is a design principle that involves dividing your design into thirds both horizontally and vertically, and placing important elements along those lines. This can help create a more balanced and visually appealing design. You can also use the grid feature in Canva to help you apply the rule of thirds to your design.</p>
+  <h2>Pre-Upload Fatal Errors Checklist (Avoid Rejections &amp; Bad Prints)</h2>
+  <p>Run this 60-second pre-flight check on every Canva PNG before uploading to Printful, Printify, Etsy, or Amazon Merch:</p>
+  <div style="overflow-x:auto;">
+    <table>
+      <thead>
+        <tr><th>Fatal Error</th><th>What Goes Wrong on Fabric</th><th>Quick Fix in Canva</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Non-Transparent Background</strong></td><td>Prints a visible white or colored rectangle around your graphic</td><td>Export with <em>Transparent background</em> checked (or remove BG in Photopea)</td></tr>
+        <tr><td><strong>Thin Strokes (&lt; 2 pt)</strong></td><td>Fine lines crack, peel, or disappear after 1–2 washes on DTG/DTF</td><td>Use bold sans-serif/display fonts and thicken strokes to at least 2–3 pt</td></tr>
+        <tr><td><strong>Soft Drop Shadows / Glows</strong></td><td>Semi-transparent pixels print as a chalky white underbase halo on dark tees</td><td>Disable glow/blur effects and stick to 100% opaque edges</td></tr>
+        <tr><td><strong>Single Colorway Only</strong></td><td>Dark text vanishes on black/navy shirts; white text vanishes on cream tees</td><td>Duplicate the page and export separate Dark-Garment and Light-Garment PNGs</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 <section id="faq" class="faq" itemscope itemtype="https://schema.org/FAQPage">
   <h2>Frequently Asked Questions</h2>
