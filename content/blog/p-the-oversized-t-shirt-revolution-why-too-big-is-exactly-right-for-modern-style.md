@@ -5,7 +5,7 @@ description: "Walking down any metropolitan street today—be it in Tokyo, Londo
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/dd36dfe2c64b683f449b.webp"
+image: "/blog-images/oversized-t-shirt-guide-2026.webp"
 image_alt: "The Oversized T-Shirt Revolution: Why \\\"Too Big\\\" Is Exactly Right for Modern Style"
 date: "2026-06-26"
 updated: "2026-12-11"

@@ -5,7 +5,7 @@ description: "Walking into a flea market or scrolling through a high-end vintage
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/a18a23a660ef60e55cd2.webp"
+image: "/blog-images/vintage-t-shirt-grading-guide-2026.webp"
 image_alt: "The Definitive Vintage T-Shirt Grading Guide: How to Value Your Grails"
 date: "2026-07-14"
 updated: "2026-12-11"

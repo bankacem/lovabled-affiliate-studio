@@ -5,7 +5,7 @@ description: "Walking through a thrift store or browsing curated vintage shops o
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/dbbf9cb8e89a61956a1d.webp"
+image: "/blog-images/single-stitch-vs-double-stitch-2026.webp"
 image_alt: "Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication"
 date: "2026-07-03"
 updated: "2026-12-11"
