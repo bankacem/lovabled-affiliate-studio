@@ -187,7 +187,7 @@ export const LOCAL_DESIGNS: Design[] = [
     category: "T-Shirts",
     description:
       "Retro 70s groovy typography sarcastic t-shirt pairing sunny vintage colors with a playful warning.",
-    image_url: "/blog-images/sarcastic-quote-tees-2026.webp",
+    image_url: "/design-images/rb-186671454-be-nice-or-else.webp",
     redbubble_url: "https://www.redbubble.com/shop/ap/186671454",
     teepublic_url: null,
     etsy_url: null,
@@ -205,7 +205,7 @@ export const LOCAL_DESIGNS: Design[] = [
     category: "T-Shirts",
     description:
       "Quirky sci-fi alien cat UFO graphic tee for cat owners, snack lovers, and retro space-humor fans.",
-    image_url: "/design-images/rb-186670523-cosmic-trash-panda.webp",
+    image_url: "/design-images/rb-186671560-alien-cat-ufo.webp",
     redbubble_url: "https://www.redbubble.com/shop/ap/186671560",
     teepublic_url: null,
     etsy_url: null,
