@@ -48,15 +48,7 @@ read_time: "8 min read"
           <tr><th>Channel (on a $29.99 Shirt)</th><th>Platform &amp; Payment Fees</th><th>Fee Savings per Shirt</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Shopify Basic (Shopify Payments)</strong></td><td>~<div class="summary">
-    <h3>Key Takeaways</h3>
-    <ul>
-      <li>Print on demand removes inventory risk, but not competition: design quality and niche focus do the heavy lifting.</li>
-      <li>Compare POD apps on catalog, print quality control, shipping footprint, and pricing model — not on star ratings from the apps' own marketing.</li>
-      <li>Always order samples before launch; mockups and real products can look very different.</li>
-      <li>Transparent shipping times and clear product pages prevent the chargebacks and bad reviews that kill new stores.</li>
-    </ul>
-  </div>.17 (2.9% + 30¢)</td><td><strong>Saves ~$2.13/shirt vs Etsy</strong></td></tr>
+          <tr><td><strong>Shopify Basic (Shopify Payments)</strong></td><td>~$1.17 (2.9% + 30¢)</td><td><strong>Saves ~$2.13/shirt vs Etsy</strong></td></tr>
           <tr><td><strong>Etsy Marketplace</strong></td><td>~$3.30 (6.5% transaction + ~3% + 25¢ + $0.20 listing)</td><td>Built-in marketplace traffic</td></tr>
         </tbody>
       </table>

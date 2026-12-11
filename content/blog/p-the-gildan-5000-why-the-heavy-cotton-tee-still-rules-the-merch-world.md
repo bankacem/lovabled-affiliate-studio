@@ -49,44 +49,8 @@ read_time: "5 min read"
         </thead>
         <tbody>
           <tr><td><strong>Weight &amp; Yarn</strong></td><td>5.0–5.3 oz (170–180 GSM), open-end cotton</td><td>4.5 oz (153 GSM), ring-spun cotton</td><td>4.2 oz (142 GSM), Airlume combed ring-spun</td></tr>
-          <tr><td><strong>Printful DTG Cost (S–XL)</strong></td><td><strong>$9.44</strong> (DTFlex <div class="summary">
-    <h3>Key Takeaways</h3>
-    <ul>
-      <li>The Gildan 5000 (Heavy Cotton) is the global standard for budget-friendly promotional apparel.</li>
-      <li>It features a 5.3 oz/yd² fabric weight, striking a balance between thickness and breathability.</li>
-      <li>Known for its "classic fit," it offers a boxier silhouette compared to modern "retail fit" shirts.</li>
-      <li>It is arguably the best canvas for traditional screen printing due to its high stitch density.</li>
-      <li>While not as soft as tri-blends, its 100% cotton composition makes it highly durable for workwear.</li>
-    </ul>
-  </div>0.92)</td><td><strong>$9.63</strong> (DTFlex <div class="summary">
-    <h3>Key Takeaways</h3>
-    <ul>
-      <li>The Gildan 5000 (Heavy Cotton) is the global standard for budget-friendly promotional apparel.</li>
-      <li>It features a 5.3 oz/yd² fabric weight, striking a balance between thickness and breathability.</li>
-      <li>Known for its "classic fit," it offers a boxier silhouette compared to modern "retail fit" shirts.</li>
-      <li>It is arguably the best canvas for traditional screen printing due to its high stitch density.</li>
-      <li>While not as soft as tri-blends, its 100% cotton composition makes it highly durable for workwear.</li>
-    </ul>
-  </div>0.91)</td><td><strong><div class="summary">
-    <h3>Key Takeaways</h3>
-    <ul>
-      <li>The Gildan 5000 (Heavy Cotton) is the global standard for budget-friendly promotional apparel.</li>
-      <li>It features a 5.3 oz/yd² fabric weight, striking a balance between thickness and breathability.</li>
-      <li>Known for its "classic fit," it offers a boxier silhouette compared to modern "retail fit" shirts.</li>
-      <li>It is arguably the best canvas for traditional screen printing due to its high stitch density.</li>
-      <li>While not as soft as tri-blends, its 100% cotton composition makes it highly durable for workwear.</li>
-    </ul>
-  </div>1.92</strong></td></tr>
-          <tr><td><strong>Printify Base Cost</strong></td><td>From ~$8.80 (<strong>$5.92</strong> on Premium)</td><td>From ~$8.95</td><td>From ~<div class="summary">
-    <h3>Key Takeaways</h3>
-    <ul>
-      <li>The Gildan 5000 (Heavy Cotton) is the global standard for budget-friendly promotional apparel.</li>
-      <li>It features a 5.3 oz/yd² fabric weight, striking a balance between thickness and breathability.</li>
-      <li>Known for its "classic fit," it offers a boxier silhouette compared to modern "retail fit" shirts.</li>
-      <li>It is arguably the best canvas for traditional screen printing due to its high stitch density.</li>
-      <li>While not as soft as tri-blends, its 100% cotton composition makes it highly durable for workwear.</li>
-    </ul>
-  </div>0.98 ($8.77 on Premium)</td></tr>
+          <tr><td><strong>Printful DTG Cost (S–XL)</strong></td><td><strong>$9.44</strong> (DTFlex $10.92)</td><td><strong>$9.63</strong> (DTFlex $10.91)</td><td><strong>$11.92</strong></td></tr>
+          <tr><td><strong>Printify Base Cost</strong></td><td>From ~$8.80 (<strong>$5.92</strong> on Premium)</td><td>From ~$8.95</td><td>From ~$10.98 ($8.77 on Premium)</td></tr>
           <tr><td><strong>Best Use Case</strong></td><td>Budget merch, bulk events, high-margin Etsy tees</td><td>Softer mid-budget retail tee</td><td>Premium DTC streetwear &amp; boutique brands</td></tr>
         </tbody>
       </table>

@@ -46,15 +46,7 @@ read_time: "8 min read"
     <div style="overflow-x:auto;">
       <table>
         <thead>
-          <tr><th>Royalty Group</th><th>Non-Organic Traffic Requirement</th><th>Standard <div class="summary">
-    <h3>Key Takeaways</h3>
-    <ul>
-      <li>Amazon Merch on Demand lets you sell printed apparel and more with no inventory — Amazon prints, ships via Prime, and handles support.</li>
-      <li>Joining requires an application that Amazon reviews manually; approval is not guaranteed and waiting times vary.</li>
-      <li>New accounts start with a small design allowance and earn more slots by selling — growth is paced by design.</li>
-      <li>Copyright and trademark compliance is the single most important account-safety habit on the platform.</li>
-    </ul>
-  </div>9.99 Tee Royalty</th></tr>
+          <tr><th>Royalty Group</th><th>Non-Organic Traffic Requirement</th><th>Standard $19.99 Tee Royalty</th></tr>
         </thead>
         <tbody>
           <tr><td><strong>Creator (Default)</strong></td><td>Under 15% of US unit sales (or under 10 units/mo)</td><td><strong>$2.44</strong></td></tr>
