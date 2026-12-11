@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT for Etsy Sellers: A Practical Guide to Listings, SEO, and Customer Service"
 slug: "chatgpt-for-etsy-sellers-the-ultimate-guide-to-scaling-your"
-description: "Learn how to use ChatGPT for Etsy listings, keyword brainstorming, customer messages, and shop workflows—while verifying SEO data, protecting your brand voice, and following Etsy policies."
+description: "Learn how to use ChatGPT for Etsy listings, keyword brainstorming, customer messages, and shop workflows—while verifying SEO data, protecting your brand."
 category: "SEO & Marketing"
 tags: ["ChatGPT for Etsy", "Etsy SEO", "Etsy seller workflow"]
 author: "Emma Carter"

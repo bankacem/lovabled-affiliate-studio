@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Gifts for T-Shirt Lovers: Beyond the Basic Graphic Tee"
 slug: "p-the-ultimate-guide-to-gifts-for-t-shirt-lovers-beyond-the-basic-graphic-tee"
-description: "We’ve all seen them: the person whose wardrobe consists of 80% cotton, 15% polyester blends, and 5% items they only wear to weddings. For many, the t-shirt isn't just a casual garment; it’s a canvas for self-expression, a souvenir of a life lived, and a physical manifestation of fandom. From the \\\"ho"
+description: "We’ve all seen them: the person whose wardrobe consists of 80% cotton, 15% polyester blends, and 5% items they only wear to weddings."
 category: "Gifts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Gifts for T-Shirt Lovers: Beyond the Basic Graphic Tee</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

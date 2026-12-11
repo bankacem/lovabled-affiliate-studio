@@ -1,7 +1,7 @@
 ---
 title: "The Crop V Neck Top: Why This Wardrobe Workhorse Is Taking Over Modern Fashion"
 slug: "the-crop-v-neck-top-why-this-wardrobe-workhorse-is-taking-over-modern-fashion"
-description: "Fashion cycles are notoriously fickle, but every once in a while, a silhouette emerges that manages to bridge the gap between high-street trends and timeless staples. Enter the crop v neck top. While the traditional V-neck has been a mainstay in wardrobes since the early 20th century—originally popu"
+description: "Fashion cycles are notoriously fickle, but every once in a while, a silhouette emerges that manages to bridge the gap between high-street trends and."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Crop V Neck Top: Why <a href="/blog/p-the-art-of-the-oversized-v-neck-why-this-wardrobe-staple-is-the-ultimate-style-chameleon" class="auto-link internal-link" title="The Art of the Oversized V-Neck: Why This Wardrobe Staple is the Ultimate Style Chameleon">This Wardrobe</a> Workhorse Is <a href="/blog/p-the-renaissance-of-rebellion-retro-streetwear-brands-taking-over-2026" class="auto-link internal-link" title="The Renaissance of Rebellion: Retro Streetwear Brands Taking Over 2026">Taking Over</a> <a href="/blog/p-the-art-of-the-anti-statement-why-ironic-t-shirt-designs-rule-modern-fashion" class="auto-link internal-link" title="The Art of the Anti-Statement: Why Ironic T-Shirt Designs Rule Modern Fashion">Modern Fashion</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

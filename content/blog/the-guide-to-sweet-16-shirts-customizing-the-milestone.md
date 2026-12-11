@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Sweet 16 Shirts: Customizing the Milestone"
 slug: "the-guide-to-sweet-16-shirts-customizing-the-milestone"
-description: "Turning sixteen has always occupied a unique space in the American cultural landscape. For decades, it was defined by the transition from childhood to the driver’s seat—a literal and metaphorical rite of passage. While the \\\"Super Sweet 16\\\" era of the early 2000s emphasized excess and designer gowns,"
+description: "Turning sixteen has always occupied a unique space in the American cultural landscape. For decades, it was defined by the transition from childhood to the."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"

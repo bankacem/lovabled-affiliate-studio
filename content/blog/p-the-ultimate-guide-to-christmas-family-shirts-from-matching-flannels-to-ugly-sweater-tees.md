@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Christmas Family Shirts: From Matching Flannels to Ugly Sweater Tees"
 slug: "p-the-ultimate-guide-to-christmas-family-shirts-from-matching-flannels-to-ugly-sweater-tees"
-description: "Walk into any living room on Christmas morning, and there is a high probability you'll find a family dressed like a synchronized swim team. What started as a niche trend on Pinterest has morphed into a multi-million dollar holiday staple. But why? Is it just for the \\\"likes\\\" on social media?"
+description: "Walk into any living room on Christmas morning, and there is a high probability you'll find a family dressed like a synchronized swim team."
 category: "Hoodies & Sweatshirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Christmas Family Shirts: From Matching Flannels to Ugly Sweater Tees</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

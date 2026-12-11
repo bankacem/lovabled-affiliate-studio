@@ -1,7 +1,7 @@
 ---
 title: "What to Wear to a Bachelorette Party: The Ultimate Guide"
 slug: "p-what-to-wear-to-a-bachelorette-party-the-ultimate-guide"
-description: "Getting ready for a bachelorette party can be both exciting and overwhelming, especially when it comes to deciding what to wear. With so many options and factors to consider, it's easy to feel lost. In this guide, we'll walk you through the essentials of bachelorette party attire, from understanding"
+description: "Getting ready for a bachelorette party can be both exciting and overwhelming, especially when it comes to deciding what to wear."
 category: "Weddings & Bridal"
 tags: []
 author: "Emma Carter"
@@ -14,7 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-<h1>What to Wear to a Bachelorette Party: The Ultimate Guide</h1>
 <div class="toc">
 <h2>Table of Contents</h2>
 <ul>

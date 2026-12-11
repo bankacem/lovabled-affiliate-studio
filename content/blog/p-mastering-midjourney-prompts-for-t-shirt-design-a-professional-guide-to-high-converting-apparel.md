@@ -1,7 +1,7 @@
 ---
 title: "Midjourney Prompts for T-Shirt Design: A Practical Guide"
 slug: "p-mastering-midjourney-prompts-for-t-shirt-design-a-professional-guide-to-high-converting-apparel"
-description: "Create stronger Midjourney prompts for t-shirt designs with practical guidance on subjects, composition, typography, transparent artwork, print limitations, and mockups."
+description: "Create stronger Midjourney prompts for t-shirt designs with practical guidance on subjects, composition, typography, transparent artwork, print."
 category: "Design & AI Tools"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering Midjourney Prompts for T-Shirt Design: A Professional Guide to High-Converting Apparel</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

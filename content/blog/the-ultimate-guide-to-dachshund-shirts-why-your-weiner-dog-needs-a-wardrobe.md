@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Dachshund Shirts: Why Your Weiner Dog Needs a Wardrobe"
 slug: "the-ultimate-guide-to-dachshund-shirts-why-your-weiner-dog-needs-a-wardrobe"
-description: "Living with a Dachshund is a unique experience. Whether you have a \\\"tweenie,\\\" a miniature, or a standard, you know these dogs are essentially 10 pounds of personality packed into a 20-inch body. But beyond the aesthetic appeal of a Doxie in a Hawaiian print, there are legitimate physiological reason"
+description: "Living with a Dachshund is a unique experience. Whether you have a \\\"tweenie,\\\" a miniature, or a standard, you know these dogs are essentially 10."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Dachshund Shirts: Why Your Weiner Dog Needs a Wardrobe</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

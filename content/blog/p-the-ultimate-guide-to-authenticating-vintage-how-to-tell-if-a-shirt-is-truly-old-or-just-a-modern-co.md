@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Authenticating Vintage: How to Tell if a Shirt is Truly Old or Just a Modern Copy"
 slug: "p-the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-truly-old-or-just-a-modern-co"
-description: "Walking into a thrift store or browsing an online marketplace can feel like a high-stakes scavenger hunt. With the \\\"vintage\\\" aesthetic currently dominating fashion trends, the market is flooded with \\\"retro-inspired\\\" shirts that look old but were actually printed in a factory last Tuesday. Distinguis"
+description: "Walking into a thrift store or browsing an online marketplace can feel like a high-stakes scavenger hunt."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Authenticating Vintage: How to Tell if a Shirt is Truly Old or Just a Modern Copy</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

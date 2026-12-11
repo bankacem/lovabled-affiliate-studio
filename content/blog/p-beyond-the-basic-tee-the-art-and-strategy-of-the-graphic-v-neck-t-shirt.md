@@ -1,7 +1,7 @@
 ---
 title: "Beyond the Basic Tee: The Art and Strategy of the Graphic V-Neck T-Shirt"
 slug: "p-beyond-the-basic-tee-the-art-and-strategy-of-the-graphic-v-neck-t-shirt"
-description: "For the longest time, the V-neck was relegated to the status of an \\\"undershirt.\\\" It was the invisible layer hidden beneath a dress shirt, designed specifically so the collar wouldn't peek out. But fashion has a funny way of turning utility into a statement. By the mid-2000s, the V-neck exploded into"
+description: "For the longest time, the V-neck was relegated to the status of an \\\"undershirt.\\\" It was the invisible layer hidden beneath a dress shirt, designed."
 category: "Design & AI Tools"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Beyond the Basic Tee: The Art and Strategy of the Graphic V-Neck T-Shirt</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

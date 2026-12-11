@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Birthday Queen Shirts: How to Own Your Spotlight"
 slug: "the-guide-to-birthday-queen-shirts-how-to-own-your-spotlight"
-description: "Let’s be honest: there is a certain thrill in being the center of attention on your birthday. Whether you are turning 21 or 60, the \\\"Birthday Queen\\\" shirt has evolved from a cheesy party favor into a legitimate fashion statement. Why? Because it serves as a social passport. When you walk into a bar,"
+description: "Let’s be honest: there is a certain thrill in being the center of attention on your birthday. Whether you are turning 21 or 60, the \\\"Birthday Queen."
 category: "Birthdays & Parties"
 tags: []
 author: "Emma Carter"

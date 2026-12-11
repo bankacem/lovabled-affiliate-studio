@@ -1,7 +1,7 @@
 ---
 title: "Wedding Party T-Shirts: How to Design & Order for Your Whole Squad"
 slug: "squad-goals-the-ultimate-guide-to-designing-and-buying-wedding-party-t-shirts"
-description: "Walk through any airport on a Friday morning and you’ll likely spot them: a group of six to ten women in matching \\\"Bride Squad\\\" shirts or a pack of groomsmen in \\\"Team Groom\\\" tanks. While some critics call it \\\"cheesy,\\\" there is a psychological element at play here. Custom apparel acts as a social lub"
+description: "Walk through any airport on a Friday morning and you’ll likely spot them: a group of six to ten women in matching \\\"Bride Squad\\\" shirts or a pack of."
 category: "Weddings & Bridal"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Squad Goals: The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Designing and Buying Wedding Party T-Shirts</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Honeymoon Shirts: From Airport Chic to Tropical Elegance"
 slug: "the-ultimate-guide-to-honeymoon-shirts-from-airport-chic-to-tropical-elegance"
-description: "After months—maybe even years—of grueling wedding planning, the honeymoon isn't just a vacation. It is a psychological reset. What we wear during this transition matters more than most realize. In the fashion world, we call this \\\"enclothed cognition.\\\" It’s the idea that the clothes we wear influence"
+description: "After months—maybe even years—of grueling wedding planning, the honeymoon isn't just a vacation. It is a psychological reset."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Honeymoon <a href="/blog/p-the-ultimate-guide-to-golden-retriever-shirts-from-high-performance-apparel-to-everyday-style" class="auto-link internal-link" title="The Ultimate Guide to Golden Retriever Shirts: From High-Performance Apparel to Everyday Style">Shirts: From</a> Airport Chic to Tropical Elegance</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

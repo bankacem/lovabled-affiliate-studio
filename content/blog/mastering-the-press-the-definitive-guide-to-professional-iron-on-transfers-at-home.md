@@ -1,7 +1,7 @@
 ---
 title: "Mastering the Press: The Definitive Guide to Professional Iron-On Transfers at Home"
 slug: "mastering-the-press-the-definitive-guide-to-professional-iron-on-transfers-at-home"
-description: "There is a distinct difference between a shirt that looks like a 3rd-grade craft project and one that looks like it was pulled off a rack at a boutique. Most people assume the secret lies in expensive machinery like a $500 heat press. While those machines are great, the truth is that a standard hous"
+description: "There is a distinct difference between a shirt that looks like a 3rd-grade craft project and one that looks like it was pulled off a rack at a boutique."
 category: "Printing Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the Press: The <a href="/blog/p-the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to Professional Iron-On Transfers at Home</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

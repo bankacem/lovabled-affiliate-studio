@@ -1,7 +1,7 @@
 ---
 title: "Embroidery vs. Screen Printing: Which Is Best for Custom Apparel?"
 slug: "p-embroidery-vs-screen-printing-which-custom-apparel-method-actually-wins"
-description: "Embroidery vs screen printing explained: compare cost drivers, fabric, artwork detail, durability, care, and order size so you can choose the right custom apparel method."
+description: "Embroidery vs screen printing explained: compare cost drivers, fabric, artwork detail, durability, care, and order size so you can choose the right custom."
 category: "Printing Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "7 min read"
 ---
 <article>
-  <h1>Embroidery vs. Screen Printing: Which Is Best for Custom Apparel?</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

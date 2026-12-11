@@ -1,7 +1,7 @@
 ---
 title: "The V-Neck Renaissance: A Definitive Guide to Men's Most Versatile Essential"
 slug: "the-v-neck-renaissance-a-definitive-guide-to-mens-most-versatile-essential"
-description: "For decades, the v-neck was the invisible workhorse of the men's wardrobe. Its primary function was strictly utilitarian: a garment designed to be hidden beneath a button-down shirt, with the \\\"V\\\" cut specifically to remain out of sight when the top button was undone. However, the last fifteen years "
+description: "For decades, the v-neck was the invisible workhorse of the men's wardrobe. Its primary function was strictly utilitarian: a garment designed to be hidden."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The V-Neck Renaissance: A <a href="/blog/p-the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to Men's <a href="/blog/p-the-v-neck-revolution-how-to-master-the-most-versatile-cut-in-womens-fashion" class="auto-link internal-link" title="The V-Neck Revolution: How to Master the Most Versatile Cut in Women’s Fashion">Most Versatile</a> Essential</h1>
-
   <div class="toc">
     <h3>In This Guide</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "Mastering the V-Neck: A Definitive Guide to Matching Necklines with Body Types"
 slug: "mastering-the-v-neck-a-definitive-guide-to-matching-necklines-with-body-types"
-description: "Style isn't just about following trends; it’s about geometry. When we look at a V-neck t-shirt, we aren't just seeing a piece of cotton. We are seeing a visual tool that redirects the eye. While a crew neck creates a horizontal line across the base of the throat—effectively \\\"cutting off\\\" the neck—th"
+description: "Style isn't just about following trends; it’s about geometry. When we look at a V-neck t-shirt, we aren't just seeing a piece of cotton."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the V-Neck: A <a href="/blog/p-the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to Matching Necklines with Body Types</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

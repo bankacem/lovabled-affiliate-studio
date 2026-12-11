@@ -1,7 +1,7 @@
 ---
 title: "The V-Neck Depth Guide: How Low Is Too Low for Professional and Casual Style?"
 slug: "the-v-neck-depth-guide-how-low-is-too-low-for-professional-and-casual-style"
-description: "Style is often a game of inches. While a crew neck is the safe, utilitarian choice for most, the V-neck introduces a level of intentionality that can either elevate an outfit or make it look like a costume. Why does the depth matter so much? It’s about the visual \\\"anchor\\\" of your face. A well-propor"
+description: "Style is often a game of inches. While a crew neck is the safe, utilitarian choice for most, the V-neck introduces a level of intentionality that can."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The V-Neck Depth Guide: How Low Is Too Low for Professional and Casual Style?</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

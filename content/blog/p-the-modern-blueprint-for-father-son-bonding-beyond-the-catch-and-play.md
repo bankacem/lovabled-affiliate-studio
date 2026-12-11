@@ -1,7 +1,7 @@
 ---
 title: "The Modern Blueprint for Father-Son Bonding: Beyond the Catch and Play"
 slug: "p-the-modern-blueprint-for-father-son-bonding-beyond-the-catch-and-play"
-description: "For decades, the narrative surrounding the father-son dynamic was centered on \\\"providing\\\" and \\\"toughening up.\\\" However, contemporary developmental psychology has pivoted. We now understand that a father’s role is not just to be a pillar of strength, but to be a mirror of emotional regulation. Accord"
+description: "For decades, the narrative surrounding the father-son dynamic was centered on \\\"providing\\\" and \\\"toughening up.\\\" However, contemporary."
 category: "Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Modern Blueprint for Father-Son Bonding: Beyond the Catch and Play</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "The Definitive Guide to the Bella Canvas 3001: Why It’s the Gold Standard for Custom Apparel"
 slug: "p-the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel"
-description: "Walk into any high-end boutique or scroll through a successful merch shop, and you’re likely staring at a Bella Canvas 3001. It’s the shirt that effectively ended the \\\"heavyweight, boxy t-shirt\\\" era of the 90s. Often referred to as the Unisex Jersey Short Sleeve Tee, this garment was designed to bri"
+description: "Walk into any high-end boutique or scroll through a successful merch shop, and you’re likely staring at a Bella Canvas 3001."
 category: "Home Decor"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Definitive Guide to the Bella Canvas 3001: Why It’s the Gold Standard for Custom Apparel</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

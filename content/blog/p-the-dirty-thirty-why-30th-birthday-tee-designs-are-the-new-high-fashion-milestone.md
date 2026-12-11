@@ -1,7 +1,7 @@
 ---
 title: "The Dirty Thirty: Why 30th Birthday Tee Designs Are the New High-Fashion Milestone"
 slug: "p-the-dirty-thirty-why-30th-birthday-tee-designs-are-the-new-high-fashion-milestone"
-description: "Turning 30 isn't just another candle on the cake; it’s a cultural rite of passage. In the world of custom apparel, we've seen a massive shift away from the \\\"Over the Hill\\\" black-balloon tropes of the 90s toward what designers call \\\"Empowerment Apparel.\\\" Today’s 30-year-old isn't mourning their youth"
+description: "Turning 30 isn't just another candle on the cake; it’s a cultural rite of passage. In the world of custom apparel, we've seen a massive shift away from."
 category: "Birthdays & Parties"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Dirty Thirty: Why 30th Birthday Tee Designs Are the New High-Fashion Milestone</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

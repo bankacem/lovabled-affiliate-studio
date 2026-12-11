@@ -1,7 +1,7 @@
 ---
 title: "The Foundation of Style: Master the Art of the Capsule Wardrobe T-Shirt"
 slug: "the-foundation-of-style-master-the-art-of-the-capsule-wardrobe-t-shirt"
-description: "Walk into the average bedroom, and you’ll likely find a dresser overflowing with \\\"disposable\\\" fashion. Statistics suggest the average consumer throws away roughly 81 pounds of clothing annually. In a world of fast fashion, the capsule wardrobe isn't just a trend; it's a rebellion against mediocrity."
+description: "Walk into the average bedroom, and you’ll likely find a dresser overflowing with \\\"disposable\\\" fashion."
 category: "Phone Cases & Accessories"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Foundation of Style: Master the Art of the Capsule Wardrobe T-Shirt</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

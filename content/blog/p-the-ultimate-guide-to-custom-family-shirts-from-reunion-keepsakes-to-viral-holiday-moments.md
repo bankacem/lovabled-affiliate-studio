@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Custom Family Shirts: From Reunion Keepsakes to Viral Holiday Moments"
 slug: "p-the-ultimate-guide-to-custom-family-shirts-from-reunion-keepsakes-to-viral-holiday-moments"
-description: "There is something undeniably powerful about a group of people moving through a crowded terminal or a busy park wearing the same colors. It’s a visual shorthand for \\\"we belong together.\\\" In the professional apparel world, we’ve seen custom family shirts evolve from simple iron-on transfers that crac"
+description: "There is something undeniably powerful about a group of people moving through a crowded terminal or a busy park wearing the same colors."
 category: "Gifts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Custom Family Shirts: From Reunion Keepsakes to Viral Holiday Moments</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

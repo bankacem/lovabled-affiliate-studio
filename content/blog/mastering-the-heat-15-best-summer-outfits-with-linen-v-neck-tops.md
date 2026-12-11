@@ -1,7 +1,7 @@
 ---
 title: "Mastering the Heat: 15 Best Summer Outfits with Linen V-Neck Tops"
 slug: "mastering-the-heat-15-best-summer-outfits-with-linen-v-neck-tops"
-description: "When the mercury hits 90 degrees and the humidity feels like a wet blanket, your choice of fabric isn't just a fashion statement; it's a survival strategy. Linen, derived from the flax plant, has been the gold standard for hot climates for millennia. Ancient Egyptians didn't wear it just for the aes"
+description: "When the mercury hits 90 degrees and the humidity feels like a wet blanket, your choice of fabric isn't just a fashion statement; it's a survival strategy."
 category: "Style Guides"
 tags: []
 author: "Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the Heat: 15 Best Summer Outfits with Linen V-Neck Tops</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

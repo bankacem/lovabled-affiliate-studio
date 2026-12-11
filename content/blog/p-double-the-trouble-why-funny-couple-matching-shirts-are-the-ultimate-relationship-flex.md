@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Double the Trouble: Why Funny Couple Matching Shirts are the Ultimate Relationship Flex</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "The Power of One: Why Minimalist One-Word Quote T-Shirts Are Dominating Modern Fashion"
 slug: "the-power-of-one-why-minimalist-one-word-quote-t-shirts-are-dominating-modern-fashion"
-description: "Walk through any urban center today—be it SoHo, Shoreditch, or Shibuya—and you'll notice a distinct shift away from the loud, maximalist logos of the early 2000s. We are witnessing the era of the \\\"Micro-Statement.\\\" But why would someone pay specifically for a t-shirt that features just a single word"
+description: "Walk through any urban center today—be it SoHo, Shoreditch, or Shibuya—and you'll notice a distinct shift away from the loud, maximalist logos of the."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Power of One: Why Minimalist One-Word Quote T-Shirts Are <a href="/blog/p-why-kindness-is-cool-retro-style-apparel-is-dominating-modern-streetwear" class="auto-link internal-link" title="Why Kindness Is Cool Retro Style Apparel Is Dominating Modern Streetwear">Dominating Modern</a> Fashion</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "Fall Fashion T-Shirts 2026: Best Autumn Tees & How to Style Them"
 slug: "the-art-of-the-autumn-layer-why-fall-fashion-t-shirts-are-your-wardrobes-secret-weapon"
-description: "Most people treat the t-shirt as a summer relic, something to be tossed into the back of the closet once the first leaf hits the pavement. What's interesting is that the t-shirt is actually more critical in October than it is in July. In the industry, we call this the \\\"anchor piece.\\\" It's the layer "
+description: "Most people treat the t-shirt as a summer relic, something to be tossed into the back of the closet once the first leaf hits the pavement."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Autumn Layer: Why Fall Fashion T-Shirts Are <a href="/blog/manifestation-journal-cover-design-shirts-why-your-wardrobe-is-the-new-vision-board" class="auto-link internal-link" title="Manifestation Journal Cover Design Shirts: Why Your Wardrobe is the New Vision Board">Your Wardrobe</a>'s <a href="/blog/p-the-invisible-layer-why-the-v-neck-undershirt-is-the-secret-weapon-of-modern-tailoring" class="auto-link internal-link" title="The Invisible Layer: Why the V-Neck Undershirt is the Secret Weapon of Modern Tailoring">Secret Weapon</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

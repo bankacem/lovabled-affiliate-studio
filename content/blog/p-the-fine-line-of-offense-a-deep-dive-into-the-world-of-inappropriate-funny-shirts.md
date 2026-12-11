@@ -1,7 +1,7 @@
 ---
 title: "The Fine Line of Offense: A Deep Dive into the World of Inappropriate Funny Shirts"
 slug: "p-the-fine-line-of-offense-a-deep-dive-into-the-world-of-inappropriate-funny-shirts"
-description: "Humor is a strange beast. What makes one person belly-laugh makes another call for a manager. In the world of fashion, specifically the niche of inappropriate funny shirts, we operate on what psychologists call the Benign Violation Theory. For a joke to be funny, it has to violate a norm, but it has"
+description: "Humor is a strange beast. What makes one person belly-laugh makes another call for a manager. In the world of fashion, specifically the niche of."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Fine Line of Offense: A Deep Dive into the World of Inappropriate Funny Shirts</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

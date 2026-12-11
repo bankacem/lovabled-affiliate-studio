@@ -1,7 +1,7 @@
 ---
 title: "Best White V-Neck T-Shirts for Men and Women 2026"
 slug: "p-the-quest-for-the-perfect-white-v-neck-a-masterclass-in-mens-and-womens-essentials"
-description: "Finding a white v-neck t-shirt sounds simple enough until you’re standing in a fitting room realizing you can see your skin through the fabric or that the collar looks like a wilted piece of bacon after one wash. To avoid these pitfalls, we have to look at the technical specifications of the garment"
+description: "Finding a white v-neck t-shirt sounds simple enough until you’re standing in a fitting room realizing you can see your skin through the fabric or that the."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Quest for the Perfect White V-Neck: A Masterclass in Men's and Women's Essentials</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

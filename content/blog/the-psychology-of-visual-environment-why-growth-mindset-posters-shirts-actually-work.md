@@ -1,7 +1,7 @@
 ---
 title: "The Psychology of Visual Environment: Why Growth Mindset Posters & Shirts Actually Work"
 slug: "the-psychology-of-visual-environment-why-growth-mindset-posters-shirts-actually-work"
-description: "Walk into any high-performing classroom or a Silicon Valley startup, and you’ll likely see them: bold, minimalist graphics reminding you that \\\"Failure is a Data Point\\\" or \\\"Your Brain is a Muscle.\\\" While cynics might dismiss these as mere wall filler, the cognitive science suggests something far more"
+description: "Walk into any high-performing classroom or a Silicon Valley startup, and you’ll likely see them: bold, minimalist graphics reminding you that \\\"Failure."
 category: "Home Decor"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Psychology of Visual Environment: Why Growth Mindset Posters & Shirts <a href="/blog/p-the-psychology-of-stationery-why-daily-affirmations-stickers-for-planners-actually-work" class="auto-link internal-link" title="The Psychology of Stationery: Why Daily Affirmations Stickers for Planners Actually Work">Actually Work</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

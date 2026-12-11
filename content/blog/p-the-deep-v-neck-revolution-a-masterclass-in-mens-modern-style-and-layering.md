@@ -1,7 +1,7 @@
 ---
 title: "The Deep V-Neck Revolution: A Masterclass in Men’s Modern Style and Layering"
 slug: "p-the-deep-v-neck-revolution-a-masterclass-in-mens-modern-style-and-layering"
-description: "For a long time, the deep V-neck suffered from a bit of an identity crisis. In the mid-2000s, it became synonymous with \\\"club-wear\\\" and questionable fashion choices. I remember walking through Soho and seeing necklines that practically reached the navel—it was a polarizing era, to say the least. How"
+description: "For a long time, the deep V-neck suffered from a bit of an identity crisis. In the mid-2000s, it became synonymous with \\\"club-wear\\\" and questionable."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Deep V-Neck Revolution: A Masterclass in Men’s Modern Style and Layering</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

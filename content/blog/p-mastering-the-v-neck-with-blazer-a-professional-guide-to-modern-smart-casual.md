@@ -1,7 +1,7 @@
 ---
 title: "Mastering the V-Neck with Blazer: A Professional Guide to Modern Smart-Casual"
 slug: "p-mastering-the-v-neck-with-blazer-a-professional-guide-to-modern-smart-casual"
-description: "There was a time, perhaps in the mid-2000s, when the V-neck and blazer combination became the \\\"uniform\\\" of the tech-bro and the off-duty executive. It was a reaction against the stifling nature of the necktie. While fashion trends are notoriously cyclical, this specific pairing hasn't just returned;"
+description: "There was a time, perhaps in the mid-2000s, when the V-neck and blazer combination became the \\\"uniform\\\" of the tech-bro and the off-duty executive."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the V-Neck with Blazer: A Professional Guide to Modern Smart-Casual</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

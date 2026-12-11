@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>V-Neck vs. Crew Neck: The Definitive Guide to Choosing the Right Neckline</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

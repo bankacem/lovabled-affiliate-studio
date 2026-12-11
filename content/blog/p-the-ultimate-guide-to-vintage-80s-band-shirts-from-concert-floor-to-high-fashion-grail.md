@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail"
 slug: "p-the-ultimate-guide-to-vintage-80s-band-shirts-from-concert-floor-to-high-fashion-grail"
-description: "Walking through a thrift store today, you might see a \\\"distressed\\\" Nirvana shirt produced by a fast-fashion giant. But for those who lived through the 1980s, a band shirt wasn't just a garment; it was a tribal marker. In an era before social media algorithms, wearing a 1984 Van Halen 1984 tour shirt"
+description: "Walking through a thrift store today, you might see a \\\"distressed\\\" Nirvana shirt produced by a fast-fashion giant."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

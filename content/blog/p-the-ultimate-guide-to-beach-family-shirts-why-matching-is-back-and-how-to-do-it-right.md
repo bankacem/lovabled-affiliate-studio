@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Beach Family Shirts: Why Matching is Back and How to Do It Right"
 slug: "p-the-ultimate-guide-to-beach-family-shirts-why-matching-is-back-and-how-to-do-it-right"
-description: "Walking down the boardwalk, you’ve seen them: the family of six clad in identical hibiscus prints. While some might dismiss it as \\\"cheesy,\\\" there is a deep-rooted psychological driver behind the matching beach shirt phenomenon. It’s about identity and belonging. When a family dresses in a cohesive t"
+description: "Walking down the boardwalk, you’ve seen them: the family of six clad in identical hibiscus prints."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Guide to Beach Family Shirts: Why Matching is Back and How to Do It Right</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "What is Cottagecore Fashion? The Definitive Guide to the Romantic Rural Aesthetic"
 slug: "what-is-cottagecore-fashion-the-definitive-guide-to-the-romantic-rural-aesthetic"
-description: "Walk through any city park on a Saturday afternoon, and you are bound to see it: a flurry of billowing linen, a flash of embroidery, and perhaps a straw boater hat. This isn't a reenactment of a Jane Austen novel—it is Cottagecore. But what exactly is this movement that has captured the hearts of Ge"
+description: "Walk through any city park on a Saturday afternoon, and you are bound to see it: a flurry of billowing linen, a flash of embroidery, and perhaps a straw."
 category: "Phone Cases & Accessories"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>What is Cottagecore Fashion? The <a href="/blog/p-the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to the Romantic Rural Aesthetic</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

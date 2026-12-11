@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Playbook for Custom School Spirit Shirts: Quality, Comfort, and Community"
 slug: "the-ultimate-playbook-for-custom-school-spirit-shirts-quality-comfort-and-community"
-description: "Walking into a gymnasium during a Friday night rivalry game, the first thing you notice isn't the score—it's the sea of color. Whether it's a deep crimson or a vibrant royal blue, those custom school spirit shirts serve a purpose far beyond simple fashion. They are social identifiers. Research in ed"
+description: "Walking into a gymnasium during a Friday night rivalry game, the first thing you notice isn't the score—it's the sea of color."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Ultimate Playbook for Custom School Spirit Shirts: Quality, Comfort, and Community</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

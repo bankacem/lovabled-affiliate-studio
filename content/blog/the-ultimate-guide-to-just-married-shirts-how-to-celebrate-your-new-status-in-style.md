@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Just Married Shirts: How to Celebrate Your New Status in Style"
 slug: "the-ultimate-guide-to-just-married-shirts-how-to-celebrate-your-new-status-in-style"
-description: "Stepping out of the reception and into the world as a married unit is a surreal experience. While the wedding gown and tuxedo are the stars of the ceremony, the \\\"Just Married\\\" shirt has become the unofficial uniform of the post-wedding glow. It’s more than just fabric; it’s a public declaration of a"
+description: "Stepping out of the reception and into the world as a married unit is a surreal experience. While the wedding gown and tuxedo are the stars of the."
 category: "Weddings & Bridal"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Just Married Shirts: How to Celebrate Your New Status in Style</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

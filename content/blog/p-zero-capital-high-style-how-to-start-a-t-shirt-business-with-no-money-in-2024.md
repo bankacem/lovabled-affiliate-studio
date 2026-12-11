@@ -1,7 +1,7 @@
 ---
 title: "Zero Capital, High Style: How to Start a T-Shirt Business with No Money in 2026"
 slug: "p-zero-capital-high-style-how-to-start-a-t-shirt-business-with-no-money-in-2024"
-description: "Let’s cut through the fluff right away. Most business \\\"gurus\\\" tell you that starting a business is free, but they usually forget to mention the cost of your time. When we talk about starting a t-shirt business with no money, we are specifically talking about zero financial capital. You won’t be buyi"
+description: "Let’s cut through the fluff right away. Most business \\\"gurus\\\" tell you that starting a business is free, but they usually forget to mention the cost."
 category: "Phone Cases & Accessories"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Zero Capital, High Style: How to Start a T-Shirt Business with No Money in 2026</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

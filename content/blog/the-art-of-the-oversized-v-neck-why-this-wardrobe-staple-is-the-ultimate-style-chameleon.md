@@ -1,7 +1,7 @@
 ---
 title: "The Art of the Oversized V-Neck: Why This Wardrobe Staple is the Ultimate Style Chameleon"
 slug: "the-art-of-the-oversized-v-neck-why-this-wardrobe-staple-is-the-ultimate-style-chameleon"
-description: "There is a specific kind of confidence that comes from wearing something twice your size and looking like you own the room. For years, the fashion industry pushed \\\"body-con\\\" as the gold standard for femininity. However, the shift toward oversized garments—specifically the oversized V-neck—represents"
+description: "There is a specific kind of confidence that comes from wearing something twice your size and looking like you own the room."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the <a href="/blog/the-oversized-v-neck-renaissance-mastering-summer-2026s-most-versatile-staple" class="auto-link internal-link" title="The Oversized V-Neck Renaissance: Mastering Summer 2026's Most Versatile Staple">Oversized V-Neck</a>: Why <a href="/blog/p-the-crop-v-neck-top-why-this-wardrobe-workhorse-is-taking-over-modern-fashion" class="auto-link internal-link" title="The Crop V Neck Top: Why This Wardrobe Workhorse Is Taking Over Modern Fashion">This Wardrobe</a> Staple is the <a href="/blog/the-art-of-the-fade-why-worn-out-vintage-band-t-shirts-are-the-ultimate-style-flex" class="auto-link internal-link" title="The Art of the Fade: Why Worn-Out Vintage Band T-Shirts Are the Ultimate Style Flex">Ultimate Style</a> Chameleon</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

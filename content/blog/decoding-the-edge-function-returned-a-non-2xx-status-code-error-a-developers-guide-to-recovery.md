@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Decoding the "Edge Function Returned a Non-2xx Status Code" Error: A Developer’s Guide to Recovery</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

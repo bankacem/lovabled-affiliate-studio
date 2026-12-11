@@ -1,7 +1,7 @@
 ---
 title: "Tattoo Flash Art T-Shirts 2026: Old School Style Designs & Where to Buy"
 slug: "the-resurgence-of-the-old-school-tattoo-flash-art-shirt-why-heritage-design-is-dominating-modern-str"
-description: "Long before Instagram feeds were filled with minimalist fine-line tattoos, the walls of tattoo parlors were covered in \\\"flash.\\\" These hand-painted sheets of paper offered sailors and soldiers a menu of designs they could get on the fly—hence the name. It was a utilitarian way to handle high volume i"
+description: "Long before Instagram feeds were filled with minimalist fine-line tattoos, the walls of tattoo parlors were covered in \\\"flash.\\\" These hand-painted."
 category: "Design & AI Tools"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Resurgence of the Old School Tattoo Flash Art Shirt: Why Heritage Design is <a href="/blog/p-why-kindness-is-cool-retro-style-apparel-is-dominating-modern-streetwear" class="auto-link internal-link" title="Why Kindness Is Cool Retro Style Apparel Is Dominating Modern Streetwear">Dominating Modern Streetwear</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

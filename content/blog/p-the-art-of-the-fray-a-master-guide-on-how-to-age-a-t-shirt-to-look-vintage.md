@@ -1,7 +1,7 @@
 ---
 title: "How to Age a T-Shirt to Look Vintage: Step-by-Step Guide"
 slug: "p-the-art-of-the-fray-a-master-guide-on-how-to-age-a-t-shirt-to-look-vintage"
-description: "There is something inherently soul-less about a crisp, stiff, brand-new heavy cotton t-shirt. It lacks history. In the world of high-end streetwear and heritage fashion, the \\\"vintage\\\" aesthetic isn't just about looking old; it’s about the tactile experience of a garment that has survived decades of "
+description: "There is something inherently soul-less about a crisp, stiff, brand-new heavy cotton t-shirt. It lacks history."
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Fray: A Master Guide on How to Age a T-Shirt to Look Vintage</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

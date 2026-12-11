@@ -1,7 +1,7 @@
 ---
 title: "How to Dress Streetwear Style: Complete Beginner's Guide 2026"
 slug: "the-concrete-runway-a-no-nonsense-guide-to-mastering-streetwear-style"
-description: "Walk down any metropolitan street today, and you'll see it: the oversized graphic tees, the technical joggers, and the ubiquitous sneakers. But here is the thing about streetwear—if you treat it merely as a \\\"trend,\\\" you've already missed the point. Born from the intersection of 1980s New York hip-ho"
+description: "Walk down any metropolitan street today, and you'll see it: the oversized graphic tees, the technical joggers, and the ubiquitous sneakers."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Concrete Runway: A <a href="/blog/p-zero-inventory-high-margin-the-no-nonsense-guide-to-starting-a-print-on-demand-business-in-2026" class="auto-link internal-link" title="Zero Inventory, High Margin: The No-Nonsense Guide to Starting a Print on Demand Business in 2026">No-Nonsense Guide</a> to Mastering Streetwear Style</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

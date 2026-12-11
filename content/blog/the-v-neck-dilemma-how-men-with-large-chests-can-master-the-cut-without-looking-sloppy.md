@@ -1,7 +1,7 @@
 ---
 title: "The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy"
 slug: "the-v-neck-dilemma-how-men-with-large-chests-can-master-the-cut-without-looking-sloppy"
-description: "Finding a shirt that fits a \\\"power lifter\\\" or \\\"athletic\\\" frame often feels like a losing battle. If it fits the chest, the waist is a tent; if it fits the waist, the buttons (or seams) are screaming for mercy. This is where the V-neck enters the conversation as a strategic tool rather than just a fa"
+description: "Finding a shirt that fits a \\\"power lifter\\\" or \\\"athletic\\\" frame often feels like a losing battle."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The V-Neck Dilemma: How Men with Large Chests Can Master the Cut <a href="/blog/the-art-of-the-v-neck-mastering-minimalist-styling-without-looking-dated" class="auto-link internal-link" title="The Art of the V-Neck: Mastering Minimalist Styling Without Looking Dated">Without Looking</a> Sloppy</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

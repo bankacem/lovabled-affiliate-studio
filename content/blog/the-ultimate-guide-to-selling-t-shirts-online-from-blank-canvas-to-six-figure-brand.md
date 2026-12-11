@@ -1,7 +1,7 @@
 ---
 title: "How to Sell T-Shirts Online: A Practical Guide"
 slug: "the-ultimate-guide-to-selling-t-shirts-online-from-blank-canvas-to-six-figure-brand"
-description: "Build a t-shirt business online with practical steps for choosing a niche, developing designs, selecting fulfillment, pricing products, and earning repeat customers."
+description: "Build a t-shirt business online with practical steps for choosing a niche, developing designs, selecting fulfillment, pricing products, and earning repeat."
 category: "Ecommerce & Marketing"
 tags: ["sell t-shirts online", "t-shirt business", "print on demand"]
 author: "Emma Carter"

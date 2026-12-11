@@ -1,7 +1,7 @@
 ---
 title: "Minimalist Quote T-Shirts 2026: Best 'Choose Peace' & Positive Tees"
 slug: "the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme"
-description: "Walk into any major metropolitan area today, and you’ll notice a distinct shift. The loud logos and neon patterns of the early 2010s have been replaced by a \\\"quiet luxury\\\" or \\\"essentialist\\\" aesthetic. But it isn't just about looking sleek. There is a deep-seated psychological driver behind the \\\"Choo"
+description: "Walk into any major metropolitan area today, and you’ll notice a distinct shift. The loud logos and neon patterns of the early 2010s have been replaced by."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is <a href="/blog/p-the-stick-on-revolution-why-mental-health-awareness-stickers-are-more-than-just-decor" class="auto-link internal-link" title="The Stick-on Revolution: Why Mental Health Awareness Stickers Are More Than Just Decor">More Than</a> a <a href="/blog/we-ride-at-dawn-funny-frog-and-goose-chaotic-meme-retro-shirt-the-ultimate-fashion-statement-for-mem" class="auto-link internal-link" title="We Ride at Dawn Funny Frog and Goose - Chaotic Meme Retro Shirt: The Ultimate Fashion Statement for Meme Lovers">Fashion Statement</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

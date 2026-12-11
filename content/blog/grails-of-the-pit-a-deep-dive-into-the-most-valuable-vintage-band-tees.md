@@ -1,7 +1,7 @@
 ---
 title: "Grails of the Pit: A Deep Dive Into the Most Valuable Vintage Band Tees"
 slug: "grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees"
-description: "Walking through a flea market a decade ago, you might have snagged a thrashed 1992 Nirvana \\\"Sliver\\\" shirt for twenty bucks. Today? That same piece of cotton could easily net you $2,000 or more. The vintage band tee market has transitioned from a subculture obsession into a high-stakes investment are"
+description: "Walking through a flea market a decade ago, you might have snagged a thrashed 1992 Nirvana \\\"Sliver\\\" shirt for twenty bucks. Today?"
 category: "Vintage & Retro"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Grails of the Pit: A Deep Dive Into the <a href="/blog/the-holy-grail-of-cotton-most-valuable-vintage-t-shirts-to-collect-in-2026" class="auto-link internal-link" title="The Holy Grail of Cotton: Most Valuable Vintage T-Shirts to Collect in 2026">Most Valuable Vintage</a> <a href="/blog/the-definitive-guide-to-sourcing-authentic-vintage-band-tees-for-the-ultimate-grunge-aesthetic" class="auto-link internal-link" title="The Definitive Guide to Sourcing Authentic Vintage Band Tees for the Ultimate Grunge Aesthetic">Band Tees</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

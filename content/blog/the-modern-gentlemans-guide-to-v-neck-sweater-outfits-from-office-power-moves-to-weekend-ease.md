@@ -1,7 +1,7 @@
 ---
 title: "The Modern Gentleman's Guide to V-Neck Sweater Outfits: From Office Power Moves to Weekend Ease"
 slug: "the-modern-gentlemans-guide-to-v-neck-sweater-outfits-from-office-power-moves-to-weekend-ease"
-description: "There is a specific kind of understated confidence that comes with a well-fitted V-neck sweater. While the crew neck often feels youthful and athletic, the V-neck carries a legacy of academic and professional sophistication. Originally popularized in the 1920s as a functional sporting garment—think "
+description: "There is a specific kind of understated confidence that comes with a well-fitted V-neck sweater."
 category: "Hoodies & Sweatshirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Modern Gentleman's Guide to <a href="/blog/mastering-the-art-how-to-layer-a-v-neck-sweater-over-a-collared-shirt-for-women" class="auto-link internal-link" title="Mastering the Art: How to Layer a V-Neck Sweater Over a Collared Shirt for Women">V-Neck Sweater</a> Outfits: From Office Power Moves to Weekend Ease</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

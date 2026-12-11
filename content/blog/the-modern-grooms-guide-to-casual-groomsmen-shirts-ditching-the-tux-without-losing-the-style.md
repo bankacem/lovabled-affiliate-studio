@@ -1,7 +1,7 @@
 ---
 title: "The Modern Groom’s Guide to Casual Groomsmen Shirts: Ditching the Tux Without Losing the Style"
 slug: "the-modern-grooms-guide-to-casual-groomsmen-shirts-ditching-the-tux-without-losing-the-style"
-description: "Gone are the days when a wedding invitation automatically implied a stiff rented tuxedo and a polyester vest. In my years of observing wedding trends, I've noticed a massive pivot toward \\\"approachable elegance.\\\" According to recent industry data, nearly 40% of modern weddings now fall under the \\\"sem"
+description: "Gone are the days when a wedding invitation automatically implied a stiff rented tuxedo and a polyester vest."
 category: "Weddings & Bridal"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Modern Groom’s Guide to Casual <a href="/blog/the-ultimate-guide-to-choosing-the-perfect-groomsmen-shirts" class="auto-link internal-link" title="The Ultimate Guide to Choosing the Perfect Groomsmen Shirts">Groomsmen Shirts</a>: Ditching the Tux <a href="/blog/p-the-ultimate-guide-to-custom-apparel-how-to-print-on-t-shirts-at-home-without-losing-your-mind" class="auto-link internal-link" title="The Ultimate Guide to Custom Apparel: How to Print on T-Shirts at Home Without Losing Your Mind">Without Losing</a> the Style</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
