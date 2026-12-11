@@ -8,7 +8,7 @@ author: "Emma Carter"
 image: "/blog-images/dd36dfe2c64b683f449b.webp"
 image_alt: "The Oversized T-Shirt Revolution: Why \\\"Too Big\\\" Is Exactly Right for Modern Style"
 date: "2026-06-26"
-updated: "2026-07-22"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -35,6 +35,23 @@ read_time: "5 min read"
       <li>Sustainability matters; look for organic cotton to avoid the "synthetic sheen" of cheap blends.</li>
     </ul>
   </div>
+
+  <section id="oversized-gsm-guide-2026">
+    <h2>2026 Oversized T-Shirt Fabric Weight (GSM) &amp; Fit Guide</h2>
+    <p>The secret to a great oversized tee is <strong>fabric weight (GSM)</strong>, not just buying 2 sizes up. Thin 140 GSM shirts drape like pajamas when oversized, while <strong>200–280 GSM heavyweight cotton</strong> holds a structured boxy silhouette:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Weight Class</th><th>GSM / Oz</th><th>How It Drapes Oversized</th><th>Best Example</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Lightweight</strong></td><td>140–160 GSM (4.2 oz)</td><td>Clingy, floppy collar—avoid for boxy oversized</td><td>Standard promo tees / fitted Bella+Canvas 3001</td></tr>
+          <tr><td><strong>Heavyweight Streetwear</strong></td><td>205–240 GSM (6.1–7.0 oz)</td><td>Structured boxy drape, thick ribbed collar</td><td>Comfort Colors 1717 (6.1 oz), Shaka Wear</td></tr>
+          <tr><td><strong>Ultra-Heavy Luxury</strong></td><td>260–300+ GSM (7.5–9 oz)</td><td>Architectural drop-shoulder streetwear silhouette</td><td>Cut-and-sew luxury streetwear blanks</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section id="history">
     <h2>The Evolution of the Oversized Silhouette</h2>
@@ -175,5 +192,21 @@ read_time: "5 min read"
         <p itemprop="text">It's tricky but possible. Stick to neutral colors (black, cream, or navy), ensure the fabric is high-quality and wrinkle-free, and pair it with tailored trousers and clean loafers. It's a "creative professional" look rather than a traditional corporate one.</p>
       </div>
     </div>
+  </section>
+
+  <section id="oversized-faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Should I size up or buy a true oversized-cut t-shirt?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">A true boxy/oversized cut gives you dropped shoulders and wider sleeves without making the shirt excessively long past your hips. If sizing up a standard tee like Comfort Colors 1717, go up just 1 size.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Related Fit &amp; Blank Guides</h2>
+    <ul>
+      <li>Check exact measurements in our <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-Shirt Size Chart Guide</a> and review heavyweight blanks in <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a>.</li>
+    </ul>
   </section>
 </article>

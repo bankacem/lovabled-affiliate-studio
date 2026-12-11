@@ -8,7 +8,7 @@ author: "Emma Carter"
 image: "/blog-images/a18a23a660ef60e55cd2.webp"
 image_alt: "The Definitive Vintage T-Shirt Grading Guide: How to Value Your Grails"
 date: "2026-07-14"
-updated: "2026-07-14"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -36,6 +36,24 @@ read_time: "5 min read"
       <li>Authentication must happen before grading to ensure the piece is an original period-correct item.</li>
     </ul>
   </div>
+
+  <section id="vintage-grading-scale-2026">
+    <h2>2026 Vintage T-Shirt Condition Grading Scale &amp; Value Impact</h2>
+    <p>In the 2026 secondary market (Depop, Grailed, eBay, Whatnot), exact condition grading directly controls resale value—and unlike sneakers, <strong>natural fade ("sunfade") can actually increase value</strong> on 90s band and streetwear grails:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Grade</th><th>Visual Definition</th><th>Typical Value Multiplier</th><th>Buyer Expectation</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>DS / NWT (Deadstock)</strong></td><td>Unworn, original tags, zero wash wear</td><td>1.2x – 1.5x (if no dry rot)</td><td>Must pass dry-rot test on black 90s blanks</td></tr>
+          <tr><td><strong>Near Mint (9/10)</strong></td><td>Crisp print, rich color, no holes or stains</td><td>1.0x Baseline</td><td>Ready to wear immediately</td></tr>
+          <tr><td><strong>Thrashed / Distressed (6–7/10)</strong></td><td>Charcoal sunfade, micro-pinholes, cracked plastisol</td><td>0.8x – 1.3x (niche dependent)</td><td>Highly desirable for 90s grunge/metal; must disclose every flaw</td></tr>
+          <tr><td><strong>Dry Rot (Unwearable)</strong></td><td>Sulfur-dyed black fabric tears easily under light pull</td><td>0.05x – 0.1x (Display only)</td><td>Must be clearly disclosed as non-wearable</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section id="understanding-grading">
     <h2>Understanding the Grading Ecosystem</h2>
@@ -170,5 +188,36 @@ read_time: "5 min read"
         <p itemprop="text">No. Dry rot is a structural failure of the cotton fibers at a molecular level. There is no spray or treatment that can restore the strength of the fabric once it has begun to rot.</p>
       </div>
     </div>
+  </section>
+
+  <section id="vintage-grading-mistakes-2026">
+    <h2>3 Grading Mistakes That Trigger Refunds on Grailed &amp; eBay</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Mistake</th><th>Outcome</th><th>2026 Fix</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Listing Tag Size Without Pit-to-Pit Measurements</strong></td><td>1990s XL often measures like a modern M/L, causing INAD returns</td><td>Always include flat pit-to-pit (width) and collar-to-hem (length) in inches</td></tr>
+          <tr><td><strong>Hiding Pinholes or Underarm Yellowing</strong></td><td>Disputes and negative seller feedback</td><td>Photograph every pinhole next to a coin in bright daylight</td></tr>
+          <tr><td><strong>Pricing Off Active Listings Instead of Sold Comps</strong></td><td>Shirt sits unsold for 12+ months</td><td>Filter eBay by <em>Sold Items</em> from the last 90 days for real market value</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Does fading or cracking hurt a vintage t-shirt&apos;s value?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Not always. Natural charcoal sunfading and evenly cracked plastisol ink are prized by collectors of 1980s–1990s rock, metal, and rap tees, whereas grease stains or ripped collars reduce value.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Related Vintage Guides</h2>
+    <ul>
+      <li>Verify authenticity first with <a href="/blog/single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication">Single Stitch vs Double Stitch</a> and <a href="/blog/the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-truly-old-or-just-a-modern-co">Authenticating Vintage T-Shirts</a>.</li>
+    </ul>
   </section>
 </article>

@@ -8,7 +8,7 @@ author: "Emma Carter"
 image: "/blog-images/917e27f9bc3a30969787.webp"
 image_alt: "The Ultimate Guide to Authenticating Vintage: How to Tell if a Shirt is Truly Old or Just a Modern Copy"
 date: "2026-07-16"
-updated: "2026-07-16"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -38,6 +38,25 @@ read_time: "5 min read"
       <li>Made in USA labels are a primary benchmark for vintage American streetwear.</li>
     </ul>
   </div>
+
+  <section id="vintage-auth-checklist-2026">
+    <h2>The 5-Point Vintage T-Shirt Authentication Checklist (2026)</h2>
+    <p>With high-grade modern bootlegs flooding online marketplaces in 2026, never rely on a single clue. Run every vintage tee through this 5-point check:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Check</th><th>Authentic 80s/90s Tee</th><th>Modern Bootleg Red Flag</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. Neck Tag Stitching</strong></td><td>Cleanly sewn into collar seam with period-correct font</td><td>Crooked restitched tag, wrong RN number, or misspelled country</td></tr>
+          <tr><td><strong>2. Print Ink Type</strong></td><td>Screen-printed plastisol with natural spiderweb micro-cracking</td><td>Flat DTG ink soaked into cotton or shiny DTF film feel</td></tr>
+          <tr><td><strong>3. Copyright &amp; Licensing</strong></td><td>Crisp date matching tour/release year &amp; licensor</td><td>Blurry scanned copyright text or missing licensor line</td></tr>
+          <tr><td><strong>4. Hem &amp; Construction</strong></td><td>Tubular body (no side seams) + era-appropriate stitch</td><td>Side-seamed modern blank with artificially distressed hems</td></tr>
+          <tr><td><strong>5. Fabric Hand-Feel</strong></td><td>Softened combed/carded cotton with natural drape</td><td>Stiff chemical-washed feel with artificial sandpaper holes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section id="introduction">
     <h2>The Art of the Vintage Hunt</h2>
@@ -166,5 +185,21 @@ read_time: "5 min read"
         <p itemprop="text">No, but "sun-fading" (where the shoulders are lighter than the rest of the shirt) is a strong indicator of an item that has been around for decades. Modern "acid wash" or "pigment dye" can look similar, but they usually have a more uniform mottled pattern across the whole garment.</p>
       </div>
     </div>
+  </section>
+
+  <section id="vintage-auth-faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How can I spot a modern DTG reprint pretending to be vintage?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Inspect the print up close: authentic 1980s–1990s tees were screen printed with layered plastisol ink that sits slightly on top of the fibers, whereas modern DTG reprints look flat, matte, and slightly grainy with a faint rectangular pretreatment box.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Related Vintage Guides</h2>
+    <ul>
+      <li>Check stitching in <a href="/blog/single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication">Single Stitch vs Double Stitch</a> and value your finds in <a href="/blog/the-definitive-vintage-t-shirt-grading-guide-how-to-value-your-grails">Vintage T-Shirt Grading Guide</a>.</li>
+    </ul>
   </section>
 </article>
