@@ -1,7 +1,7 @@
 ---
 title: "Custom Team Sports Shirts: How to Design & Order in Bulk"
 slug: "performance-and-identity-the-professional-guide-to-custom-team-shirts-for-sports"
-description: "Step onto any field, court, or pitch, and the first thing you notice isn't the skill level—it's the visual presence. There is a deep-seated psychological shift that occurs when an athlete pulls on a custom team shirt. It isn't merely about aesthetics; it's about the transition from individual to uni"
+description: "Step onto any field, court, or pitch, and the first thing you notice isn't the skill level—it's the visual presence."
 category: "Print on Demand Business"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Performance and Identity: The <a href="/blog/p-how-to-design-a-t-shirt-from-scratch-a-professional-guide-to-wearable-art" class="auto-link internal-link" title="How to Design a T-Shirt From Scratch: A Professional Guide to Wearable Art">Professional Guide</a> to Custom Team Shirts for Sports</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -46,8 +44,7 @@ read_time: "5 min read"
     <p>Research in sports psychology suggests that "enclothed cognition"—the influence that clothes have on the wearer's psychological processes—can actually impact performance. When you look like a pro, you tend to hold yourself to a higher standard. ومن زاوية أخرى مكملة, a cohesive look acts as a visual shorthand for opponents, signaling discipline and organization before the first whistle even blows.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A unified basketball team in a huddle wearing matching moisture-wicking custom jerseys with bold typography">
-    </div>
+      </div>
   </section>
 
   <section id="fabric-science">
@@ -135,8 +132,7 @@ read_time: "5 min read"
     <p><strong>Pro Tip:</strong> Always use a high-contrast stroke (outline) around numbers. A white number on a light grey heather shirt is a referee's nightmare. According to NCAA guidelines—which serve as a great benchmark for any level—numbers should be at least 6 inches on the front and 8 inches on the back for maximum visibility.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="A split screen showing poor vs. good color contrast for sports jersey numbers">
-    </div>
+      </div>
 
     <h3>Vector vs. Raster</h3>
     <p>I cannot stress this enough: provide your printer with vector files (.AI, .EPS, or .SVG). Raster images (.JPG, .PNG) are made of pixels and will look blurry or "pixelated" when blown up to fit a chest print. Using vector art ensures your logo remains crisp whether it's on a sleeve or a giant stadium banner.</p>

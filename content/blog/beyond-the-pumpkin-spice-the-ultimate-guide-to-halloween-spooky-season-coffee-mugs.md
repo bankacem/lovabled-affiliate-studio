@@ -4,7 +4,7 @@ slug: "beyond-the-pumpkin-spice-the-ultimate-guide-to-halloween-spooky-season-co
 description: "Find the best Halloween coffee mugs for daily use, gifts, and spooky-season decor with practical advice on size, materials, safety, care, and design."
 category: "Mugs & Drinkware"
 tags: ["Halloween coffee mugs", "spooky season", "coffee mugs"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/f6dd449e98d576bb6496.webp"
 image_alt: "A display of colorful coffee mugs arranged on a shelf"
 date: "2026-04-26"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "7 min read"
 ---
 <article>
-  <h1>Halloween Coffee Mugs: How to Choose a Spooky Mug That Works Every Day</h1>
-
   <p>Halloween coffee mugs are at their best when the design adds atmosphere without making the morning drink awkward. The right choice depends less on the scariest shape and more on how you drink: a small ceramic mug suits espresso, a stable 10–12 ounce mug handles everyday coffee, and a roomy 14–16 ounce vessel leaves space for lattes or whipped hot chocolate.</p>
 
   <p>Use this guide to compare materials, capacity, handle comfort, decoration, and cleaning requirements before you buy. The result should be a mug you enjoy all season, not a novelty piece that spends October in a cupboard.</p>

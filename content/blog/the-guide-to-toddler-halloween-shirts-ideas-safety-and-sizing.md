@@ -1,7 +1,7 @@
 ---
 title: "Toddler Halloween Shirts: Ideas, Safety & Sizing — The 2026 Parent Guide"
 slug: "the-guide-to-toddler-halloween-shirts-ideas-safety-and-sizing"
-description: "The complete parent guide to toddler and kids Halloween shirts: age-by-age fit, safety and comfort rules, cute theme ideas, sizing, washing, and photo tips for 2026."
+description: "The complete parent guide to toddler and kids Halloween shirts: age-by-age fit, safety and comfort rules, cute theme ideas, sizing, washing, and photo."
 category: "T-Shirts"
 tags: ["toddler halloween shirts", "kids halloween shirts", "baby halloween shirt", "baby's first halloween", "halloween shirts for kids", "spooky season"]
 author: "Emma Carter"

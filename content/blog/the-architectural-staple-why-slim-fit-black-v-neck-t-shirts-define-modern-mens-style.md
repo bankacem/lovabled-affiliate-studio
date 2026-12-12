@@ -1,7 +1,7 @@
 ---
 title: "The Architectural Staple: Why Slim Fit Black V-Neck T-Shirts Define Modern Men’s Style"
 slug: "the-architectural-staple-why-slim-fit-black-v-neck-t-shirts-define-modern-mens-style"
-description: "Walk into any high-end boutique or a local department store, and you’ll find rows of basic tees. But here is the thing: not all basics are created equal. The slim fit black v-neck occupies a very specific niche in the sartorial world. It is the \\\"Swiss Army Knife\\\" of clothing. Unlike the crew neck, w"
+description: "Walk into any high-end boutique or a local department store, and you’ll find rows of basic tees. But here is the thing: not all basics are created equal."
 category: "Style Guides"
 tags: []
 author: "Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Architectural Staple: Why Slim Fit Black <a href="/blog/p-the-ultimate-guide-to-the-best-v-neck-t-shirts-for-women-with-curvy-figures" class="auto-link internal-link" title="The Ultimate Guide to the Best V-Neck T-Shirts for Women with Curvy Figures">V-Neck T-Shirts</a> Define Modern <a href="/blog/the-guide-to-dad-joke-shirts-why-punny-fashion-is-the-king-o" class="auto-link internal-link" title="The  Guide to Dad Joke Shirts: Why Punny Fashion is the King of Men’s Style">Men’s Style</a></h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -1,7 +1,7 @@
 ---
 title: "How to Make a Shirt Smaller Without Sewing: 5 Easy Methods"
 slug: "the-art-of-the-perfect-fit-how-to-make-a-shirt-smaller-without-touching-a-needle"
-description: "We’ve all been there. You find the perfect vintage band tee or a high-quality linen button-down at a thrift store, but it fits like a tent. Or perhaps you've lost a bit of weight and your favorite wardrobe staples are starting to look like hand-me-downs from a giant. While a tailor is the gold stand"
+description: "We’ve all been there. You find the perfect vintage band tee or a high-quality linen button-down at a thrift store, but it fits like a tent."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Perfect Fit: How to Make a Shirt Smaller Without Touching a Needle</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -59,8 +57,7 @@ read_time: "5 min read"
     <p><em>A word of caution:</em> This is a one-way street. Once you've shrunk those fibers, "un-shrinking" them is a tedious process involving baby shampoo and a lot of prayer. If the shirt has a screen-printed graphic, turn it inside out to prevent the design from cracking under the intense heat.</p>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="Close up of cotton fabric fibers showing the weave density before and after shrinking">
-    </div>
+      </div>
   </section>
 
   <section id="knots-and-ties">
@@ -88,8 +85,7 @@ read_time: "5 min read"
     </ul>
 
     <div class="image-">
-      <img src="/placeholder.svg" alt="Demonstration of using a cinch clip on the back of an oversized linen shirt to create a fitted waist">
-    </div>
+      </div>
   </section>
 
   <section id="adhesive-solutions">

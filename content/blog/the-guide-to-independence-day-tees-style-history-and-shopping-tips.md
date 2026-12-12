@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Independence Day Tees: Style, History, and Shopping Tips"
 slug: "the-guide-to-independence-day-tees-style-history-and-shopping-tips"
-description: "Independence Day, celebrated annually on July 4th, has been a cornerstone of American culture since the late 18th century. However, the tradition of wearing specific \\\"Independence Day tees\\\" is a relatively modern phenomenon. In the early 19th century, celebrations were formal affairs involving parad"
+description: "Independence Day, celebrated annually on July 4th, has been a cornerstone of American culture since the late 18th century."
 category: "Style Guides"
 tags: []
 author: "Writer"

@@ -1,7 +1,7 @@
 ---
 title: "The Foundation of Style: Master the Art of the Capsule Wardrobe T-Shirt"
 slug: "the-foundation-of-style-master-the-art-of-the-capsule-wardrobe-t-shirt"
-description: "Walk into the average bedroom, and you’ll likely find a dresser overflowing with \\\"disposable\\\" fashion. Statistics suggest the average consumer throws away roughly 81 pounds of clothing annually. In a world of fast fashion, the capsule wardrobe isn't just a trend; it's a rebellion against mediocrity."
+description: "Walk into the average bedroom, and you’ll likely find a dresser overflowing with \\\"disposable\\\" fashion."
 category: "Phone Cases & Accessories"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Foundation of Style: Master the Art of the Capsule Wardrobe T-Shirt</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -46,8 +44,7 @@ read_time: "5 min read"
 
     <p>What's interesting is how we've been conditioned to view t-shirts as "basic" or "replaceable." In my experience, the t-shirt is the most difficult piece to get right. If your blazer is the architectural frame, the t-shirt is the foundation. If the foundation is cracked—pilling, transparent, or misshapen—the entire aesthetic crumbles. A true capsule wardrobe t-shirt must withstand 50+ washes <a href="/blog/p-the-ultimate-guide-to-custom-apparel-how-to-print-on-t-shirts-at-home-without-losing-your-mind" class="auto-link internal-link" title="The Ultimate Guide to Custom Apparel: How to Print on T-Shirts at Home Without Losing Your Mind">without losing</a> its structural integrity.</p>
 
-    <img src="/placeholder.svg" alt="A stack of neatly folded high-quality organic cotton t-shirts in neutral tones on a wooden shelf">
-  </section>
+    </section>
 
   <section id="fabric-science">
     <h2>Fabric Science: Why GSM and Fiber Matter</h2>
@@ -72,8 +69,7 @@ read_time: "5 min read"
     <h3>The V-Neck</h3>
     <p>V-necks are polarizing. While they are excellent for elongating the neck and acting as an invisible undershirt, they've fallen out of fashion favor recently. If you choose a V-neck, ensure the "V" isn't too deep; it should terminate no lower than the top of your armpits.</p>
 
-    <img src="/placeholder.svg" alt="Comparison of crew neck versus V-neck t-shirt styles on a mannequin">
-  </section>
+    </section>
 
   <section id="color-theory">
     <h2>Color Theory for Minimalists</h2>

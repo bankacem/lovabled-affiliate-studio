@@ -9,7 +9,7 @@ image: "/blog-images/2b918d16e27f4a9ba794.webp"
 image_alt: "SEO plugin settings for a beginner WordPress website"
 date: "2026-07-05"
 updated: "2026-07-05"
-status: "published"
+status: "draft"
 scheduled_at: ""
 read_time: "10 دقائق"
 ---

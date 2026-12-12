@@ -1,7 +1,7 @@
 ---
 title: "Wedding Party T-Shirts: How to Design & Order for Your Whole Squad"
 slug: "squad-goals-the-ultimate-guide-to-designing-and-buying-wedding-party-t-shirts"
-description: "Walk through any airport on a Friday morning and you’ll likely spot them: a group of six to ten women in matching \\\"Bride Squad\\\" shirts or a pack of groomsmen in \\\"Team Groom\\\" tanks. While some critics call it \\\"cheesy,\\\" there is a psychological element at play here. Custom apparel acts as a social lub"
+description: "Walk through any airport on a Friday morning and you’ll likely spot them: a group of six to ten women in matching \\\"Bride Squad\\\" shirts or a pack of."
 category: "Weddings & Bridal"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Squad Goals: The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Designing and Buying Wedding Party T-Shirts</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -45,8 +43,7 @@ read_time: "5 min read"
 
     <p>Beyond the sentiment, there's the practical side. Logistics during a wedding weekend are chaotic. Having your bridal party in distinctive shirts during the rehearsal or the morning-of setup allows the wedding planner or venue staff to identify the "inner circle" instantly. Statistics from the promotional products industry suggest that 85% of people remember the advertiser that gave them a shirt, but in a wedding context, that "advertiser" is the couple. It’s a tangible memory of a high-stress, high-joy event.</p>
 
-    <img src="/placeholder.svg" alt="A group of bridesmaids wearing matching silk-screened t-shirts during a champagne toast">
-  </section>
+    </section>
 
   <section id="choosing-the-right-fabric">
     <h2>Fabric and Fit: Avoiding the 'Cardboard' Tee</h2>
@@ -86,8 +83,7 @@ read_time: "5 min read"
     <h3>Heat Transfer Vinyl (HTV)</h3>
     <p>This is common for many Etsy sellers using Cricut machines. It involves cutting the design out of a sheet of vinyl and pressing it onto the shirt with heat. It allows for those shiny, metallic, or glitter finishes that ink can't replicate. The risk here is "peeling." If not applied with the correct pressure and temperature, the letters may start to lift after a few trips through the dryer.</p>
 
-    <img src="/placeholder.svg" alt="Close-up comparison of screen printed ink vs. heat transfer vinyl texture">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: <a href="/blog/p-the-definitive-guide-to-the-best-t-shirt-brands-of-2026-fabric-fit-and-longevity" class="auto-link internal-link" title="The Definitive Guide to the Best T-Shirt Brands of 2026: Fabric, Fit, and Longevity">Best T-Shirt Brands</a> for Wedding Groups</h2>

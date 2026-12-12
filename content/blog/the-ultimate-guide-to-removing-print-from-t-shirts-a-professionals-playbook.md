@@ -1,7 +1,7 @@
 ---
 title: "The Ultimate Guide to Removing Print from T-Shirts: A Professional’s Playbook"
 slug: "the-ultimate-guide-to-removing-print-from-t-shirts-a-professionals-playbook"
-description: "We have all been there. You find a vintage shirt with a fit that is absolutely perfect, but the graphic on the front is either horribly outdated or peeling in a way that looks messy rather than \\\"distressed.\\\" You might be wondering: is it actually possible to strip that plastic off without destroying"
+description: "We have all been there. You find a vintage shirt with a fit that is absolutely perfect, but the graphic on the front is either horribly outdated or."
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-ultimate-guide-to-the-best-custom-t-shirt-printing-sites-quality-cost-and-reliability-compared" class="auto-link internal-link" title="The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared">Ultimate Guide</a> to Removing Print from T-Shirts: A Professional’s Playbook</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -47,8 +45,6 @@ read_time: "5 min read"
 
     <p>Most modern T-shirt graphics are made from either <strong>Plastisol ink</strong> or <strong>Heat Transfer Vinyl (HTV)</strong>. Plastisol is essentially liquid plastic that is cured into the fibers of the shirt at temperatures around 320°F (160°C). HTV, on the other hand, is a thin layer of vinyl with a heat-activated adhesive backing. According to industry data, vinyl accounts for nearly 30% of the custom apparel market, and it is luckily the easiest to remove. Screen prints are more stubborn because they "grip" the individual yarns of the cotton.</p>
 
-    <img src="/placeholder.svg" alt="Close-up of a cracked screen print on a cotton T-shirt showing texture detail">
-
     <p>In my years of working with textiles, I have found that success depends 80% on identifying the material and 20% on the technique. If you try to use high heat on a 100% polyester "dry-fit" shirt, you will melt the fabric before the print even budges. Conversely, using weak rubbing alcohol on heavy-duty screen print is about as effective as using a squirt gun to put out a bonfire.</p>
   </section>
 
@@ -61,7 +57,7 @@ read_time: "5 min read"
       <li><strong>Tools:</strong> A dull butter knife, a plastic scraper, or a pair of tweezers for fine detail work.</li>
       <li><strong>Safety Gear:</strong> Nitrile gloves and a well-ventilated workspace. Some of these fumes are no joke.</li>
     </ul>
-    <p><a href="/internal-link-textile-safety">Read more about safe chemical handling for home DIY projects here.</a></p>
+    <p>Read more about safe chemical handling for home DIY projects here.</p>
   </section>
 
   <section id="chemical-methods">
@@ -83,8 +79,6 @@ read_time: "5 min read"
     <p>Screen prints are much harder to remove because the ink is embedded in the fibers. However, heat can soften the plastisol enough to allow for scraping. This is a tedious process, but it's the safest for the shirt's structural integrity.</p>
 
     <p>First, place a piece of parchment paper inside the shirt to prevent the ink from bleeding through to the back. Set your iron to the highest setting appropriate for the fabric (usually the "Cotton" setting). Place another piece of parchment paper over the graphic and press down firmly for 15-20 seconds.</p>
-
-    <img src="/placeholder.svg" alt="Person using a domestic iron and parchment paper to lift print from a shirt">
 
     <p>While the ink is still hot, use your scraper to "shave" the ink off the surface. You won't get it all in one go. It’s a game of millimeters. I’ve found that using a garment steamer in conjunction with the iron provides the moisture needed to prevent the fabric from scorching while the ink remains pliable.</p>
   </section>
@@ -151,7 +145,7 @@ read_time: "5 min read"
       <li><strong>Adhesive Remover:</strong> If the area feels sticky, use a product like Goo Gone or a mix of baking soda and coconut oil to gently scrub the residue.</li>
       <li><strong>The Sun Trick:</strong> If there is a color difference, hang the shirt in direct sunlight for a day. This helps "blend" the previously covered area with the rest of the garment.</li>
     </ul>
-    <p><a href="/internal-link-fabric-restoration">Check out our guide on restoring vintage cotton for more tips.</a></p>
+    <p>Check out our guide on restoring vintage cotton for more tips.</p>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

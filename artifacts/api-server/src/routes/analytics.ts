@@ -6,30 +6,38 @@ const router = Router();
 
 // Public: record a page view
 router.post("/analytics/pageview", async (req: Request, res: Response) => {
-  const { page_path, page_title, referrer, user_agent, session_id, post_id } = req.body;
-  await db.insert(pageViewsTable).values({ page_path, page_title, referrer, user_agent, session_id, post_id: post_id || null });
-  if (post_id) {
-    await db.execute(sql`UPDATE blog_posts SET view_count = COALESCE(view_count, 0) + 1 WHERE id = ${post_id}`);
+  try {
+    const { page_path, page_title, referrer, user_agent, session_id, post_id } = req.body;
+    await db.insert(pageViewsTable).values({ page_path, page_title, referrer, user_agent, session_id, post_id: post_id || null });
+    if (post_id) {
+      await db.execute(sql`UPDATE blog_posts SET view_count = COALESCE(view_count, 0) + 1 WHERE id = ${post_id}`);
+    }
+    res.status(201).json({ success: true });
+  } catch {
+    res.status(200).json({ success: true, skipped: true });
   }
-  res.status(201).json({ success: true });
 });
 
 // Public: record a link click (increments click_count)
 router.post("/analytics/link-click", async (req: Request, res: Response) => {
-  const { target_url, link_text, source_post_id, link_type } = req.body;
-  const conditions = [eq(linkTrackingTable.target_url, target_url)];
-  if (source_post_id) {
-    conditions.push(eq(linkTrackingTable.source_post_id, source_post_id));
-  } else {
-    conditions.push(isNull(linkTrackingTable.source_post_id));
+  try {
+    const { target_url, link_text, source_post_id, link_type } = req.body;
+    const conditions = [eq(linkTrackingTable.target_url, target_url)];
+    if (source_post_id) {
+      conditions.push(eq(linkTrackingTable.source_post_id, source_post_id));
+    } else {
+      conditions.push(isNull(linkTrackingTable.source_post_id));
+    }
+    const [existing] = await db.select().from(linkTrackingTable).where(and(...conditions));
+    if (existing) {
+      await db.update(linkTrackingTable).set({ click_count: existing.click_count + 1, updated_at: new Date() }).where(eq(linkTrackingTable.id, existing.id));
+    } else {
+      await db.insert(linkTrackingTable).values({ target_url, link_text, source_post_id: source_post_id || null, link_type: link_type || "external", click_count: 1 });
+    }
+    res.json({ success: true });
+  } catch {
+    res.status(200).json({ success: true, skipped: true });
   }
-  const [existing] = await db.select().from(linkTrackingTable).where(and(...conditions));
-  if (existing) {
-    await db.update(linkTrackingTable).set({ click_count: existing.click_count + 1, updated_at: new Date() }).where(eq(linkTrackingTable.id, existing.id));
-  } else {
-    await db.insert(linkTrackingTable).values({ target_url, link_text, source_post_id: source_post_id || null, link_type: link_type || "external", click_count: 1 });
-  }
-  res.json({ success: true });
 });
 
 // Admin: list/search raw page_views rows (for AnalyticsDashboard)

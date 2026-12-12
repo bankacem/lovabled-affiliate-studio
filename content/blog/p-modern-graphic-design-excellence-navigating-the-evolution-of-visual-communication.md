@@ -4,7 +4,7 @@ slug: "p-modern-graphic-design-excellence-navigating-the-evolution-of-visual-com
 description: "Understand modern graphic design principles such as hierarchy, contrast, typography, layout, color, and accessibility for print and digital projects."
 category: "Design & AI Tools"
 tags: ["graphic design", "design principles", "print design"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/d9eb257219a834a43bcd.webp"
 image_alt: "Modern graphic design layout showing typography and visual hierarchy"
 date: "2026-07-03"
@@ -45,8 +45,7 @@ read_time: "5 min read"
 
     <p>In my experience, the biggest misconception is that design is "making things look pretty." If a design doesn't convert a user, explain a complex concept, or evoke a specific emotion, it has failed, regardless of how beautiful the color palette is. We are moving toward an era of "Functional Aesthetics," where every pixel must justify its existence.</p>
 
-    <img src="/placeholder.svg" alt="A clean, modern workspace featuring a high-end monitor showing a complex vector design and a tablet with a stylus.">
-  </section>
+    </section>
 
   <section id="essential-skills">
     <h2>The Skill Stack: Technical Prowess meets Creative Intuition</h2>
@@ -140,8 +139,7 @@ read_time: "5 min read"
 
     <p><strong>The Freelance Hustle:</strong> Freelancing offers ultimate freedom but ultimate responsibility. You aren't just a designer; you're the salesperson, the accountant, and the project manager. According to <em>Upwork's 2023 report</em>, skilled freelancers in the design space can earn anywhere from $50 to $150 per hour, but the income can be "feast or famine."</p>
 
-    <img src="/placeholder.svg" alt="A split-screen graphic showing a busy collaborative agency office on one side and a peaceful home office setup on the other.">
-  </section>
+    </section>
 
   <section id="ai-impact">
     <h2>The Elephant in the Room: AI and the Human Designer</h2>
@@ -187,8 +185,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Start with this <a href="/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know">graphic design 101 guide</a> and explore <a href="/designs">AIPrintVerse designs</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Start with this [graphic design 101 guide](/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know) and explore [AIPrintVerse designs](/designs).

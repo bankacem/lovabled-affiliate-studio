@@ -1,7 +1,7 @@
 ---
 title: "Dog Christmas Shirts: Styles, Sizing & Gift Ideas — The 2026 Guide"
 slug: "the-guide-to-dog-christmas-shirts-styles-sizing-and-gift-ideas"
-description: "Dog Christmas shirts, both meanings covered: shirts for dogs and shirts for people featuring dogs — style tribes, a how-to-measure sizing method, body-shape exceptions, safety notes, matching owner-and-dog sets, and recipient-based gift ideas."
+description: "Dog Christmas shirts, both meanings covered: shirts for dogs and shirts for people featuring dogs — style tribes, a how-to-measure sizing method."
 category: "T-Shirts"
 tags: ["dog christmas shirts", "christmas dog shirt", "dog christmas sweater", "matching dog and owner christmas", "funny dog christmas shirt", "dog christmas tee"]
 author: "Emma Carter"

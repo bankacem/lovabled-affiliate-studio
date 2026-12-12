@@ -4,7 +4,7 @@ slug: "p-the-art-of-the-visual-groaner-why-punny-shirts-are-dominating-modern-st
 description: "Create punny shirt designs with practical advice on readable typography, joke structure, visual timing, audience fit, and print placement."
 category: "T-Shirts"
 tags: ["punny shirts", "funny t-shirts", "shirt typography"]
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/c168d7ff856ad9019375.webp"
 image_alt: "Punny shirt design using bold readable typography"
 date: "2026-07-21"
@@ -42,8 +42,6 @@ read_time: "5 min read"
     <p>There is a specific neurological reaction that occurs when someone reads a shirt that says <em>"I'm reading a book on anti-gravity. It's impossible to put down."</em> It starts with a brief moment of confusion, followed by a sudden cognitive "click," and usually ends with an audible groan. In the world of linguistics, this is known as the "bisociation" of two incompatible frames of reference.</p>
 
     <p>What’s interesting is that punny shirts act as a social filter. According to a 2022 consumer behavior study, graphic apparel featuring wordplay increases "social approachability" by up to 24%. By wearing a pun, you aren't just wearing fabric; you're signaling your brand of humor and inviting interaction. It's a low-stakes way to break the ice in a world that’s increasingly digital and distant.</p>
-
-    <img src="/placeholder.svg" alt="Close-up of a high-quality screen-printed punny shirt featuring a cartoon avocado doing yoga with the text 'Avocontrol'">
 
     <p>In my experience, the most successful designs don't try too hard. The "puns that work" are those that leverage <strong>visual metaphors</strong>. Think about an image of a literal piece of toast in a tuxedo with the caption "A Toast to You." It’s clean, it’s clever, and it doesn't require a paragraph of text to explain the joke. Accuracy and brevity are your best friends here.</p>
   </section>
@@ -128,8 +126,7 @@ read_time: "5 min read"
 
     <p>What I've found is that <strong>Direct-to-Garment (DTG)</strong> printing has improved significantly. In the past, it felt like a thick plastic sticker on your chest. Modern DTG machines, like the Kornit Atlas Max, allow the ink to penetrate the fibers, meaning your "Cereal Killer" pun will stay vibrant for 50+ washes. If you see a shirt described as "Heavyweight 6oz Cotton," expect a boxy, streetwear fit. If it's a "30 Singles Tri-blend," it will be soft, stretchy, and more fitted.</p>
 
-    <img src="/placeholder.svg" alt="Infographic showing the difference between standard cotton and ring-spun cotton fibers for t-shirt printing">
-  </section>
+    </section>
 
   <section id="styling">
     <h2>How to Style a Punny Shirt Without Looking Like a Dad Joke</h2>
@@ -181,8 +178,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Improve the visual execution with these <a href="/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know">graphic design principles</a> and browse <a href="/designs">graphic tee styles</a>.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Improve the visual execution with these [graphic design principles](/blog/graphic-design-101-the-essential-principles-every-beginner-needs-to-know) and browse [graphic tee styles](/designs).

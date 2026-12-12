@@ -1,7 +1,7 @@
 ---
 title: "Dark Academia Fashion: Building a Thoughtful Wardrobe"
 slug: "the-definitive-guide-to-dark-academia-fashion-curating-your-intellectual-wardrobe"
-description: "Build a dark academia wardrobe with guidance on color, texture, layering, proportions, accessories, and graphic details that feel refined rather than costume-like."
+description: "Build a dark academia wardrobe with guidance on color, texture, layering, proportions, accessories, and graphic details that feel refined rather than."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to Dark Academia Fashion: Curating Your Intellectual Wardrobe</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -45,8 +43,6 @@ read_time: "5 min read"
 
     <p>What’s interesting is how this style has evolved. According to recent search data, interest in "Dark Academia" surged by over 150% during the global lockdowns. Why? Because it offers a sense of structure and romanticism in a world that feels increasingly digital and detached. It emphasizes <strong>substance over speed</strong>. You aren't just wearing a blazer; you're wearing the uniform of a person who spends their Saturday nights translating Ovid by candlelight.</p>
 
-    <img src="/placeholder.svg" alt="A person sitting in a dimly lit library wearing a brown tweed blazer and holding an old leather-bound book.">
-
     <p>In my experience, the mistake most beginners make is thinking the look is just "preppy." It’s not. Preppy is bright, athletic, and optimistic. Dark Academia is moody, nostalgic, and a little bit existential. It’s about the "dark" side of learning—the obsession, the late nights, and the melancholy of the past.</p>
   </section>
 
@@ -63,8 +59,7 @@ read_time: "5 min read"
     <h3>3. Bottoms: Plaid Trousers and Pleated Skirts</h3>
     <p>High-waisted trousers are the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a>. Look for cigarette pants or wide-leg wool trousers. If you prefer skirts, go for midi-length pleated options or shorter plaid skirts paired with thick, opaque tights. Avoid anything too "fast fashion" shiny; the fabric should look matte and expensive.</p>
 
-    <img src="/placeholder.svg" alt="Close up of various textures: wool trousers, a silk tie, and a leather satchel.">
-  </section>
+    </section>
 
   <section id="comparison" class="comparison-section">
     <h2>Comparison Table: Dark Academia vs. Similar Subcultures</h2>
@@ -146,8 +141,7 @@ read_time: "5 min read"
       <li><strong>Reading Glasses:</strong> Even if you have 20/20 vision, a pair of blue-light blocking glasses in a tortoiseshell frame can complete the look.</li>
     </ul>
 
-    <img src="/placeholder.svg" alt="A flat lay of dark academia accessories including a gold watch, tortoiseshell glasses, and a fountain pen.">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>
@@ -187,8 +181,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Read the <a href="/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-style-guide-10-fresh-ways-to-wear-graphic-tees-in-2026) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

@@ -1,7 +1,7 @@
 ---
 title: "What is Cottagecore Fashion? The Definitive Guide to the Romantic Rural Aesthetic"
 slug: "what-is-cottagecore-fashion-the-definitive-guide-to-the-romantic-rural-aesthetic"
-description: "Walk through any city park on a Saturday afternoon, and you are bound to see it: a flurry of billowing linen, a flash of embroidery, and perhaps a straw boater hat. This isn't a reenactment of a Jane Austen novel—it is Cottagecore. But what exactly is this movement that has captured the hearts of Ge"
+description: "Walk through any city park on a Saturday afternoon, and you are bound to see it: a flurry of billowing linen, a flash of embroidery, and perhaps a straw."
 category: "Phone Cases & Accessories"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>What is Cottagecore Fashion? The <a href="/blog/p-the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting" class="auto-link internal-link" title="The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting">Definitive Guide</a> to the Romantic Rural Aesthetic</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -48,8 +46,7 @@ read_time: "5 min read"
 
     <p>What's interesting is how the movement grew. While it technically originated on Tumblr in the mid-2010s, it exploded during the 2020 lockdowns. When the world became chaotic and digital-heavy, people sought solace in the idea of baking sourdough, tending to window-box gardens, and wearing clothes that felt like a soft hug from a grandmother. According to Google Trends, searches for "Cottagecore" spiked by over 150% in the spring of 2020, and the hashtag now boasts billions of views on TikTok.</p>
 
-    <img src="/placeholder.svg" alt="A woman in a flowy floral midi dress sitting in a field of wildflowers, embodying the cottagecore aesthetic.">
-  </section>
+    </section>
 
   <section id="history-evolution">
     <h2>The Surprising History of Rural Idealism</h2>
@@ -143,8 +140,7 @@ read_time: "5 min read"
       <li><strong>Natural Beauty:</strong> Keep makeup minimal. The goal is a "sun-kissed" look—think flushed cheeks and soft, un-styled hair often tied back with a simple clip or scarf.</li>
     </ol>
 
-    <img src="/placeholder.svg" alt="A close-up of cottagecore accessories: a wicker basket, a straw hat with a ribbon, and a vintage leather-bound book.">
-  </section>
+    </section>
 
   <section id="sustainability">
     <h2>The Intersection of Ethics and Fashion</h2>
