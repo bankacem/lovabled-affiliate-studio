@@ -5,10 +5,10 @@ description: "Matching family shirts for vacations, reunions and holidays: 15 id
 category: "T-Shirts"
 tags: ["matching family shirts", "family reunion shirts", "custom family tees", "group t-shirts", "family vacation outfits"]
 author: "Emma Carter"
-image: "/blog-images/matching-family-shirts.webp"
+image: "/blog-images/matching-family-shirts-2026.webp"
 image_alt: "Matching Family Shirts: 15 Ideas for Every Occasion (2026)"
 date: "2026-03-05"
-updated: "2026-10-10"
+updated: "2026-12-12"
 status: "published"
 scheduled_at: ""
 read_time: "9 min read"
@@ -166,4 +166,28 @@ read_time: "9 min read"
 </div>
 </div>
 </section>
+
+  <section id="quick-reference-2026">
+    <h2>2026 Matching Family Shirt Sizing & Blank Matrix</h2>
+    <table>
+      <thead><tr><th>Category</th><th>2026 Recommendation</th><th>Key Benefit</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Adults (Men & Women)</strong></td><td>Bella+Canvas 3001 or Comfort Colors 1717</td><td>Consistent colors across unisex S–3XL</td></tr>
+        <tr><td><strong>Kids & Toddlers</strong></td><td>Bella+Canvas 3001Y / Rabbit Skins 3321</td><td>Color-matched soft combed cotton</td></tr>
+        <tr><td><strong>Babies</strong></td><td>Rabbit Skins 4400 Infant Bodysuit</td><td>Snap closure with matching ink palette</td></tr>
+        <tr><td><strong>Order Window</strong></td><td>12–16 days before trip or photo shoot</td><td>Buffer for multi-size group orders</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How do I match shirt colors across adult, youth, and toddler sizes?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Stick to core universal shades—white, heather gray, navy, sage, or black—offered across Bella+Canvas 3001 (adult), 3001Y (youth), and Rabbit Skins (toddler/infant) so every family member matches cleanly.</p>
+      </div>
+    </div>
+  </section>
+
 </article>
