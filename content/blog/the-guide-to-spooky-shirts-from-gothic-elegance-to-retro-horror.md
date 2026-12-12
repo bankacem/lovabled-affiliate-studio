@@ -1,7 +1,7 @@
 ---
 title: "Spooky Shirts: Gothic Elegance to Retro Horror — The 2026 Guide"
 slug: "the-guide-to-spooky-shirts-from-gothic-elegance-to-retro-horror"
-description: "Five spooky shirt archetypes — gothic, retro horror, pastel goth, occult minimal and cryptid folk — with styling formulas for each and a practical buying checklist."
+description: "Five spooky shirt archetypes — gothic, retro horror, pastel goth, occult minimal and cryptid folk — with styling formulas for each and a practical buying."
 category: "T-Shirts"
 tags: ["spooky shirts", "gothic t-shirts", "halloween t-shirts", "retro horror", "pastel goth", "spooky season"]
 author: "Emma Carter"

@@ -1,14 +1,14 @@
 ---
-title: "Amazon Merch on Demand: Complete Guide (2026)"
+title: "Amazon Merch on Demand (2026–2027): New Royalty Tiers"
 slug: "mastering-amazon-merch-the-definite-guide-to-scaling-your-pr"
-description: "Amazon Merch on Demand guide (2026): how the invite-only platform works, tier limits, niche research, design tips, trademark safety and scaling steps."
+description: "Amazon Merch on Demand 2026–2027 guide: new Creator ($2.44), Plus ($4.88), and Premium ($5.27) royalty groups, Tier 10–1,000 rules, and 60-day payout cycle."
 category: "Print on Demand Business"
 tags: ["amazon merch", "print on demand", "merch on demand", "sell t-shirts", "pod business", "amazon seller"]
 author: "Emma Carter"
 image: "/blog-images/amazon-merch-guide.webp"
 image_alt: "Amazon Merch on Demand: Complete Guide (2026)"
 date: "2026-07-05"
-updated: "2026-10-09"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "8 min read"
@@ -39,6 +39,25 @@ read_time: "8 min read"
       <li>Copyright and trademark compliance is the single most important account-safety habit on the platform.</li>
     </ul>
   </div>
+
+  <section id="amazon-merch-2026-royalties">
+    <h2>Major 2026 Update: Amazon Merch's 3 New US Royalty Groups</h2>
+    <p>Since <strong>June 1, 2026</strong>, Amazon Merch on Demand replaced its old flat US royalty rate with three performance-based royalty groups evaluated monthly on a trailing 60-day window (non-US stores like UK, DE, and JP remain on standard tables):</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Royalty Group</th><th>Non-Organic Traffic Requirement</th><th>Standard $19.99 Tee Royalty</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Creator (Default)</strong></td><td>Under 15% of US unit sales (or under 10 units/mo)</td><td><strong>$2.44</strong></td></tr>
+          <tr><td><strong>Plus</strong></td><td>15%+ of US unit sales driven by ads/social + 10+ units/mo</td><td><strong>$4.88</strong> (matches old flat rate)</td></tr>
+          <tr><td><strong>Premium</strong></td><td>35%+ of US unit sales driven by ads/social + 10+ units/mo</td><td><strong>$5.27</strong> (+8% above old rate)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>2026 Tier &amp; Payout Rules:</strong> Royalties pay out monthly on a <strong>60-day cycle</strong> via direct deposit with a $0 minimum. To advance from <strong>Tier 10 → Tier 25 (10 sales) → Tier 100 (25 sales) → Tier 500 (100 sales)</strong>, Amazon now weighs your <strong>trailing 12-month sales</strong> and expects at least <strong>80% slot utilization</strong>.</p>
+  </section>
+
 
   <section id="what-is-merch">
     <h2>What Is Amazon Merch on Demand?</h2>
@@ -172,5 +191,45 @@ read_time: "8 min read"
         <p itemprop="text">Intellectual-property violations. Trademark or copyright infringement can lead to account termination regardless of your sales history. Always verify that phrases and imagery are clear before uploading, and keep records of your licenses and design sources.</p>
       </div>
     </div>
+  </section>
+
+  
+  <section id="amazon-merch-mistakes-2026">
+    <h2>4 Fatal Mistakes That Get Amazon Merch Accounts Terminated in 2026</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Mistake</th><th>Consequence</th><th>2026 Prevention Step</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Ignoring Trademarked Phrases &amp; Youth Sizes</strong></td><td>Instant rejection or permanent account termination</td><td>Check USPTO TESS for every title, bullet &amp; slogan; never enable Youth sizes on adult/alcohol/sarcastic niches</td></tr>
+          <tr><td><strong>Staying Stuck in the Creator Royalty Tier</strong></td><td>Leaving over $2.40+ per shirt on the table ($2.44 vs $4.88–$5.27)</td><td>Drive 15%+ non-organic traffic (Pinterest/TikTok/Amazon Ads) and hit 10+ monthly units to unlock Plus/Premium</td></tr>
+          <tr><td><strong>Leaving Slots Empty Below 80% Utilization</strong></td><td>Blocks automatic tier-ups even after hitting sales targets</td><td>Keep at least 80% of your tier slots filled with tested evergreen micro-niche designs</td></tr>
+          <tr><td><strong>Keyword Stuffing Bullet Points</strong></td><td>Suppresses search ranking and triggers content policy flags</td><td>Write natural, buyer-focused bullet points describing gift occasions and style</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How much does Amazon Merch pay per $19.99 shirt in late 2026?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Under the June 1, 2026 US Royalty Groups, a $19.99 standard t-shirt pays $2.44 in the Creator group, $4.88 in Plus (15%+ non-organic traffic and 10+ units/mo), and $5.27 in Premium (35%+ non-organic traffic and 10+ units/mo).</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How long does Amazon Merch take to pay out royalties?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Amazon Merch on Demand pays royalties on a 60-day payout cycle after the end of the month in which the sale was completed.</p>
+      </div>
+    </div>
+  </section>
+  <section id="official-sources">
+    <h2>Official Sources &amp; Related Guides</h2>
+    <ul>
+      <li><strong>Official Resources:</strong> Check current royalty tables and content policies directly on <a href="https://merch.amazon.com/resource/201858630" target="_blank" rel="noopener noreferrer">Amazon Merch on Demand Royalties</a> and the <a href="https://merch.amazon.com/landing" target="_blank" rel="noopener noreferrer">Amazon Merch Portal</a>.</li>
+      <li><strong>Diversify Your Income:</strong> Expand beyond Amazon with our <a href="/blog/teepublic-review-is-this-print-on-demand-giant-still-profita">TeePublic Review</a>, <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify POD Guide</a>, and <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful Comparison</a>.</li>
+    </ul>
   </section>
 </article>
