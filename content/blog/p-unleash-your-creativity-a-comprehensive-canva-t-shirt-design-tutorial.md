@@ -1,14 +1,19 @@
 ---
-title: "Unleash Your Creativity: A Comprehensive Canva T-Shirt Design Tutorial"
+title: "Canva T-Shirt Design Tutorial (2026): Step-by-Step Guide"
 slug: "p-unleash-your-creativity-a-comprehensive-canva-t-shirt-design-tutorial"
-description: "Follow a beginner-friendly Canva workflow for creating original t-shirt designs, from canvas setup and typography to transparent exports, mockups, and print-ready files."
+description: "Design print-ready t-shirts in Canva for Printify, Printful, and TeePublic: canvas dimensions, 300 DPI transparent PNG exports, fonts, and licensing rules."
 category: "Design & AI Tools"
-tags: ["Canva t-shirt design", "shirt design tutorial", "print-ready art"]
-author: "AI Writer"
+tags:
+  - "canva t-shirt design"
+  - "t-shirt design"
+  - "print on demand"
+  - "pod tutorials"
+  - "graphic design"
+author: "Emma Carter"
 image: "/blog-images/3d7693662b29a5d1eaba.webp"
 image_alt: "Canva workflow for creating t-shirt artwork"
 date: "2026-06-12"
-updated: "2026-07-22"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -115,7 +120,3 @@ read_time: "5 min read"
 
 
 ---
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/p-canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

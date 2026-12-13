@@ -1,7 +1,7 @@
 ---
 title: "Christmas Sweatshirts & Hoodies: Styles, Styling & Buying Tips — The 2026 Guide"
 slug: "the-guide-to-christmas-sweatshirts-and-hoodies-styles-styling-and-buying-tips"
-description: "Christmas sweatshirts and hoodies by style tribe, with layering and styling formulas for every occasion, a fabric weight and fit buying guide, print care tips, and honest product picks."
+description: "Christmas sweatshirts and hoodies by style tribe, with layering and styling formulas for every occasion, a fabric weight and fit buying guide, print care."
 category: "T-Shirts"
 tags: ["christmas sweatshirts", "christmas hoodies", "cute christmas sweatshirt", "funny christmas hoodie", "christmas crewneck", "holiday sweatshirts"]
 author: "Emma Carter"
