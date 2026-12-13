@@ -1,0 +1,163 @@
+name: Google Indexing API
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Which URLs to submit (flagship23 or changed)"
+        required: true
+        default: "flagship23"
+        type: choice
+        options:
+          - flagship23
+          - all_blog
+  push:
+    branches:
+      - main
+    paths:
+      - "content/blog/*.md"
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Submit URLs to Google Indexing API
+        env:
+          SA_JSON: ${{ secrets.GOOGLE_INDEXING_SA_JSON || secrets.GOOGLE_SERVICE_ACCOUNT_JSON || secrets.GOOGLE_INDEXING_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          node - <<'EOF'
+          const crypto = require("crypto");
+          const fs = require("fs");
+          const { execSync } = require("child_process");
+
+          const rawSa = process.env.SA_JSON;
+          if (!rawSa || !rawSa.trim()) {
+            console.error("ERROR: No Google Service Account secret found. Add your JSON key to GitHub Secrets as GOOGLE_INDEXING_SA_JSON.");
+            process.exit(1);
+          }
+
+          const sa = JSON.parse(rawSa);
+          const base64url = (input) =>
+            Buffer.from(typeof input === "string" ? input : JSON.stringify(input))
+              .toString("base64")
+              .replace(/=/g, "")
+              .replace(/\+/g, "-")
+              .replace(/\//g, "_");
+
+          async function getAccessToken() {
+            const now = Math.floor(Date.now() / 1000);
+            const header = base64url({ alg: "RS256", typ: "JWT" });
+            const claim = base64url({
+              iss: sa.client_email,
+              scope: "https://www.googleapis.com/auth/indexing",
+              aud: sa.token_uri || "https://oauth2.googleapis.com/token",
+              exp: now + 3600,
+              iat: now,
+            });
+            const sign = crypto.createSign("RSA-SHA256");
+            sign.update(`${header}.${claim}`);
+            const sig = sign.sign(sa.private_key, "base64").replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
+            const jwt = `${header}.${claim}.${sig}`;
+
+            const res = await fetch(sa.token_uri || "https://oauth2.googleapis.com/token", {
+              method: "POST",
+              headers: { "Content-Type": "application/x-www-form-urlencoded" },
+              body: `grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer&assertion=${jwt}`,
+            });
+            const data = await res.json();
+            if (!data.access_token) {
+              throw new Error(`OAuth token failed: ${JSON.stringify(data)}`);
+            }
+            return data.access_token;
+          }
+
+          const flagship23 = [
+            "https://aiprintverse.com/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer",
+            "https://aiprintverse.com/blog/the-ultimate-guide-to-the-best-print-on-demand-sites-for-2026-scaling-your-creative-empire",
+            "https://aiprintverse.com/blog/print-on-demand-for-beginners-2026-the-no-inventory-roadmap-to-seven-figures",
+            "https://aiprintverse.com/blog/zero-capital-high-style-how-to-start-a-t-shirt-business-with-no-money-in-2024",
+            "https://aiprintverse.com/blog/how-to-sell-on-etsy-with-print-on-demand-a-comprehensive-guide",
+            "https://aiprintverse.com/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l",
+            "https://aiprintverse.com/blog/mastering-amazon-merch-the-definite-guide-to-scaling-your-pr",
+            "https://aiprintverse.com/blog/teepublic-review-is-this-print-on-demand-giant-still-profita",
+            "https://aiprintverse.com/blog/the-ultimate-teespring-spring-review-is-print-on-demand-stil",
+            "https://aiprintverse.com/blog/sublimation-vs-dtf-which-printing-method-wins-in-2024",
+            "https://aiprintverse.com/blog/the-ultimate-guide-to-dtf-gang-sheets-maximizing-roi-in-custom-apparel",
+            "https://aiprintverse.com/blog/the-ultimate-guide-to-dtf-printers-is-direct-to-film-the-future-of-custom-apparel",
+            "https://aiprintverse.com/blog/what-is-dtg-printing-the-2024-guide-to-direct-to-garment-technology",
+            "https://aiprintverse.com/blog/embroidery-vs-screen-printing-which-custom-apparel-method-actually-wins",
+            "https://aiprintverse.com/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel",
+            "https://aiprintverse.com/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world",
+            "https://aiprintverse.com/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world",
+            "https://aiprintverse.com/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide",
+            "https://aiprintverse.com/blog/unlock-your-creativity-the-ultimate-guide-to-custom-hoodie-design-maker",
+            "https://aiprintverse.com/blog/canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs",
+            "https://aiprintverse.com/blog/the-ultimate-guide-to-free-ai-t-shirt-design-generators-from-prompt-to-print",
+            "https://aiprintverse.com/blog/mastering-midjourney-prompts-for-t-shirt-design-a-professional-guide-to-high-converting-apparel",
+            "https://aiprintverse.com/blog/the-ultimate-guide-to-t-shirt-mockup-generators-how-to-showcase-your-designs-without-the-photo-shoot"
+          ];
+
+          function fileToUrl(file) {
+            const name = file.replace(/^content\/blog\//, "").replace(/\.md$/, "").replace(/^p-/, "");
+            return `https://aiprintverse.com/blog/${name}`;
+          }
+
+          let urls = [];
+          if (process.env.EVENT_NAME === "workflow_dispatch") {
+            if (process.env.INPUT_MODE === "all_blog") {
+              urls = fs.readdirSync("content/blog").filter((f) => f.endsWith(".md")).map((f) => fileToUrl(`content/blog/${f}`)).slice(0, 180);
+            } else {
+              urls = flagship23;
+            }
+          } else {
+            const changed = execSync("git diff --name-only HEAD~1 HEAD -- content/blog/*.md", { encoding: "utf8" })
+              .split("\n")
+              .map((s) => s.trim())
+              .filter(Boolean);
+            urls = changed.map(fileToUrl);
+          }
+
+          if (!urls.length) {
+            console.log("No blog URLs to submit.");
+            process.exit(0);
+          }
+
+          (async () => {
+            const token = await getAccessToken();
+            let ok = 0;
+            let fail = 0;
+            for (const url of urls) {
+              const res = await fetch("https://indexing.googleapis.com/v3/urlNotifications:publish", {
+                method: "POST",
+                headers: {
+                  Authorization: `Bearer ${token}`,
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ url, type: "URL_UPDATED" }),
+              });
+              const body = await res.text();
+              if (res.ok) {
+                ok++;
+                console.log(`OK [${res.status}]: ${url}`);
+              } else {
+                fail++;
+                console.error(`ERR [${res.status}]: ${url} -> ${body}`);
+              }
+            }
+            console.log(`Done! Submitted ${ok} URLs successfully, ${fail} failed.`);
+            if (fail > 0 && ok === 0) process.exit(1);
+          })().catch((e) => {
+            console.error(e);
+            process.exit(1);
+          });
+          EOF

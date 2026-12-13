@@ -1,7 +1,7 @@
 ---
 title: "How to Make a New T-Shirt Look Old and Worn: Easy DIY Methods"
 slug: "the-art-of-the-fray-how-to-age-a-new-t-shirt-to-look-decades-old"
-description: "There is a specific kind of frustration that comes with buying a brand-new band tee or a heavy-weight cotton blank. It’s too stiff. The collar is too tight. The colors are aggressively vibrant, screaming \\\"I just bought this yesterday.\\\" In the world of high-end streetwear and curated thrift culture, "
+description: "There is a specific kind of frustration that comes with buying a brand-new band tee or a heavy-weight cotton blank. It’s too stiff. The collar is too tight."
 category: "T-Shirts"
 tags: []
 author: "Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Fray: How to Age a New T-Shirt to Look Decades Old</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

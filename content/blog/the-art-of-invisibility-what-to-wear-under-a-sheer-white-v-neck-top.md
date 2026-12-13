@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Under a Sheer White V-Neck Top: Best Layering Options"
 slug: "the-art-of-invisibility-what-to-wear-under-a-sheer-white-v-neck-top"
-description: "We have all been there. You find the perfect, airy, white linen V-neck. It feels like a dream, but the moment you step into natural light, you realize your choice of undergarments is on full display. White fabric—especially when it is thin or sheer—doesn't act as a shield; it acts as a lens. "
+description: "We have all been there. You find the perfect, airy, white linen V-neck. It feels like a dream, but the moment you step into natural light, you realize."
 category: "Phone Cases & Accessories"
 tags: []
 author: " Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of Invisibility: What to Wear Under a Sheer <a href="/blog/p-the-foundation-of-style-why-the-classic-white-v-neck-is-your-wardrobes-mvp" class="auto-link internal-link" title="The Foundation of Style: Why the Classic White V-Neck Is Your Wardrobe’s MVP">White V-Neck</a> Top</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

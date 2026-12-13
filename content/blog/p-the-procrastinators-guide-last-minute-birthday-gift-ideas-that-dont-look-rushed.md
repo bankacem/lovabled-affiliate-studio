@@ -1,7 +1,7 @@
 ---
 title: "The Procrastinator’s Guide: Last-Minute Birthday Gift Ideas That Don’t Look Rushed"
 slug: "p-the-procrastinators-guide-last-minute-birthday-gift-ideas-that-dont-look-rushed"
-description: "We have all been there. You wake up, check your calendar, and realize with a jolt of adrenaline that it is your best friend’s or sibling’s birthday. Panic sets in. According to a study by Criteo, nearly 20% of shoppers buy gifts just 24 to 48 hours before an event. You are not alone, but the goal he"
+description: "We have all been there. You wake up, check your calendar, and realize with a jolt of adrenaline that it is your best friend’s or sibling’s birthday."
 category: "Birthdays & Parties"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Procrastinator’s Guide: Last-Minute Birthday Gift Ideas That Don’t Look Rushed</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -45,8 +43,6 @@ read_time: "5 min read"
 
     <p>What's interesting is that "last-minute" doesn't have to mean "low effort." In my experience, the most successful late gifts are those that focus on the recipient's lifestyle rather than a generic physical object. Instead of grabbing a wilted bouquet from a gas station, the modern procrastinator has access to high-end digital marketplaces and hyper-local delivery services that didn't exist a decade ago.</p>
 
-    <img src="/placeholder.svg" alt="A person looking at their smartphone with a shocked expression, realizing they forgot a birthday, with a calendar in the background.">
-
     <p>The key to pulling this off is the <strong>Perceived Effort Ratio</strong>. If you buy a digital gift card, it looks like a five-second task. If you buy a digital gift card and pair it with a heartfelt, handwritten note or a curated "how to use this" guide, it looks like a curated experience. It is all about the narrative you build around the gift.</p>
   </section>
 
@@ -62,8 +58,7 @@ read_time: "5 min read"
 
     <p><a href="#internal-link-to-best-subscription-boxes">Looking for more recurring gift ideas? Check our guide on the best subscription boxes for 2026.</a></p>
 
-    <img src="/placeholder.svg" alt="A screenshot of a beautifully designed digital gift certificate for a MasterClass subscription.">
-  </section>
+    </section>
 
   <section id="experience-gifts">
     <h2>Experience Gifts: Creating Memories on Short Notice</h2>
@@ -141,8 +136,7 @@ read_time: "5 min read"
 
     <p><strong>The Digital Photo Album:</strong> Most people have thousands of photos on their phones that they never look at. Spend 20 minutes creating a curated digital album or a "year in review" video using a simple app. Send it with a message: "I'm working on getting this printed into a physical book for you, but I wanted you to see the highlights today." This buys you time to actually order a physical book while still providing a meaningful gift on the day.</p>
 
-    <img src="/placeholder.svg" alt="A person assembling a 'Date Night Jar' with colorful slips of paper and a decorative ribbon.">
-  </section>
+    </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>

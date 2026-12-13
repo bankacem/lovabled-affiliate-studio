@@ -6,8 +6,12 @@ import { getParam } from "../lib/params.js";
 const router = Router();
 
 router.get("/seo/auto-link-keywords", async (_req: Request, res: Response) => {
-  const kw = await db.select().from(autoLinkKeywordsTable).where(eq(autoLinkKeywordsTable.is_active, true)).orderBy(desc(autoLinkKeywordsTable.priority));
-  res.json(kw);
+  try {
+    const kw = await db.select().from(autoLinkKeywordsTable).where(eq(autoLinkKeywordsTable.is_active, true)).orderBy(desc(autoLinkKeywordsTable.priority));
+    res.json(kw);
+  } catch {
+    res.status(200).json([]);
+  }
 });
 
 router.post("/seo/auto-link-keywords", requireAdmin, async (req: Request, res: Response) => {

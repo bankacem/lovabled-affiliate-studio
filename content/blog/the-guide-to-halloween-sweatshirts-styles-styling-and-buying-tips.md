@@ -1,7 +1,7 @@
 ---
 title: "Halloween Sweatshirts: Styles, Styling & Buying Tips — The 2026 Guide"
 slug: "the-guide-to-halloween-sweatshirts-styles-styling-and-buying-tips"
-description: "Why Halloween sweatshirts own October: the four style tribes, layering formulas for every occasion, a fabric weight buying guide, care tips, and honest product picks for 2026."
+description: "Why Halloween sweatshirts own October: the four style tribes, layering formulas for every occasion, a fabric weight buying guide, care tips, and honest."
 category: "T-Shirts"
 tags: ["halloween sweatshirts", "spooky sweatshirts", "cute halloween sweatshirt", "fall sweatshirts", "halloween crewneck", "spooky season"]
 author: "Emma Carter"
