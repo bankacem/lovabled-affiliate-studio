@@ -998,6 +998,14 @@
     {
       "source": "/api/:path*",
       "destination": "/api/[...path]"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/designs/:id",
+      "destination": "/index.html"
     }
   ],
   "headers": [
