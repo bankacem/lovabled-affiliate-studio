@@ -16,22 +16,79 @@ const appRoot = resolve(__dirname, "..");
 const BASE_URL = process.env.PUBLIC_BASE_URL || "https://aiprintverse.com";
 const CONTENT_API_BASE_URL = (process.env.CONTENT_API_BASE_URL || process.env.API_BASE_URL || "").replace(/\/$/, "");
 
+function readDotEnv(filePath) {
+  const vars = {};
+  try {
+    const content = readFileSync(filePath, "utf8");
+    for (const line of content.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+      const eq = trimmed.indexOf("=");
+      if (eq === -1) continue;
+      const key = trimmed.slice(0, eq).trim();
+      const val = trimmed.slice(eq + 1).trim().replace(/^["']|["']$/g, "");
+      vars[key] = val;
+    }
+  } catch {}
+  return vars;
+}
+
 async function fetchAll(table) {
-  if (!CONTENT_API_BASE_URL || table !== "designs") {
-    console.warn(`[prerender-setup] no CONTENT_API_BASE_URL configured; skipping ${table} prerender data`);
+  if (table !== "designs") return [];
+
+  if (CONTENT_API_BASE_URL) {
+    try {
+      const url = `${CONTENT_API_BASE_URL}/api/designs?limit=500&offset=0`;
+      const response = await fetch(url, {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(10000),
+      });
+      if (response.ok) {
+        const payload = await response.json();
+        return Array.isArray(payload) ? payload : payload.designs || [];
+      }
+      console.warn(`[prerender-setup] ${table} API -> ${response.status}`);
+    } catch (error) {
+      console.warn(`[prerender-setup] ${table} API failed:`, error.message);
+    }
+  }
+
+  const dotEnv = readDotEnv(resolve(appRoot, ".env"));
+  const supabaseUrl = (
+    process.env.SUPABASE_URL ||
+    process.env.VITE_SUPABASE_URL ||
+    dotEnv.VITE_SUPABASE_URL ||
+    ""
+  ).replace(/\/$/, "");
+  const supabaseKey =
+    process.env.SUPABASE_ANON_KEY ||
+    process.env.VITE_SUPABASE_PUBLISHABLE_KEY ||
+    dotEnv.VITE_SUPABASE_PUBLISHABLE_KEY ||
+    "";
+
+  if (!supabaseUrl || !supabaseKey) {
+    console.warn(`[prerender-setup] no API or Supabase credentials; skipping ${table} prerender data`);
     return [];
   }
+
   try {
-    const url = `${CONTENT_API_BASE_URL}/api/designs?limit=500&offset=0`;
-    const response = await fetch(url, { headers: { Accept: "application/json" } });
+    const url = `${supabaseUrl}/rest/v1/designs?select=*&order=created_at.desc&limit=500`;
+    const response = await fetch(url, {
+      headers: {
+        apikey: supabaseKey,
+        Authorization: `Bearer ${supabaseKey}`,
+        Accept: "application/json",
+      },
+      signal: AbortSignal.timeout(10000),
+    });
     if (!response.ok) {
-      console.warn(`[prerender-setup] ${table} -> ${response.status} ${await response.text().catch(() => "")}`);
+      console.warn(`[prerender-setup] Supabase ${table} -> ${response.status}`);
       return [];
     }
     const payload = await response.json();
-    return Array.isArray(payload) ? payload : payload.designs || [];
+    return Array.isArray(payload) ? payload : [];
   } catch (error) {
-    console.warn(`[prerender-setup] ${table} failed:`, error.message);
+    console.warn(`[prerender-setup] Supabase ${table} failed:`, error.message);
     return [];
   }
 }
@@ -104,7 +161,16 @@ const designsByPath = new Map(designRoutes.map((path) => [path, designs.find((d)
 const pagesSitemap = buildUrlset(staticRoutes);
 const postsSitemap = buildUrlset(blogRoutes, postsByPath);
 const designsSitemap = buildUrlset(designRoutes, designsByPath);
-const sitemapIndex = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>${escapeXml(`${BASE_URL}/sitemap-pages.xml`)}</loc></sitemap>\n  <sitemap><loc>${escapeXml(`${BASE_URL}/sitemap-posts.xml`)}</loc></sitemap>\n  <sitemap><loc>${escapeXml(`${BASE_URL}/sitemap-designs.xml`)}</loc></sitemap>\n</sitemapindex>\n`;
+const sitemapEntries = [
+  `  <sitemap><loc>${escapeXml(`${BASE_URL}/sitemap-pages.xml`)}</loc></sitemap>`,
+  `  <sitemap><loc>${escapeXml(`${BASE_URL}/sitemap-posts.xml`)}</loc></sitemap>`,
+];
+if (designRoutes.length > 0) {
+  sitemapEntries.push(
+    `  <sitemap><loc>${escapeXml(`${BASE_URL}/sitemap-designs.xml`)}</loc></sitemap>`,
+  );
+}
+const sitemapIndex = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.join("\n")}\n</sitemapindex>\n`;
 writePublicFile("sitemap.xml", sitemapIndex);
 writePublicFile("sitemap-pages.xml", pagesSitemap);
 writePublicFile("sitemap-posts.xml", postsSitemap);

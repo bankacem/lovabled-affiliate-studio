@@ -67,10 +67,10 @@ app.use("/api/designs", async (_req, _res, next) => {
   try {
     await ensureDesignsTable();
     await seedDesignsIfEmpty();
-    next();
-  } catch (error) {
-    next(error);
+  } catch {
+    // Gracefully continue when database is unavailable; route handlers return safe fallbacks
   }
+  next();
 });
 
 app.use("/api", router);
