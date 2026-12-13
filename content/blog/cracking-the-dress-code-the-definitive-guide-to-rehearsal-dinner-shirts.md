@@ -5,10 +5,10 @@ description: "Choose rehearsal dinner shirts that balance comfort and dress code
 category: "T-Shirts"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/0ea7ba0d2a8cc1697156.webp"
+image: "/blog-images/rehearsal-dinner-shirts-2026.webp"
 image_alt: "Cracking the Dress Code: The Definitive Guide to Rehearsal Dinner Shirts"
 date: "2026-07-07"
-updated: "2026-07-07"
+updated: "2026-12-13"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -196,4 +196,28 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+
+  <section id="quick-reference-2026">
+    <h2>2026 Rehearsal Dinner Shirt Dress-Code Matrix</h2>
+    <table>
+      <thead><tr><th>Factor</th><th>2026 Recommendation</th><th>Why It Matters</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cocktail / Upscale</strong></td><td>Crisp white or sky-blue tailored dress shirt + blazer</td><td>Polished & timeless in photos</td></tr>
+        <tr><td><strong>Smart Casual / Winery</strong></td><td>Oxford cloth button-down (OCBD) or knit polo</td><td>Refined without feeling stiff</td></tr>
+        <tr><td><strong>Beach / Destination</strong></td><td>Breathable linen button-down (ivory, sage, sand)</td><td>Cool & photo-ready in warm climates</td></tr>
+        <tr><td><strong>Fit Checklist</strong></td><td>Shoulder seam on bone; collar allows 1 finger</td><td>Tailored silhouette beats expensive fabric</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Is a polo or linen button-down acceptable for a wedding rehearsal dinner?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">For smart-casual, backyard, or beach rehearsal dinners, a clean tucked linen button-down or structured knit polo is ideal; for upscale restaurant or cocktail venues, stick to a crisp tailored dress shirt.</p>
+      </div>
+    </div>
+  </section>
+
 </article>
