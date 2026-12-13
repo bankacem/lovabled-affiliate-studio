@@ -18,6 +18,7 @@ read_time: "6 min read"
 
 ---
 
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-guide-to-selling-t-shirts-online-from-blank-canvas-to-six-figure-brand) and browse [AIPrintVerse designs](/designs) for more practical inspiration.
+<section class="related-guides">
+  <h2>Related AIPrintVerse Guides</h2>
+  <p>Read the <a href="/blog/the-ultimate-guide-to-selling-t-shirts-online-from-blank-canvas-to-six-figure-brand">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+</section>

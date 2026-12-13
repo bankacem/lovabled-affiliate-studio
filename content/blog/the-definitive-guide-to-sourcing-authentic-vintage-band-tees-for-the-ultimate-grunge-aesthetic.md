@@ -1,7 +1,7 @@
 ---
 title: "The Definitive Guide to Sourcing Authentic Vintage Band Tees for the Ultimate Grunge Aesthetic"
 slug: "the-definitive-guide-to-sourcing-authentic-vintage-band-tees-for-the-ultimate-grunge-aesthetic"
-description: "Walk into any thrift store in Seattle or Brooklyn today, and you’ll see the ghost of 1991 staring back at you. The grunge aesthetic wasn't originally a \\\"fashion choice\\\"—it was a byproduct of economic necessity and a blatant rejection of the 80s' neon excess. Musicians like Kurt Cobain and Eddie Vedd"
+description: "Walk into any thrift store in Seattle or Brooklyn today, and you’ll see the ghost of 1991 staring back at you."
 category: "Vintage & Retro"
 tags: []
 author: "Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-the-great-disconnect-a-definitive-guide-to-vintage-clothing-sizes-vs-modern-fit" class="auto-link internal-link" title="The Great Disconnect: A Definitive Guide to Vintage Clothing Sizes vs. Modern Fit">Definitive Guide</a> to Sourcing <a href="/blog/p-the-digital-time-machine-how-to-use-ai-to-create-authentic-vintage-graphics" class="auto-link internal-link" title="The Digital Time Machine: How to Use AI to Create Authentic Vintage Graphics">Authentic Vintage</a> <a href="/blog/p-grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees" class="auto-link internal-link" title="Grails of the Pit: A Deep Dive Into the Most Valuable Vintage Band Tees">Band Tees</a> for the Ultimate Grunge Aesthetic</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

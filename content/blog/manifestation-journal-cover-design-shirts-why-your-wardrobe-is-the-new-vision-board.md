@@ -4,7 +4,7 @@ slug: "manifestation-journal-cover-design-shirts-why-your-wardrobe-is-the-new-vi
 description: "Explore manifestation journal cover shirt ideas and learn how to turn affirmations, typography, colors, and personal symbols into wearable vision-board designs."
 category: "Design & AI Tools"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/8702e3b1ae945f0ae6db.webp"
 image_alt: "Manifestation Journal Cover Design Shirts: Why Your Wardrobe is the New Vision Board"
 date: "2026-04-06"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Manifestation Journal Cover Design Shirts: Why Your Wardrobe is the New Vision Board</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

@@ -5,10 +5,10 @@ description: "Gifts for someone who has everything: 25 unique ideas matched to n
 category: "Gifts"
 tags: ["gifts for him", "gifts for her", "unique gifts", "gift ideas", "hard to shop for"]
 author: "Emma Carter"
-image: "/blog-images/gifts-hard-to-shop-guide.webp"
+image: "/blog-images/gifts-person-has-everything-2026.webp"
 image_alt: "Selection of unique gift ideas for someone who has everything"
 date: "2026-02-19"
-updated: "2026-10-09"
+updated: "2026-12-12"
 status: "published"
 scheduled_at: ""
 read_time: "9 min read"
@@ -165,4 +165,28 @@ read_time: "9 min read"
 <h3>Is it okay to ask them what they want?</h3><p>Yes — but ask <em>sideways</em>. "If you had a free Saturday and $100 to blow on something fun, what would it be?" gets you a better answer than "what do you want for your birthday?"</p>
 
 <p>Still browsing? Our <a href="/blog/the-ultimate-gift-guide-2024-50-unique-ideas-for-everyone-on-your-list">ultimate gift guide</a> covers 50 ideas for everyone else on your list — and <a href="/designs">our designs collection</a> is full of niche-interest graphics for the hobby-obsessed.</p>
+
+  <section id="quick-reference-2026">
+    <h2>2026 Hard-to-Shop-For Gift Matrix</h2>
+    <table>
+      <thead><tr><th>Category</th><th>2026 Recommendation</th><th>Key Benefit</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Niche Hobby Apparel</strong></td><td>$22–$45</td><td>Celebrates a hyper-specific passion they never buy themselves</td></tr>
+        <tr><td><strong>Custom Pet / Memory Print</strong></td><td>$30–$75</td><td>High emotional value, impossible to duplicate</td></tr>
+        <tr><td><strong>Elevated Everyday Upgrade</strong></td><td>$25–$60</td><td>Artisan mug, heavy canvas tote, or plush throw</td></tr>
+        <tr><td><strong>Experience + Keepsake Pair</strong></td><td>$50+</td><td>Pairs a ticket/voucher with a wearable memory</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">What is the best gift strategy for someone who already buys everything they want?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Gift something deeply personal or hyper-niche—like a custom art print, inside-joke graphic tee, or hobby-specific keepsake—that cannot simply be picked off a standard retail shelf.</p>
+      </div>
+    </div>
+  </section>
+
 </article>
