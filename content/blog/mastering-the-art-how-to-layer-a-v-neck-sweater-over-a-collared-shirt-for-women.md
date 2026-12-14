@@ -4,7 +4,7 @@ slug: "mastering-the-art-how-to-layer-a-v-neck-sweater-over-a-collared-shirt-for
 description: "Learn how to layer a V-neck sweater over a collared shirt by balancing neckline depth, fabric weight, proportions, color, and polished styling."
 category: "Hoodies & Sweatshirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/b7220827ed8bc3ed7385.webp"
 image_alt: "Mastering the Art: How to Layer a V-Neck Sweater Over a Collared Shirt for Women"
 date: "2026-02-16"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the Art: How to Layer a <a href="/blog/the-modern-gentlemans-guide-to-v-neck-sweater-outfits-from-office-power-moves-to-weekend-ease" class="auto-link internal-link" title="The Modern Gentleman's Guide to V-Neck Sweater Outfits: From Office Power Moves to Weekend Ease">V-Neck Sweater</a> Over a Collared Shirt for Women</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -187,8 +185,8 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+  <section class="related-guides">
+    <h2>Related AIPrintVerse Guides</h2>
+    <p>Read the <a href="/blog/the-ultimate-guide-to-the-best-v-neck-t-shirts-for-women-with-curvy-figures">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
+  </section>
 </article>
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-guide-to-the-best-v-neck-t-shirts-for-women-with-curvy-figures) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

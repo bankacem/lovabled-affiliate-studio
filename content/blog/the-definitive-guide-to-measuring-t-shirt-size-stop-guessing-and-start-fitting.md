@@ -1,7 +1,7 @@
 ---
 title: "The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting"
 slug: "the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting"
-description: "We’ve all been there: you order a \\\"Large\\\" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like it was designed for a toddler—or perhaps a giant. The reality of modern fashion is that a \\\"Medium\\\" is not a universal constant. In fact, research into a"
+description: "We’ve all been there: you order a \\\"Large\\\" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like."
 category: "Style Guides"
 tags: []
 author: "Emma Carter"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-mastering-the-press-the-definitive-guide-to-professional-iron-on-transfers-at-home" class="auto-link internal-link" title="Mastering the Press: The Definitive Guide to Professional Iron-On Transfers at Home">Definitive Guide</a> to Measuring T-Shirt Size: Stop Guessing and Start Fitting</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
@@ -46,8 +44,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is that this discrepancy isn't just a mistake; it’s often a result of "vanity sizing" or specific brand "blocks" (the baseline patterns used for manufacturing). If you want to stop the endless cycle of returns and the disappointment of a poorly fitting collar, you have to master the art of the tape measure. It sounds tedious, but once you have your numbers, you become a much more powerful consumer.</p>
 
-    <img src="/placeholder.svg" alt="A person measuring a t-shirt laid flat on a wooden table with a yellow measuring tape.">
-  </section>
+    </section>
 
   <section id="tools">
     <h2>The Essential Toolkit for Accurate Measurements</h2>
@@ -76,8 +73,7 @@ read_time: "5 min read"
     <h3>3. Torso Length</h3>
     <p>Start the tape at the highest point of your shoulder (where the neck seam would be) and let it drop straight down to where you want the shirt to end. For a standard fit, this is usually mid-fly on your jeans. If you're tall, this "HPS" (High Point Shoulder) measurement is the difference between a shirt that stays tucked and one that turns into a crop top the moment you reach for something on a high shelf.</p>
 
-    <img src="/placeholder.svg" alt="Diagram showing exactly where to place the measuring tape for chest, shoulder, and length measurements.">
-  </section>
+    </section>
 
   <section id="garment-method">
     <h2>The Flat-Lay Method: Measuring Your Best-Fitting Shirt</h2>

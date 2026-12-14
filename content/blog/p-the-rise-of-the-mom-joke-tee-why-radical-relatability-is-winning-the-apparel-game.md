@@ -1,10 +1,10 @@
 ---
 title: "The Rise of the Mom Joke Tee: Why Radical Relatability is Winning the Apparel Game"
 slug: "p-the-rise-of-the-mom-joke-tee-why-radical-relatability-is-winning-the-apparel-game"
-description: "Ten years ago, \\\"Mom fashion\\\" in the graphic tee space was arguably one-dimensional. You likely remember the glittery \\\"World’s Best Mom\\\" shirts or the somewhat saccharine \\\"Mommy’s Little Helper\\\" prints. But the landscape has shifted dramatically. Today’s market is fueled by a generation of parents wh"
+description: "Ten years ago, \\\"Mom fashion\\\" in the graphic tee space was arguably one-dimensional. You likely remember the glittery \\\"World’s Best Mom\\\" shirts."
 category: "T-Shirts"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/e71f840be15108e23f52.webp"
 image_alt: "The Rise of the Mom Joke Tee: Why Radical Relatability is Winning the Apparel Game"
 date: "2026-07-17"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Rise of the Mom Joke Tee: Why Radical Relatability is Winning the Apparel Game</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

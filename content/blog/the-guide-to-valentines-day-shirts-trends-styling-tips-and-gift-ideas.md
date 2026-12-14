@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Valentine's Day Shirts: Trends, Styling Tips, and Gift Ideas"
 slug: "the-guide-to-valentines-day-shirts-trends-styling-tips-and-gift-ideas"
-description: "Valentine’s Day is no longer just about candlelit dinners and boxes of chocolates. Over the last decade, it has transformed into a lifestyle event where personal expression through fashion plays a significant role. Whether you are celebrating romantic love, \\\"Galentine’s\\\" with your best friends, or s"
+description: "Valentine’s Day is no longer just about candlelit dinners and boxes of chocolates. Over the last decade, it has transformed into a lifestyle event where."
 category: "Gifts"
 tags: []
 author: " Writer"

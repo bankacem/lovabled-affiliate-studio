@@ -1,7 +1,7 @@
 ---
 title: "Matching Family Halloween Shirts: Ideas, Sizing & Styling — The 2026 Guide"
 slug: "the-guide-to-matching-family-halloween-shirts-ideas-styling-and-sizing"
-description: "How to coordinate matching family Halloween shirts: three matching approaches, sizing from baby to grandparent, occasion ideas, and a buying timeline that beats the October rush."
+description: "How to coordinate matching family Halloween shirts: three matching approaches, sizing from baby to grandparent, occasion ideas, and a buying timeline that."
 category: "T-Shirts"
 tags: ["family halloween shirts", "matching halloween shirts", "mommy and me halloween", "family halloween outfits", "halloween family photos", "spooky season"]
 author: "Emma Carter"
