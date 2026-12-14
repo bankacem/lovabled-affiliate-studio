@@ -1,7 +1,7 @@
 ---
 title: "How to Dress Up a Grey T-Shirt for a Night Out: Outfit Ideas 2026"
 slug: "the-art-of-the-elevated-basic-how-to-dress-up-a-grey-t-shirt-for-a-night-out"
-description: "Grey is often unfairly labeled as the \\\"boring\\\" middle child of the color spectrum. However, in the عالم وآفاق وتطبيقات high fashion and street style, grey is a strategic powerhouse. Unlike a stark white tee, which can sometimes feel too casual or athletic, or a black tee, which can absorb too much visual detai"
+description: "Grey is often unfairly labeled as the \\\"boring\\\" middle child of the color spectrum. However, in the عالم وآفاق وتطبيقات high fashion and street."
 category: "Style Guides"
 tags: []
 author: " Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The Art of the Elevated Basic: How to Dress Up a Grey T-Shirt for a Night Out</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>

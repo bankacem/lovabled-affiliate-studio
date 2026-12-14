@@ -1,7 +1,7 @@
 ---
 title: "The Guide to Matching Christmas Shirts: Traditions, Trends, and Styling Tips"
 slug: "the-guide-to-matching-christmas-shirts-traditions-trends-and-styling-tips"
-description: "In recent years, the trend of wearing matching Christmas shirts has evolved from a niche family tradition into a global phenomenon. What started as a quirky way for families to show unity during holiday portraits has transformed into a multi-million dollar industry. But beyond the commercial aspect,"
+description: "In recent years, the trend of wearing matching Christmas shirts has evolved from a niche family tradition into a global phenomenon."
 category: "T-Shirts"
 tags: []
 author: " Writer"
