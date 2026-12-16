@@ -1,8 +1,10 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
   Grid3X3,
   Loader2,
   RotateCcw,
@@ -117,11 +119,15 @@ function LoadingGrid() {
   );
 }
 
+const ITEMS_PER_PAGE = 20;
+
 const Designs = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const initialCategory = searchParams.get("category") || "All";
+  const initialPage = Math.max(1, Number(searchParams.get("page") || "1") || 1);
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
   const [searchQuery, setSearchQuery] = useState("");
+  const [currentPage, setCurrentPage] = useState(initialPage);
   const { language, t } = useLanguage();
   const pageCopy = copy[language as keyof typeof copy] || copy.en;
 
@@ -136,6 +142,31 @@ const Designs = () => {
       return matchesCategory && matchesSearch;
     });
   }, [designs, selectedCategory, searchQuery]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredDesigns.length / ITEMS_PER_PAGE));
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [selectedCategory, searchQuery]);
+
+  useEffect(() => {
+    if (currentPage > totalPages) setCurrentPage(totalPages);
+  }, [currentPage, totalPages]);
+
+  const paginatedDesigns = useMemo(() => {
+    const start = (currentPage - 1) * ITEMS_PER_PAGE;
+    return filteredDesigns.slice(start, start + ITEMS_PER_PAGE);
+  }, [filteredDesigns, currentPage]);
+
+  const handlePageChange = (page: number) => {
+    const safePage = Math.min(Math.max(1, page), totalPages);
+    setCurrentPage(safePage);
+    const nextParams = new URLSearchParams(searchParams);
+    if (safePage <= 1) nextParams.delete("page");
+    else nextParams.set("page", String(safePage));
+    setSearchParams(nextParams);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   const handleCategoryChange = (category: string) => {
     setSelectedCategory(category);
@@ -234,7 +265,45 @@ const Designs = () => {
                 <button type="button" onClick={() => refetch()} className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#20232b] px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5 active:scale-[0.97] dark:bg-white dark:text-[#20232b]"><RotateCcw className="h-4 w-4" />{pageCopy.retry}</button>
               </div>
             ) : filteredDesigns.length > 0 ? (
-              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">{filteredDesigns.map((design, index) => <DesignCard key={design.id} design={design} index={index} />)}</div>
+              <>
+                <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">{paginatedDesigns.map((design, index) => <DesignCard key={design.id} design={design} index={index} />)}</div>
+                {totalPages > 1 && (
+                  <nav className="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label="Designs pagination">
+                    <button
+                      type="button"
+                      onClick={() => handlePageChange(currentPage - 1)}
+                      disabled={currentPage <= 1}
+                      className="inline-flex h-10 items-center gap-1 rounded-full border border-black/10 bg-white px-4 text-sm font-semibold text-[#20232b] transition-colors hover:border-[#f07167] hover:text-[#c95b54] disabled:cursor-not-allowed disabled:opacity-40 dark:border-white/10 dark:bg-white/[0.06] dark:text-white"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                    </button>
+                    {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
+                      <button
+                        key={page}
+                        type="button"
+                        onClick={() => handlePageChange(page)}
+                        aria-current={page === currentPage ? "page" : undefined}
+                        className={cn(
+                          "inline-flex h-10 min-w-[2.5rem] items-center justify-center rounded-full border px-3 text-sm font-semibold transition-all",
+                          page === currentPage
+                            ? "border-[#f07167] bg-[#f07167] text-white shadow-md shadow-[#f07167]/20"
+                            : "border-black/10 bg-white text-[#20232b] hover:border-[#f07167] hover:text-[#c95b54] dark:border-white/10 dark:bg-white/[0.06] dark:text-white"
+                        )}
+                      >
+                        {page}
+                      </button>
+                    ))}
+                    <button
+                      type="button"
+                      onClick={() => handlePageChange(currentPage + 1)}
+                      disabled={currentPage >= totalPages}
+                      className="inline-flex h-10 items-center gap-1 rounded-full border border-black/10 bg-white px-4 text-sm font-semibold text-[#20232b] transition-colors hover:border-[#f07167] hover:text-[#c95b54] disabled:cursor-not-allowed disabled:opacity-40 dark:border-white/10 dark:bg-white/[0.06] dark:text-white"
+                    >
+                      <ChevronRight className="h-4 w-4" />
+                    </button>
+                  </nav>
+                )}
+              </>
             ) : (
               <div className="rounded-[1.6rem] border border-dashed border-black/10 bg-white/60 p-10 text-center dark:border-white/10 dark:bg-white/[0.03] md:p-16">
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#263957]/10 text-[#263957] dark:bg-white/10 dark:text-white"><Search className="h-6 w-6" /></div>
