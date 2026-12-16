@@ -4,7 +4,7 @@ slug: "the-oversized-v-neck-renaissance-mastering-summer-2026s-most-versatile-st
 description: "Oversized v-neck shirts for summer 2026: proportions, layering, fabric weight, colors and outfit formulas that keep the relaxed silhouette intentional."
 category: "Style Guides"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/0c7779b48c2beaa067b1.webp"
 image_alt: "The Oversized V-Neck Renaissance: Mastering Summer 2026's Most Versatile Staple"
 date: "2026-02-13"
@@ -166,7 +166,3 @@ read_time: "5 min read"
 
 
 ---
-
-## Related AIPrintVerse guides
-
-Read the [related guide](/blog/the-ultimate-guide-to-v-neck-shirts-how-to-style-them-for-any-occasion) and browse [AIPrintVerse designs](/designs) for more practical inspiration.

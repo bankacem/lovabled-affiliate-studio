@@ -5,10 +5,10 @@ description: "Funny doctor t-shirt ideas for medical professionals, residents, a
 category: "T-Shirts"
 tags: ["doctor shirts", "medical gifts", "funny t-shirts", "medical professionals"]
 author: "Emma Carter"
-image: "/blog-images/funny-doctor-shirts.webp"
+image: "/blog-images/funny-doctor-shirts-2026.webp"
 image_alt: "Funny doctor t-shirt inspiration for medical professionals and students"
 date: "2026-02-03"
-updated: "2026-10-09"
+updated: "2026-12-13"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -135,4 +135,28 @@ read_time: "5 min read"
   <p>For staff-only events like appreciation days or team celebrations, yes — choose inclusive, self-directed humor. For events with patients or the public present, pick the most workplace-safe option you own or save the joke for off-duty wear. When in doubt, the specialty pun beats the edgy joke: "It's Going Tibia Great Day" works everywhere, while sarcasm about patients works nowhere.</p>
 
   <p><strong>Ready to choose a favorite?</strong> Start with the wearer and occasion, then select the shortest line that still gets the joke across. That approach produces a funny doctor t-shirt that feels personal, readable, and wearable beyond one event. Browse <a href="/designs" class="internal-link">our designs</a> for layout and typography inspiration — and when the shirt is a gift, pair it with a handwritten note naming the milestone it celebrates.</p>
+
+  <section id="quick-reference-2026">
+    <h2>2026 Doctor & Med-Student Graphic Tee Guide</h2>
+    <table>
+      <thead><tr><th>Factor</th><th>2026 Recommendation</th><th>Why It Works</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Under-Scrubs Layer</strong></td><td>Lightweight 4.2 oz ring-spun cotton (BC 3001)</td><td>Breathable during 12-hour hospital shifts</td></tr>
+        <tr><td><strong>Off-Duty Lounge</strong></td><td>Heavyweight 6.1 oz tee or fleece crewneck</td><td>Post-call comfort & study sessions</td></tr>
+        <tr><td><strong>Top Gift Moments</strong></td><td>Match Day, White Coat Ceremony, Residency Grad</td><td>High-converting seasonal spikes</td></tr>
+        <tr><td><strong>Typography Rule</strong></td><td>Clean, legible sans-serif or retro script</td><td>Readable across a clinic hallway</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
+    <h2>Frequently Asked Questions (2026)</h2>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">What makes a funny doctor t-shirt actually appropriate to wear?</h3>
+      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+        <p itemprop="text">Clever, lighthearted humor about coffee, charting, residency sleep deprivation, or anatomy puns lands well with colleagues and patients alike without crossing professional lines.</p>
+      </div>
+    </div>
+  </section>
+
 </article>

@@ -1,7 +1,7 @@
 ---
 title: "Mastering the Canvas: How to Accessorize a Plain Black V-Neck for Any Occasion"
 slug: "mastering-the-canvas-how-to-accessorize-a-plain-black-v-neck-for-any-occasion"
-description: "There is a reason why fashion icons from Audrey Hepburn to Victoria Beckham have leaned on the simplicity of a black top. It is the ultimate \\\"null hypothesis\\\" of fashion—a blank slate that demands nothing but offers everything. In my years of consulting on personal styling, I’ve found that the black"
+description: "There is a reason why fashion icons from Audrey Hepburn to Victoria Beckham have leaned on the simplicity of a black top."
 category: "Home Decor"
 tags: []
 author: " Writer"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>Mastering the Canvas: How to Accessorize a Plain <a href="/blog/p-the-architectural-staple-why-slim-fit-black-v-neck-t-shirts-define-modern-mens-style" class="auto-link internal-link" title="The Architectural Staple: Why Slim Fit Black V-Neck T-Shirts Define Modern Men’s Style">Black V-Neck</a> for Any Occasion</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
