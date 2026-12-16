@@ -5,10 +5,10 @@ description: "Explore seven festive alternatives to ugly Christmas sweaters, inc
 category: "Style Guides"
 tags: ["Christmas style", "holiday outfits", "Christmas sweaters"]
 author: " Writer"
-image: "/blog-images/4dfe5d20d9c843269865.webp"
+image: "/blog-images/ugly-christmas-sweater-alternatives-2026.webp"
 image_alt: "Festive Christmas outfit alternatives to an ugly sweater"
 date: "2026-03-08"
-updated: "2026-04-28"
+updated: "2026-12-13"
 status: "published"
 scheduled_at: ""
 read_time: "7 min read"
