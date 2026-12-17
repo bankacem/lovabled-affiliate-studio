@@ -1,5 +1,5 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { calculateQualityScore } from "../_shared/quality-score.mjs";
+
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
