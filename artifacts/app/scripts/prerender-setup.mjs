@@ -2,7 +2,8 @@
 // then updates package.json reactSnap.include and writes public/sitemap.xml.
 // Runs before react-snap so every article/design page gets pre-rendered
 // HTML with its own meta title/description for Google.
-// Dynamic Quality Filter: Excludes pages scoring below 60/100 from sitemap and prerender.
+// Published markdown articles are included in sitemap and prerender regardless of an internal score.
+// Search engines assess page quality; a private heuristic must not silently hide live URLs.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
@@ -98,11 +99,13 @@ const staticRoutes = ["/", "/about", "/blog", "/designs", "/privacy-policy", "/c
 // Blog posts come from the GitHub-committed markdown in /content/blog — never
 // from the database — so a backend outage can never empty the sitemap again.
 const rawPosts = loadPosts();
-const posts = rawPosts.filter((p) => {
-  if (!p || !p.slug || p.slug.trim() === "" || p.slug === "null" || p.slug === "undefined") return false;
-  const score = calculateQualityScore(p, "blog");
-  return score >= 60;
-});
+const posts = rawPosts.filter((p) =>
+  p &&
+  typeof p.slug === "string" &&
+  p.slug.trim() !== "" &&
+  p.slug !== "null" &&
+  p.slug !== "undefined"
+);
 
 const rawDesigns = await fetchAll("designs");
 // Filter out low quality designs
@@ -178,7 +181,7 @@ writePublicFile("sitemap-designs.xml", designsSitemap);
 
 // 3) Write a lightweight route -> {title, description, image} map for the
 // browser-free meta-tag injector that runs after `vite build`. We already
-// have this data in memory from the quality-scoring fetch above, so this
+// have this data in memory from the content and design fetch above, so this
 // costs nothing extra and needs no headless browser at all.
 const BLOG_TITLE_SUFFIX = " | AIPrintVerse Blog";
 const DESIGN_TITLE_SUFFIX = " | AIPrintVerse";

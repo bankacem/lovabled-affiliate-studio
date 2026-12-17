@@ -1,5 +1,5 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { calculateQualityScore } from "../_shared/quality-score.mjs";
+
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -85,11 +85,15 @@ Deno.serve(async (req) => {
         (q) => q.eq("status", "published").order("updated_at", { ascending: false }),
       );
 
-      const posts = rawPosts.filter((p) => {
-        if (!p || !p.slug || p.slug.trim() === "" || p.slug === "null" || p.slug === "undefined") return false;
-        const score = calculateQualityScore(p, "blog");
-        return score >= 60;
-      });
+      // Include every published post with a valid slug. The quality score is an
+      // editorial aid, not an indexing gate; Google evaluates page quality itself.
+      const posts = rawPosts.filter((p) =>
+        p &&
+        typeof p.slug === "string" &&
+        p.slug.trim() !== "" &&
+        p.slug !== "null" &&
+        p.slug !== "undefined"
+      );
 
       for (const p of posts) {
         const lastmod = new Date(p.updated_at).toISOString().split("T")[0];
