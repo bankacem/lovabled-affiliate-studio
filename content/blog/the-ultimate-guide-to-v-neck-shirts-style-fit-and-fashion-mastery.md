@@ -13,7 +13,7 @@ author: "Emma Carter"
 image: "/blog-images/v-neck-shirts-ultimate-guide.webp"
 image_alt: "The Ultimate Guide to V-Neck Shirts — folded V-neck t-shirts in white, navy, charcoal and olive"
 date: "2026-01-22"
-updated: "2026-10-10"
+updated: "2026-12-18"
 status: "published"
 scheduled_at: ""
 read_time: "9 min read"
@@ -55,6 +55,38 @@ read_time: "9 min read"
 
     <h3>The Deep V</h3>
     <p>The point drops toward <strong>mid-chest (5+ inches below the collarbone)</strong>. Reserved for casual summer wear and nights out — never the office. On men, a deep V should never expose chest hair in a professional context; on women, it pairs best with relaxed fits rather than tailored ones.</p>
+
+    
+    <table>
+      <thead>
+        <tr>
+          <th>V-Neck Depth</th>
+          <th>Drop Below Collarbone</th>
+          <th>Best Occasion</th>
+          <th>Recommended Fabric</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shallow V</strong></td>
+          <td>1–2 inches</td>
+          <td>Office, business casual, under blazers</td>
+          <td>180–200 GSM combed or Pima cotton</td>
+        </tr>
+        <tr>
+          <td><strong>Standard V</strong></td>
+          <td>3–4 inches (armpit level)</td>
+          <td>Everyday wear, smart casual, dates</td>
+          <td>Ringspun cotton or soft tri-blend</td>
+        </tr>
+        <tr>
+          <td><strong>Deep V</strong></td>
+          <td>5+ inches (mid-chest)</td>
+          <td>Casual summer wear, evenings out</td>
+          <td>Lightweight modal, linen blend, or slub cotton</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h3>Width Matters Too</h3>
     <p>A narrow V (opening close to the base of the neck) reads dressier and suits layering under blazers. A wide V (opening toward the collarbones) reads casual and works better on its own or under open overshirts. If the "V" puckers or gaps when you move, the width is wrong for your frame — size up or try a different brand.</p>
@@ -205,4 +237,54 @@ read_time: "9 min read"
     <h3>What should I wear under a sheer white V-neck?</h3>
     <p>A nude-for-you seamless camisole or a fitted nude tank. White under white shows through; nude tones disappear under the fabric.</p>
   </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How deep should a V-neck be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For daily wear, the point should sit 3 to 4 inches below your collarbone (roughly level with the top of your armpits). Under 2 inches is office-safe; past 5 inches is casual-only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a V-neck or crew neck better for a round face?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A V-neck is better for a round face because the angular downward point contrasts with soft features and visually elongates the face and neck."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I wear a V-neck undershirt under a dress shirt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when leaving the top button or two undone. A V-neck undershirt stays hidden, whereas a crew neck peeks through the open collar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are V-neck shirts still in style in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The standard V-neck remains a permanent wardrobe staple in quiet-luxury and minimal-wardrobe styling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I wear under a sheer white V-neck?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wear a skin-tone seamless camisole or fitted nude tank. White under white shows through, while nude tones disappear under the fabric."
+      }
+    }
+  ]
+}
+</script>
+
 </article>
