@@ -103,7 +103,7 @@ export function useDesign(id: string) {
     queryFn: async () => {
       if (localMatch) return localMatch;
       if (!isUuid(id)) return null;
-      return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, null);
+      return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, prerenderedMatch ?? null);
     },
   });
 }
