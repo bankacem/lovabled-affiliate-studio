@@ -1,7 +1,7 @@
 ---
 title: "Matching Family Christmas Pajamas: Styles, Sizing & Buying Tips — The 2026 Guide"
 slug: "the-guide-to-matching-family-christmas-pajamas-styles-sizing-and-buying-tips"
-description: "Matching family Christmas pajamas, sized for the whole household: style families, cross-age sizing including pets, fabric and warmth guidance, Christmas-morning photo tips, and a staged buying timeline."
+description: "Matching family Christmas pajamas, sized for the whole household: style families, cross-age sizing including pets, fabric and warmth guidance."
 category: "T-Shirts"
 tags: ["matching family christmas pajamas", "family christmas pajamas", "matching christmas pjs", "christmas pajamas family", "holiday pajamas", "christmas morning pajamas"]
 author: "Emma Carter"

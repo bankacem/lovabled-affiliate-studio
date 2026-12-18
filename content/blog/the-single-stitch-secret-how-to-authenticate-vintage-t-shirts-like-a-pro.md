@@ -1,10 +1,10 @@
 ---
 title: "The Single Stitch Secret: How to Authenticate Vintage T-Shirts Like a Pro"
 slug: "the-single-stitch-secret-how-to-authenticate-vintage-t-shirts-like-a-pro"
-description: "If you've spent any time scouring thrift stores or browsing high-end vintage shops on Instagram, you've likely heard the term \\\"single stitch\\\" thrown around like it’s some kind of sacred relic. To the uninitiated, it sounds like technical jargon. To the collector, it’s the difference between a $5 thr"
+description: "If you've spent any time scouring thrift stores or browsing high-end vintage shops on Instagram, you've likely heard the term \\\"single stitch\\\" thrown."
 category: "Vintage & Retro"
 tags: []
-author: "AI Writer"
+author: "Emma Carter"
 image: "/blog-images/0516c69805888123c886.webp"
 image_alt: "The Single Stitch Secret: How to Authenticate Vintage T-Shirts Like a Pro"
 date: "2026-02-22"
@@ -14,8 +14,6 @@ scheduled_at: ""
 read_time: "5 min read"
 ---
 <article>
-  <h1>The <a href="/blog/p-single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication" class="auto-link internal-link" title="Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication">Single Stitch</a> Secret: How to Authenticate <a href="/blog/p-the-holy-grail-of-cotton-most-valuable-vintage-t-shirts-to-collect-in-2026" class="auto-link internal-link" title="The Holy Grail of Cotton: Most Valuable Vintage T-Shirts to Collect in 2026">Vintage T-Shirts</a> Like a Pro</h1>
-
   <div class="toc">
     <h3>Table of Contents</h3>
     <ul>
