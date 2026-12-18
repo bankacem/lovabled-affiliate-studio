@@ -103,7 +103,9 @@ export function useDesign(id: string) {
     queryFn: async () => {
       if (localMatch) return localMatch;
       if (!isUuid(id)) return null;
-      return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, prerenderedMatch ?? null);
+      // A real API 404 must win over the prerendered snapshot. Network/server
+      // failures still throw, allowing React Query to retain its initial data.
+      return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, null);
     },
   });
 }
