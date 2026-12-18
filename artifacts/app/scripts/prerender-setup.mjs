@@ -303,6 +303,29 @@ function buildDesignBody(d) {
   };
 }
 
+// Public fields required by DesignDetail.tsx. Embedding this snapshot lets
+// the client hydrate from the same data that produced the prerendered HTML.
+function buildDesignData(d) {
+  if (!d || !d.id || !d.name) return null;
+  return {
+    id: d.id,
+    name: d.name,
+    description: d.description || null,
+    image_url: d.image_url || null,
+    category: d.category || null,
+    tags: Array.isArray(d.tags) ? d.tags : [],
+    teepublic_url: d.teepublic_url || null,
+    redbubble_url: d.redbubble_url || null,
+    amazon_url: d.amazon_url || null,
+    etsy_url: d.etsy_url || null,
+    featured: Boolean(d.featured),
+    source: d.source || null,
+    external_id: d.external_id || null,
+    created_at: d.created_at || null,
+    updated_at: d.updated_at || null,
+  };
+}
+
 const metaMap = {
   "/": {
     title: "AIPrintVerse | AI-Powered Print-on-Demand Designs",
@@ -384,6 +407,7 @@ for (const d of designs) {
     description: cleanHtmlText(d.description).slice(0, 160) || undefined,
     image: d.image_url || undefined,
     designBody: buildDesignBody(d),
+    designData: buildDesignData(d),
   };
 }
 writeFileSync(resolve(appRoot, "public/prerender-meta.json"), JSON.stringify(metaMap));
