@@ -4,6 +4,35 @@ import { LOCAL_DESIGNS } from "@/data/localDesigns";
 
 export type Design = ApiDesign;
 
+function isValidDesignId(id: unknown): id is string {
+  return typeof id === "string" &&
+    id.trim().length > 0 &&
+    id !== "undefined" &&
+    id !== "null";
+}
+
+function isUuid(id: string): boolean {
+  return /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id);
+}
+
+/**
+ * Read the public design snapshot embedded into each prerendered design page.
+ * This lets React hydrate with the same record used to generate the HTML,
+ * even when the runtime API is temporarily unavailable.
+ */
+function getPrerenderedDesign(id: string): Design | undefined {
+  if (typeof document === "undefined") return undefined;
+  const element = document.getElementById("prerendered-design-data");
+  if (!element?.textContent) return undefined;
+
+  try {
+    const design = JSON.parse(element.textContent) as Design;
+    return design?.id === id && isValidDesignId(design.id) ? design : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 async function apiJson<T>(path: string, notFoundFallback?: T): Promise<T> {
   const response = await fetch(`/api${path}`, { headers: { Accept: "application/json" } });
   const payload = await response.json().catch(() => null);
@@ -20,7 +49,10 @@ function mergeDesigns(local: Design[], remote: Design[]): Design[] {
   const seen = new Set<string>();
   const merged: Design[] = [];
   for (const item of [...local, ...remote]) {
-    const key = item.redbubble_url || item.id;
+    if (!item || !isValidDesignId(item.id)) continue;
+    const key = typeof item.redbubble_url === "string" && item.redbubble_url.trim()
+      ? item.redbubble_url
+      : item.id;
     if (seen.has(key)) continue;
     seen.add(key);
     merged.push(item);
@@ -59,12 +91,18 @@ export function useDesigns(category?: string) {
 }
 
 export function useDesign(id: string) {
+  const localMatch = LOCAL_DESIGNS.find((d) => d.id === id);
+  const prerenderedMatch = isValidDesignId(id) ? getPrerenderedDesign(id) : undefined;
+  const initialDesign = localMatch || prerenderedMatch;
+  const canFetch = isValidDesignId(id) && (!!localMatch || isUuid(id));
+
   return useQuery({
     queryKey: ["design", id],
-    enabled: !!id,
+    enabled: canFetch,
+    initialData: initialDesign,
     queryFn: async () => {
-      const localMatch = LOCAL_DESIGNS.find((d) => d.id === id);
       if (localMatch) return localMatch;
+      if (!isUuid(id)) return null;
       return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, null);
     },
   });
