@@ -5,7 +5,7 @@ description: "Learn how to choose and style graphic V-neck t-shirts, including f
 category: "Design & AI Tools"
 tags: []
 author: "Emma Carter"
-image: "/blog-images/graphic-v-neck-t-shirt-2026.webp"
+image: "/blog-images/382b168c8398c1a52561.webp"
 image_alt: "Beyond the Basic Tee: The Art and Strategy of the Graphic V-Neck T-Shirt"
 date: "2026-04-12"
 updated: "2026-12-14"
