@@ -233,6 +233,20 @@ function injectDesignBody(html, body) {
   return html.replace(/<div id="root">\s*<\/div>/, `<div id="root">${snapshot}</div>`);
 }
 
+/**
+ * Add the prerendered design record as inert JSON. The client reads this
+ * before its first API request so the hydrated React tree matches the HTML.
+ */
+function injectDesignData(html, designData) {
+  if (!designData || !html.includes("</head>")) return html;
+  const json = JSON.stringify(designData)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026");
+  const script = `<script type="application/json" id="prerendered-design-data">${json}</script>\n</head>`;
+  return html.replace("</head>", script);
+}
+
 function main() {
   if (!existsSync(indexPath)) {
     console.warn("[inject-meta-tags] missing dist/public/index.html, skipping");
@@ -273,6 +287,7 @@ function main() {
     html = injectJsonLd(html, meta.jsonLd);
     html = injectBody(html, meta.body);
     html = injectDesignBody(html, meta.designBody);
+    html = injectDesignData(html, meta.designData);
     writeFileSync(routeIndexPath, html);
     written++;
   }
