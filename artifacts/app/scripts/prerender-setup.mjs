@@ -107,10 +107,38 @@ const posts = rawPosts.filter((p) =>
   p.slug !== "undefined"
 );
 
-const rawDesigns = await fetchAll("designs");
-// Filter out low quality designs
+function loadLocalDesigns() {
+  try {
+    const raw = readFileSync(resolve(appRoot, "src/data/localDesigns.ts"), "utf8");
+    const start = raw.indexOf("export const LOCAL_DESIGNS");
+    if (start === -1) return [];
+    const eqPos = raw.indexOf("=", start);
+    if (eqPos === -1) return [];
+    const arrStart = raw.indexOf("[", eqPos);
+    const arrEnd = raw.lastIndexOf("]");
+    if (arrStart === -1 || arrEnd === -1 || arrEnd <= arrStart) return [];
+    const arrayLiteral = raw.slice(arrStart, arrEnd + 1);
+    const parsed = new Function(`return (${arrayLiteral});`)();
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (error) {
+    console.warn("[prerender-setup] failed to load localDesigns.ts:", error.message);
+    return [];
+  }
+}
+
+const remoteDesigns = await fetchAll("designs");
+const localDesigns = loadLocalDesigns();
+const seenDesignIds = new Set();
+const rawDesigns = [...localDesigns, ...remoteDesigns].filter((d) => {
+  if (!d || typeof d.id !== "string" || !d.id.trim() || seenDesignIds.has(d.id)) return false;
+  seenDesignIds.add(d.id);
+  return true;
+});
+const localDesignIds = new Set(localDesigns.map((d) => d?.id).filter(Boolean));
+// Filter out low quality remote designs; curated Git localDesigns are always included when valid.
 const designs = rawDesigns.filter((d) => {
   if (!d || !d.id || !d.name || d.name.trim() === "" || !d.image_url || d.image_url.trim() === "") return false;
+  if (localDesignIds.has(d.id)) return true;
   const score = calculateQualityScore(d, "design");
   return score >= 60;
 });
@@ -194,11 +222,14 @@ const DESIGN_TITLE_SUFFIX = " | AIPrintVerse";
 function buildArticleJsonLd(p, description) {
   const datePublished = p.published_at || p.created_at;
   if (!p.title || !datePublished || !p.author_name) return null;
+  const absoluteImage = p.featured_image
+    ? (p.featured_image.startsWith("/") ? `${BASE_URL}${p.featured_image}` : p.featured_image)
+    : null;
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": p.title,
-    ...(p.featured_image ? { "image": p.featured_image } : {}),
+    ...(absoluteImage ? { "image": absoluteImage } : {}),
     "datePublished": datePublished,
     "dateModified": p.updated_at || datePublished,
     "author": { "@type": "Person", "name": p.author_name },

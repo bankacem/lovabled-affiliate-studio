@@ -123,6 +123,13 @@ function sanitizeInternalBlogLinks(content, canonicalSlugs) {
     );
   } while (sanitized !== previous);
 
+  // Strip dead placeholder anchors (e.g. href="#internal-link-...") so they
+  // render as plain text instead of broken hash links in production HTML.
+  sanitized = sanitized.replace(
+    /<a\s[^>]*?href=(['"])#internal-link-[^'"]*\1[^>]*>([\s\S]*?)<\/a>/gi,
+    "$2",
+  );
+
   return sanitized;
 }
 
