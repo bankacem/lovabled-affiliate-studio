@@ -8,7 +8,7 @@ author: "Emma Carter"
 image: "/blog-images/t-shirt-size-chart-guide-2026.webp"
 image_alt: "T-shirt measurement guide for choosing the right size"
 date: "2026-06-11"
-updated: "2026-12-11"
+updated: "2026-12-18"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -241,4 +241,30 @@ read_time: "5 min read"
       <li>Compare exact blanks in our <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001 Review</a>, <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717 Review</a>, and <a href="/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world">Gildan 5000 Review</a>.</li>
     </ul>
   </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I measure a t-shirt accurately at home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lay your best-fitting t-shirt flat on a table. Measure width across the chest 1 inch below the armholes, and measure length from the highest point of the shoulder seam to the bottom hem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should women size down in unisex t-shirts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a closer retail fit, women typically size down one size in standard unisex blanks. Stay true to size for a relaxed or slightly oversized look."
+      }
+    }
+  ]
+}
+</script>
+
 </article>

@@ -1192,6 +1192,26 @@
       "source": "/blog/p-the-ultimate-guide-to-removing-print-from-t-shirts-a-professionals-playbook",
       "destination": "/blog/the-ultimate-guide-to-removing-print-from-t-shirts-a-professionals-playbook",
       "permanent": true
+    },
+    {
+      "source": "/blog/p-t-shirt-size-chart-for-men-and-women-a-comprehensive-guide",
+      "destination": "/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/p-the-renaissance-of-retro-18-essential-aesthetic-thrift-shop-style-graphic-tees",
+      "destination": "/blog/the-renaissance-of-retro-18-essential-aesthetic-thrift-shop-style-graphic-tees",
+      "permanent": true
+    },
+    {
+      "source": "/blog/p-the-ultimate-guide-to-custom-apparel-how-to-print-on-t-shirts-at-home-without-losing-your-mind",
+      "destination": "/blog/the-ultimate-guide-to-custom-apparel-how-to-print-on-t-shirts-at-home-without-losing-your-mind",
+      "permanent": true
+    },
+    {
+      "source": "/blog/p-canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs",
+      "destination": "/blog/canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs",
+      "permanent": true
     }
   ],
   "rewrites": [
