@@ -24,17 +24,27 @@ export function resolvePoolMax(raw?: string): number {
   return Math.min(parsed, HARD_POOL_MAX);
 }
 
-export const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
-  max: resolvePoolMax(process.env.DB_POOL_MAX),
-  idleTimeoutMillis: 10_000,
-  connectionTimeoutMillis: 5_000,
-  query_timeout: 8_000,
-});
+export function createPool(
+  connectionString: string,
+  rawPoolMax?: string,
+  PoolCtor: typeof Pool = Pool,
+) {
+  const instance = new PoolCtor({
+    connectionString,
+    max: resolvePoolMax(rawPoolMax),
+    idleTimeoutMillis: 10_000,
+    connectionTimeoutMillis: 5_000,
+    query_timeout: 8_000,
+  });
 
-pool.on("error", (err) => {
-  console.error("[db] unexpected idle client error:", err?.message || err);
-});
+  instance.on("error", (err) => {
+    console.error("[db] unexpected idle client error:", err?.message || err);
+  });
+
+  return instance;
+}
+
+export const pool = createPool(process.env.DATABASE_URL, process.env.DB_POOL_MAX);
 
 export const db = drizzle(pool, { schema });
 
