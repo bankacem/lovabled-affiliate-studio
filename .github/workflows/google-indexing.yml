@@ -1,42 +1,57 @@
-name: Google Indexing API (Manual Only)
+name: Google Indexing API (Eligible URLs Only)
 
-# Note: Google's Indexing API is officially scoped to JobPosting and BroadcastEvent pages.
-# Automatic push submission for ordinary blog posts is disabled to avoid ineligible submissions
-# and HTTP 429 quota exhaustion. Rely on sitemap.xml + lastmod for standard blog discovery.
+# Google's Indexing API is officially restricted to JobPosting and BroadcastEvent pages.
+# Ordinary blog articles (/blog/*) are ineligible and must NOT be submitted via this API.
+# Standard blog discovery relies on sitemap.xml + lastmod.
 on:
   workflow_dispatch:
     inputs:
-      mode:
-        description: "Manual submission mode (flagship23 or all_blog)"
+      eligible_urls:
+        description: "Comma-separated JobPosting/BroadcastEvent URLs on aiprintverse.com (ordinary /blog/* URLs are rejected)"
         required: true
-        default: "flagship23"
-        type: choice
-        options:
-          - flagship23
-          - all_blog
+        type: string
 
 jobs:
   index:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
-
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
 
-      - name: Submit URLs to Google Indexing API
+      - name: Submit Eligible URLs to Google Indexing API
         env:
           SA_JSON: ${{ secrets.GOOGLE_INDEXING_SA_JSON || secrets.GOOGLE_SERVICE_ACCOUNT_JSON || secrets.GOOGLE_INDEXING_KEY }}
-          EVENT_NAME: ${{ github.event_name }}
-          INPUT_MODE: ${{ github.event.inputs.mode }}
+          ELIGIBLE_URLS: ${{ github.event.inputs.eligible_urls }}
         run: |
           node - <<'EOF'
           const crypto = require("crypto");
-          const fs = require("fs");
-          const { execSync } = require("child_process");
+
+          const rawUrls = (process.env.ELIGIBLE_URLS || "")
+            .split(/[\n,]+/)
+            .map((u) => u.trim())
+            .filter(Boolean);
+
+          if (!rawUrls.length) {
+            console.error("ERROR: No URLs provided.");
+            process.exit(1);
+          }
+
+          // Reject ordinary blog posts and non-aiprintverse URLs
+          const ineligible = rawUrls.filter((u) => {
+            try {
+              const parsed = new URL(u);
+              return parsed.hostname !== "aiprintverse.com" || parsed.pathname.startsWith("/blog/");
+            } catch {
+              return true;
+            }
+          });
+
+          if (ineligible.length > 0) {
+            console.error(`ERROR: Rejected ${ineligible.length} ineligible URL(s) (ordinary /blog/* posts and external hosts are not eligible for Google Indexing API):`);
+            for (const u of ineligible) console.error(`  - ${u}`);
+            process.exit(1);
+          }
 
           const rawSa = process.env.SA_JSON;
           if (!rawSa || !rawSa.trim()) {
@@ -79,62 +94,15 @@ jobs:
             return data.access_token;
           }
 
-          const flagship23 = [
-            "https://aiprintverse.com/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer",
-            "https://aiprintverse.com/blog/the-ultimate-guide-to-the-best-print-on-demand-sites-for-2026-scaling-your-creative-empire",
-            "https://aiprintverse.com/blog/print-on-demand-for-beginners-2026-the-no-inventory-roadmap-to-seven-figures",
-            "https://aiprintverse.com/blog/zero-capital-high-style-how-to-start-a-t-shirt-business-with-no-money-in-2024",
-            "https://aiprintverse.com/blog/how-to-sell-on-etsy-with-print-on-demand-a-comprehensive-guide",
-            "https://aiprintverse.com/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l",
-            "https://aiprintverse.com/blog/mastering-amazon-merch-the-definite-guide-to-scaling-your-pr",
-            "https://aiprintverse.com/blog/teepublic-review-is-this-print-on-demand-giant-still-profita",
-            "https://aiprintverse.com/blog/the-ultimate-teespring-spring-review-is-print-on-demand-stil",
-            "https://aiprintverse.com/blog/sublimation-vs-dtf-which-printing-method-wins-in-2024",
-            "https://aiprintverse.com/blog/the-ultimate-guide-to-dtf-gang-sheets-maximizing-roi-in-custom-apparel",
-            "https://aiprintverse.com/blog/the-ultimate-guide-to-dtf-printers-is-direct-to-film-the-future-of-custom-apparel",
-            "https://aiprintverse.com/blog/what-is-dtg-printing-the-2024-guide-to-direct-to-garment-technology",
-            "https://aiprintverse.com/blog/embroidery-vs-screen-printing-which-custom-apparel-method-actually-wins",
-            "https://aiprintverse.com/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel",
-            "https://aiprintverse.com/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world",
-            "https://aiprintverse.com/blog/the-gildan-5000-why-the-heavy-cotton-tee-still-rules-the-merch-world",
-            "https://aiprintverse.com/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide",
-            "https://aiprintverse.com/blog/unlock-your-creativity-the-ultimate-guide-to-custom-hoodie-design-maker",
-            "https://aiprintverse.com/blog/canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs",
-            "https://aiprintverse.com/blog/the-ultimate-guide-to-free-ai-t-shirt-design-generators-from-prompt-to-print",
-            "https://aiprintverse.com/blog/mastering-midjourney-prompts-for-t-shirt-design-a-professional-guide-to-high-converting-apparel",
-            "https://aiprintverse.com/blog/the-ultimate-guide-to-t-shirt-mockup-generators-how-to-showcase-your-designs-without-the-photo-shoot"
-          ];
-
-          function fileToUrl(file) {
-            const name = file.replace(/^content\/blog\//, "").replace(/\.md$/, "").replace(/^p-/, "");
-            return `https://aiprintverse.com/blog/${name}`;
-          }
-
-          let urls = [];
-          if (process.env.EVENT_NAME === "workflow_dispatch") {
-            if (process.env.INPUT_MODE === "all_blog") {
-              urls = fs.readdirSync("content/blog").filter((f) => f.endsWith(".md")).map((f) => fileToUrl(`content/blog/${f}`)).slice(0, 180);
-            } else {
-              urls = flagship23;
-            }
-          } else {
-            const changed = execSync("git diff --name-only HEAD~1 HEAD -- content/blog/*.md", { encoding: "utf8" })
-              .split("\n")
-              .map((s) => s.trim())
-              .filter(Boolean);
-            urls = changed.map(fileToUrl);
-          }
-
-          if (!urls.length) {
-            console.log("No blog URLs to submit.");
-            process.exit(0);
-          }
-
           (async () => {
             const token = await getAccessToken();
             let ok = 0;
             let fail = 0;
-            for (const url of urls) {
+            let rateLimited = false;
+            let processed = 0;
+
+            for (const url of rawUrls) {
+              processed++;
               const res = await fetch("https://indexing.googleapis.com/v3/urlNotifications:publish", {
                 method: "POST",
                 headers: {
@@ -151,13 +119,19 @@ jobs:
                 fail++;
                 console.error(`ERR [${res.status}]: ${url} -> ${body}`);
                 if (res.status === 429) {
-                  console.error("HTTP 429 quota/rate limit reached. Stopping remaining submissions immediately.");
+                  rateLimited = true;
+                  const unprocessed = rawUrls.length - processed;
+                  console.error(`HTTP 429 quota/rate limit reached. Halting immediately. Unprocessed URLs: ${unprocessed}`);
                   break;
                 }
               }
             }
-            console.log(`Done! Submitted ${ok} URLs successfully, ${fail} failed.`);
-            if (fail > 0 && ok === 0) process.exit(1);
+
+            const unprocessed = rawUrls.length - processed;
+            console.log(`Summary: ok=${ok}, fail=${fail}, unprocessed=${unprocessed}, rateLimited=${rateLimited}`);
+            if (rateLimited || fail > 0) {
+              process.exit(1);
+            }
           })().catch((e) => {
             console.error(e);
             process.exit(1);
