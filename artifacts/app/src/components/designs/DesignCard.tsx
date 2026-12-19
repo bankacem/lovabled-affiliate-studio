@@ -9,13 +9,10 @@ interface DesignCardProps {
 }
 
 export function DesignCard({ design, index = 0 }: DesignCardProps) {
-  if (
-    !design ||
-    typeof design.id !== "string" ||
-    !design.id.trim() ||
-    design.id === "undefined" ||
-    design.id === "null"
-  ) {
+  const designId = typeof design?.id === "string" ? design.id.trim() : "";
+  const normalizedId = designId.toLowerCase();
+
+  if (!normalizedId || normalizedId === "undefined" || normalizedId === "null") {
     return null;
   }
 
@@ -23,7 +20,7 @@ export function DesignCard({ design, index = 0 }: DesignCardProps) {
 
   return (
     <motion.article initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: Math.min(index * 0.045, 0.36) }} className="group">
-      <Link to={`/designs/${design.id}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f07167] focus-visible:ring-offset-4 dark:focus-visible:ring-offset-[#111318]">
+      <Link to={`/designs/${designId}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f07167] focus-visible:ring-offset-4 dark:focus-visible:ring-offset-[#111318]">
         <div className="overflow-hidden rounded-[1.35rem] border border-black/5 bg-white shadow-sm transition-all duration-300 group-hover:-translate-y-1.5 group-hover:shadow-xl group-focus-visible:-translate-y-1.5 group-focus-visible:shadow-xl dark:border-white/10 dark:bg-[#191b21]">
           <div className="relative aspect-[4/4.5] overflow-hidden bg-[#e9e5dc] dark:bg-white/10">
             <img src={design.image_url} alt={design.name} loading={index < 4 ? "eager" : "lazy"} decoding="async" className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.045]" onError={(event) => { event.currentTarget.src = "/logo.png"; }} />
