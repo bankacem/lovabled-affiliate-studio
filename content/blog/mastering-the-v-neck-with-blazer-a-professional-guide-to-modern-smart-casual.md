@@ -185,3 +185,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-christmas-vacation-shirts-trends-styling-and-group-planning">Christmas Vacation Shirts: Trends, Styling, and Group Planning</a></li></ul>

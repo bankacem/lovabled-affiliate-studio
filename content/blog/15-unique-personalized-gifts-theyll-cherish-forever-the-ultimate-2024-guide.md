@@ -177,3 +177,6 @@ read_time: "9 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-fathers-day-t-shirts-trends-personalization-and-gift-ideas">Father’s Day T-Shirts: Trends, Personalization, and Gift Ideas</a></li></ul>

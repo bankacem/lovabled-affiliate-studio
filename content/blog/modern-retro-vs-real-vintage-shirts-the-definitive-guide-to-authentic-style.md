@@ -177,3 +177,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-definitive-guide-to-identifying-vintage-90s-t-shirt-tags-spotting-the-grails">How to Identify Vintage T-Shirts by Their Tags (2026)</a></li></ul>

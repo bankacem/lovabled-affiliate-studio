@@ -158,3 +158,6 @@ read_time: "8 min read"
     <p>Browse the full collection on our <a href="/designs">designs page</a>.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-fade-why-worn-out-vintage-band-t-shirts-are-the-ultimate-style-flex">Worn-Out Vintage Band T-Shirts: Why They're Worth It & Where to Find Them</a></li></ul>

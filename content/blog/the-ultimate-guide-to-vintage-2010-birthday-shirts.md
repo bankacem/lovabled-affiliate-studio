@@ -71,3 +71,6 @@ read_time: "6 min read"
 <p>[1] <a href="https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule">Federal Trade Commission, “Clothes Captioning: Complying with the Care Labeling Rule”</a>.</p>
 
 [1]: https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule "Federal Trade Commission, Clothes Captioning: Complying with the Care Labeling Rule"
+
+<h3>Related Reading</h3>
+<ul></ul>

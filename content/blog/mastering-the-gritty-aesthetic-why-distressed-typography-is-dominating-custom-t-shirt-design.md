@@ -151,3 +151,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-resurgence-of-the-old-school-tattoo-flash-art-shirt-why-heritage-design-is-dominating-modern-str">Tattoo Flash Art T-Shirts 2026: Old School Style Designs & Where to Buy</a></li></ul>

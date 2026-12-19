@@ -198,3 +198,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-border-collie-shirts-why-every-herding-enthusiast-needs-one">Border Collie Shirts: Why Every Herding Enthusiast Needs One</a></li></ul>

@@ -224,3 +224,6 @@ read_time: "8 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/wholesale-printing-how-to-cut-your-marketing-costs-by-50">Wholesale Printing: A Practical Guide to Lowering Marketing Costs</a></li></ul>

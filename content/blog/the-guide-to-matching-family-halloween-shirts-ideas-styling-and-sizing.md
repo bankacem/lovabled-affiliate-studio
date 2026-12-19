@@ -120,3 +120,6 @@ read_time: "9 min read"
     <p>Yes. Wash inside out in cold water and tumble dry low to protect the print. The whole set should be washed the same way so the shirts age evenly and still match next year.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

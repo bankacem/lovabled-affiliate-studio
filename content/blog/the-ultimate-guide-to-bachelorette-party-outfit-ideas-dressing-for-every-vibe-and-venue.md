@@ -90,3 +90,6 @@ read_time: "9 min read"
 <h3>Should the maid of honor dress differently from the rest of the group?</h3>
 <p>She doesn't have to, but a subtle distinction is a nice touch — a slightly different shade within the palette, or a more embellished version of the group's look. It photographs well and honors her role.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

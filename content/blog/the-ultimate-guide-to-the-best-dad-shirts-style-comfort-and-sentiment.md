@@ -186,3 +186,6 @@ read_time: "8 min read"
     <li><a href="/blog/the-ultimate-guide-to-finding-the-funniest-graphic-tees-online-a-2024-master-class" class="internal-link">Funny Graphic Tees: Where to Find the Best Ones (2026)</a></li>
   </ul>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

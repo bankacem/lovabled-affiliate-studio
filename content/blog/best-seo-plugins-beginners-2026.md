@@ -108,3 +108,6 @@ Choose one plugin, complete the checklist, and revisit the configuration after m
 
 [1]: https://developers.google.com/search/docs/fundamentals/seo-starter-guide "Google Search Central SEO Starter Guide"
 [2]: https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview "Google Search Central: Learn about sitemaps"
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/chatgpt-for-etsy-sellers-the-ultimate-guide-to-scaling-your">ChatGPT for Etsy Sellers (2026): SEO, Listings & Prompts</a></li></ul>

@@ -180,3 +180,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-power-of-one-why-minimalist-one-word-quote-t-shirts-are-dominating-modern-fashion">The Power of One: Why Minimalist One-Word Quote T-Shirts Are Dominating Modern Fashion</a></li></ul>

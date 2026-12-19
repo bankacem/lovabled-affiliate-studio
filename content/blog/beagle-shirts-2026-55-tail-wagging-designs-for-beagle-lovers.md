@@ -193,3 +193,6 @@ The best beagle shirts balance **recognizable personality with wearable design**
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/beyond-the-basic-tee-the-art-and-strategy-of-the-graphic-v-neck-t-shirt">Graphic V-Neck T-Shirts: Style, Fit, and Design Guide</a></li></ul>

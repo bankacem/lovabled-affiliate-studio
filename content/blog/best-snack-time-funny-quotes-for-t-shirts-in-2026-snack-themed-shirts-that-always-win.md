@@ -229,3 +229,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/silly-teachers-build-character-funny-goose-teacher-sel-aesthetic-shirt-the-ultimate-guide-to-spreadi">Silly Teachers Build Character - Funny Goose Teacher SEL Aesthetic Shirt: Spreading Positivity in the Classroom</a></li></ul>

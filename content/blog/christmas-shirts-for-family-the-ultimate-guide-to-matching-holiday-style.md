@@ -38,3 +38,6 @@ read_time: "9 min read"
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/american-flag-shirts-the-ultimate-guide-to-style-symbolism-and-etiquette">American Flag Shirts: Respectful Styles, Fabrics, and Care</a></li></ul>

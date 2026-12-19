@@ -113,3 +113,6 @@ read_time: "7 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/gildan-18500-vs-ind4000-hoodie-2026">Gildan 18500 vs Independent Trading IND4000 Hoodie (2026)</a></li></ul>

@@ -148,3 +148,6 @@ read_time: "8 min read"
 <h3>How many graphic tees should I own?</h3>
 <p>Enough to cover your formulas without repeats getting boring — for most people that's five to eight, spanning minimal graphics, one or two bold ones, and a mix of fits. Quality over quantity: a well-fitting blank with a good print beats three boxy ones.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

@@ -47,3 +47,6 @@ read_time: "8 min read"
   ]
 }
 </script>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-dachshund-shirts-why-your-weiner-dog-needs-a-wardrobe">Dachshund Shirts: Why Your Weiner Dog Needs a Wardrobe</a></li></ul>

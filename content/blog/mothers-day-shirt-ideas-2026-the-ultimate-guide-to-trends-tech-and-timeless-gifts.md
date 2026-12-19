@@ -187,3 +187,6 @@ read_time: "8 min read"
 
 <p>Looking for the full gift picture? See our <a href="/blog/the-guide-to-mothers-day-gifts-thoughtful-ideas-for-every-type-of-mom" class="internal-link">Mother's Day gifts guide</a>, our <a href="/blog/the-guide-to-mom-life-shirts-style-comfort-and-expressing-your-motherhood-journey" class="internal-link">mom life shirts guide</a>, or browse everyday designs on our <a href="/designs" class="internal-link">designs page</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

@@ -176,3 +176,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-patriotic-shirts-style-symbolism-and-quality">Patriotic Shirts: Style, Symbolism, and Quality</a></li></ul>

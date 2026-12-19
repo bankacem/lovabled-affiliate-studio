@@ -217,3 +217,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-sweet-16-shirts-customizing-the-milestone">Sweet 16 Shirts: Customizing the Milestone</a></li></ul>

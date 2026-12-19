@@ -102,3 +102,6 @@ read_time: "8 min read"
     <p>At least three weeks before March 17th for custom group shirts. Off-the-rack designs can be bought later, but popular sizes sell out in early March.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-independence-day-tees-style-history-and-shopping-tips">Independence Day Tees: Style, History, and Shopping Tips</a></li></ul>

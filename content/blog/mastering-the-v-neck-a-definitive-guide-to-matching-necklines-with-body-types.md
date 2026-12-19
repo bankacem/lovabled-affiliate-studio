@@ -179,3 +179,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-christmas-sweatshirts-and-hoodies-styles-styling-and-buying-tips">Christmas Sweatshirts & Hoodies: Styles, Styling & Buying Tips — The 2026 Guide</a></li></ul>

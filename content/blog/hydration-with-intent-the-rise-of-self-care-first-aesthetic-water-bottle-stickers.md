@@ -194,3 +194,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-psychology-of-stationery-why-daily-affirmations-stickers-for-planners-actually-work">Daily Affirmation Stickers for Planners: Do They Work? 2026 Guide</a></li></ul>

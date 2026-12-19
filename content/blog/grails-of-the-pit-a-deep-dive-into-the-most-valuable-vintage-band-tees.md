@@ -222,3 +222,6 @@ read_time: "5 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/beyond-the-sombrero-the-ultimate-guide-to-cinco-de-mayo-shirts-that-dont-suck">Cinco de Mayo Shirts: Style Ideas and Shopping Tips</a></li></ul>

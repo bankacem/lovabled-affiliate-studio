@@ -209,3 +209,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-christmas-vacation-shirts-how-to-slay-the-holiday-style-game">Christmas Vacation Shirts: Family Trip Styles & Group Planning</a></li></ul>

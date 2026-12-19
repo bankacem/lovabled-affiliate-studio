@@ -181,3 +181,6 @@ read_time: "9 min read"
     <p>No — milestone adult birthdays (21st, 30th, 40th, 50th) and group "squad" shirts for birthday trips are where the category is most active. The design language just shifts from cute to funny or retro.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

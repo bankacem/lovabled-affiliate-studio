@@ -88,3 +88,6 @@ read_time: "5 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/thoughtful-family-small-business-gift-shirts-2026">Thoughtful Family & Small Business Gift Shirts (2026)</a></li></ul>

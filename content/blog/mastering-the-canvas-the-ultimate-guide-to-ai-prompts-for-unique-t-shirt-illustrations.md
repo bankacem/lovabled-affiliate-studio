@@ -173,3 +173,6 @@ read_time: "11 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-deep-v-mastering-v-neck-t-shirt-designs-for-graphic-printing">Deep V-Neck T-Shirt Designs for Graphic Printing: Full Guide</a></li></ul>

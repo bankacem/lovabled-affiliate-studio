@@ -198,3 +198,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-vintage-2007-birthday-shirts">Vintage 2007 Birthday Shirts</a></li></ul>

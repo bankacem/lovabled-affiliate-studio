@@ -147,3 +147,6 @@ read_time: "9 min read"
 <p>Buying on excitement without authenticating. Slow down, check the stitch, the tag, and the copyright date together, and compare against completed sales before paying a premium.</p>
 </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

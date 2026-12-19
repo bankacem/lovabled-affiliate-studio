@@ -180,3 +180,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-french-bulldog-shirts-finding-the-perfect-fit-for-your-bat-eared-bestie">French Bulldog Shirts: Finding the Perfect Fit for Your Bat-Eared Bestie</a></li></ul>

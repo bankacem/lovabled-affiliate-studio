@@ -134,3 +134,6 @@ read_time: "7 min read"
 
   <p>Related reading: <a href="/blog/the-psychology-of-irony-why-funny-gym-shirts-are-the-ultimate-motivation-hack">funny gym shirts</a>, <a href="/blog/the-art-of-the-eye-roll-why-sarcastic-t-shirt-sayings-are-dominating-modern-streetwear">sarcastic t-shirt sayings</a>, and the <a href="/designs">design collection</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-elevated-basic-how-to-dress-up-a-grey-t-shirt-for-a-night-out">How to Dress Up a Grey T-Shirt for a Night Out: Outfit Ideas 2026</a></li></ul>

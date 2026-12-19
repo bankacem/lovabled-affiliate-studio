@@ -162,3 +162,6 @@ Stand across the room and ask three questions: Does the collection have one clea
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/7-pro-secrets-to-styling-throw-pillows-like-an-interior-designer">Throw Pillow Styling: 7 Designer Tips for a Polished Sofa & Bed</a></li></ul>

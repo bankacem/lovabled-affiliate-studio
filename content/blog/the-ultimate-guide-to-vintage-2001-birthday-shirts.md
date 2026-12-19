@@ -66,3 +66,6 @@ read_time: "6 min read"
 
 <h2>References</h2>
 [1]: https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule "Clothes Captioning: Complying with the Care Labeling Rule"
+
+<h3>Related Reading</h3>
+<ul></ul>

@@ -202,3 +202,6 @@ read_time: "9 min read"
 
   <p>Love the protective-mom energy specifically? Read our <a href="/blog/the-guide-to-mama-bear-shirts-why-this-trend-is-the-heart-of-modern-motherhood">Mama Bear shirts guide</a> for the trend's design variations and styling.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

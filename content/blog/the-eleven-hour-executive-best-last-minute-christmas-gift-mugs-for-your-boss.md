@@ -104,3 +104,6 @@ read_time: "8 min read"
 
 <p>For broader holiday gifting, see our <a href="/blog/the-ultimate-2024-christmas-gift-guide-50-ideas-for-everyone-on-your-list" class="auto-link internal-link">Christmas gift guide: 50 ideas for everyone</a> and our <a href="/blog/rock-around-the-christmas-tree-your-ultimate-guide-to-epic-christmas-t-shirt-designs" class="auto-link internal-link">Christmas t-shirt designs guide</a>, or browse <a href="/designs" class="auto-link internal-link">the design catalogue</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

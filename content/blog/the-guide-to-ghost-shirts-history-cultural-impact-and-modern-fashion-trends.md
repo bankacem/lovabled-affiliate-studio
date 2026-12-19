@@ -123,3 +123,6 @@ read_time: "8 min read"
     <p>Most come from independent artists selling through print-on-demand marketplaces, which is why you'll find thousands of variations — from kawaii to vintage — rather than a handful of mass-market prints.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-v-neck-renaissance-a-definitive-guide-to-mens-most-versatile-essential">The V-Neck Renaissance: Men's Most Versatile Essential</a></li></ul>

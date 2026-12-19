@@ -197,3 +197,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/couch-potato-shirts-2026-50-lazy-chic-designs-for-comfort-lovers">Couch Potato Shirts 2026: Lazy-Chic Designs for Comfort Lovers</a></li></ul>

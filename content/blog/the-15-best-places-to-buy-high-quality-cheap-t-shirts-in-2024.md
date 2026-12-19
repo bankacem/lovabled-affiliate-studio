@@ -145,3 +145,6 @@ read_time: "10 min read"
 <h2>References</h2>
 [1]: https://www.bellacanvas.com/product/3001 "BELLA+CANVAS 3001 product details"
 [2]: https://consumer.ftc.gov/articles/understanding-care-labels "Federal Trade Commission: Understanding Care Labels"
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-matching-christmas-shirts-traditions-trends-and-styling-tips">Matching Christmas Shirts: Traditions, Trends, and Styling Tips</a></li></ul>

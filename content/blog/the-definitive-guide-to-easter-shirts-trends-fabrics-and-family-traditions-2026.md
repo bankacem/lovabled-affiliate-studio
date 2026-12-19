@@ -126,3 +126,6 @@ read_time: "9 min read"
     <p>Yes, with a shift: coordinated-but-not-identical — the same color palette with different illustrations per person — has replaced the exact-same-print look.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-funny-german-shepherd-dad-t-shirts-why-every-gsd-owner-needs-a-land-shark-ward">Funny German Shepherd Dad Shirt Ideas for Dog Lovers</a></li></ul>

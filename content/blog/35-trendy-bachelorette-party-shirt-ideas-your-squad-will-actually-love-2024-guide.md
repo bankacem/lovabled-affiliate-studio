@@ -38,3 +38,6 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-groom-shirts-how-to-choose-the-perfect-style-fit">Groom Shirts: How to Choose the Perfect Style & Fit</a></li></ul>

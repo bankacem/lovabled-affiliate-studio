@@ -225,3 +225,6 @@ read_time: "6 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-fold-master-space-saving-t-shirt-techniques-for-a-clutter-free-closet">How to Fold T-Shirts to Save Space: Best Methods for Your Closet</a></li></ul>
