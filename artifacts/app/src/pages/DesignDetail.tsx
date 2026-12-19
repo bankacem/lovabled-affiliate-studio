@@ -13,7 +13,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 
 const DesignDetail = () => {
   const { id } = useParams();
-  const { data: design, isLoading } = useDesign(id || "");
+  const { data: design, isLoading, isError, refetch } = useDesign(id || "");
   const { data: allDesigns = [] } = useDesigns();
   const { language, t } = useLanguage();
 
@@ -27,7 +27,7 @@ const DesignDetail = () => {
     .slice(0, 4);
 
   const isLowQuality = useMemo(() => {
-    if (!design) return false;
+    if (!design || design.id.startsWith("rb-")) return false;
     const score = calculateQualityScore(design, "design");
     return score < 60;
   }, [design]);
@@ -50,6 +50,32 @@ const DesignDetail = () => {
       <Layout>
         <div className="container mx-auto px-4 py-20 flex items-center justify-center">
           <Loader2 className="h-8 w-8 animate-spin text-primary" />
+        </div>
+      </Layout>
+    );
+  }
+
+  if (isError && !design) {
+    return (
+      <Layout>
+        <div className="container mx-auto px-4 py-20 text-center md:px-6">
+          <h1 className="font-display text-2xl font-bold text-foreground">
+            Temporarily unable to load this design
+          </h1>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Please try again in a moment.
+          </p>
+          <div className="mt-6 flex items-center justify-center gap-3">
+            <Button type="button" onClick={() => refetch()}>
+              Retry
+            </Button>
+            <Button asChild variant="outline">
+              <Link to={langPrefix("/designs")}>
+                <ArrowLeft className="h-4 w-4 mr-2" />
+                {t("designs.backToDesigns")}
+              </Link>
+            </Button>
+          </div>
         </div>
       </Layout>
     );

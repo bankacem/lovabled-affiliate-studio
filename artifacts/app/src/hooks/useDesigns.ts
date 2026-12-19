@@ -58,11 +58,19 @@ export function useDesigns(category?: string) {
   };
 }
 
+export function isValidDesignId(id?: string): boolean {
+  if (!id) return false;
+  const normalized = id.trim().toLowerCase();
+  return normalized.length > 0 && normalized !== "undefined" && normalized !== "null";
+}
+
 export function useDesign(id: string) {
+  const valid = isValidDesignId(id);
   return useQuery({
-    queryKey: ["design", id],
-    enabled: !!id,
+    queryKey: ["design", valid ? id : "__invalid__"],
+    enabled: valid,
     queryFn: async () => {
+      if (!valid) return null;
       const localMatch = LOCAL_DESIGNS.find((d) => d.id === id);
       if (localMatch) return localMatch;
       return apiJson<Design | null>(`/designs/${encodeURIComponent(id)}`, null);
