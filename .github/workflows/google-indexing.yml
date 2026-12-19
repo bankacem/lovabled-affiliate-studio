@@ -1,139 +1,20 @@
-name: Google Indexing API (Eligible URLs Only)
+name: Google Indexing API (Disabled)
 
-# Google's Indexing API is officially restricted to JobPosting and BroadcastEvent pages.
-# Ordinary blog articles (/blog/*) are ineligible and must NOT be submitted via this API.
-# Standard blog discovery relies on sitemap.xml + lastmod.
+# Google's Indexing API is officially restricted to pages containing JobPosting
+# or BroadcastEvent structured data. AIPrintVerse currently has no JobPosting or
+# BroadcastEvent pages; standard discovery relies on sitemap.xml + lastmod.
+# This workflow is intentionally disabled from submitting any URLs until
+# genuinely eligible JobPosting/BroadcastEvent pages exist and are verified.
 on:
-  workflow_dispatch:
-    inputs:
-      eligible_urls:
-        description: "Comma-separated JobPosting/BroadcastEvent URLs on aiprintverse.com (ordinary /blog/* URLs are rejected)"
-        required: true
-        type: string
+  workflow_dispatch: {}
 
 jobs:
-  index:
+  disabled:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
-      - name: Submit Eligible URLs to Google Indexing API
-        env:
-          SA_JSON: ${{ secrets.GOOGLE_INDEXING_SA_JSON || secrets.GOOGLE_SERVICE_ACCOUNT_JSON || secrets.GOOGLE_INDEXING_KEY }}
-          ELIGIBLE_URLS: ${{ github.event.inputs.eligible_urls }}
+      - name: Indexing API submission disabled
         run: |
-          node - <<'EOF'
-          const crypto = require("crypto");
-
-          const rawUrls = (process.env.ELIGIBLE_URLS || "")
-            .split(/[\n,]+/)
-            .map((u) => u.trim())
-            .filter(Boolean);
-
-          if (!rawUrls.length) {
-            console.error("ERROR: No URLs provided.");
-            process.exit(1);
-          }
-
-          // Reject ordinary blog posts and non-aiprintverse URLs
-          const ineligible = rawUrls.filter((u) => {
-            try {
-              const parsed = new URL(u);
-              return parsed.hostname !== "aiprintverse.com" || parsed.pathname.startsWith("/blog/");
-            } catch {
-              return true;
-            }
-          });
-
-          if (ineligible.length > 0) {
-            console.error(`ERROR: Rejected ${ineligible.length} ineligible URL(s) (ordinary /blog/* posts and external hosts are not eligible for Google Indexing API):`);
-            for (const u of ineligible) console.error(`  - ${u}`);
-            process.exit(1);
-          }
-
-          const rawSa = process.env.SA_JSON;
-          if (!rawSa || !rawSa.trim()) {
-            console.error("ERROR: No Google Service Account secret found. Add your JSON key to GitHub Secrets as GOOGLE_INDEXING_SA_JSON.");
-            process.exit(1);
-          }
-
-          const sa = JSON.parse(rawSa);
-          const base64url = (input) =>
-            Buffer.from(typeof input === "string" ? input : JSON.stringify(input))
-              .toString("base64")
-              .replace(/=/g, "")
-              .replace(/\+/g, "-")
-              .replace(/\//g, "_");
-
-          async function getAccessToken() {
-            const now = Math.floor(Date.now() / 1000);
-            const header = base64url({ alg: "RS256", typ: "JWT" });
-            const claim = base64url({
-              iss: sa.client_email,
-              scope: "https://www.googleapis.com/auth/indexing",
-              aud: sa.token_uri || "https://oauth2.googleapis.com/token",
-              exp: now + 3600,
-              iat: now,
-            });
-            const sign = crypto.createSign("RSA-SHA256");
-            sign.update(`${header}.${claim}`);
-            const sig = sign.sign(sa.private_key, "base64").replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
-            const jwt = `${header}.${claim}.${sig}`;
-
-            const res = await fetch(sa.token_uri || "https://oauth2.googleapis.com/token", {
-              method: "POST",
-              headers: { "Content-Type": "application/x-www-form-urlencoded" },
-              body: `grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer&assertion=${jwt}`,
-            });
-            const data = await res.json();
-            if (!data.access_token) {
-              throw new Error(`OAuth token failed: ${JSON.stringify(data)}`);
-            }
-            return data.access_token;
-          }
-
-          (async () => {
-            const token = await getAccessToken();
-            let ok = 0;
-            let fail = 0;
-            let rateLimited = false;
-            let processed = 0;
-
-            for (const url of rawUrls) {
-              processed++;
-              const res = await fetch("https://indexing.googleapis.com/v3/urlNotifications:publish", {
-                method: "POST",
-                headers: {
-                  Authorization: `Bearer ${token}`,
-                  "Content-Type": "application/json",
-                },
-                body: JSON.stringify({ url, type: "URL_UPDATED" }),
-              });
-              const body = await res.text();
-              if (res.ok) {
-                ok++;
-                console.log(`OK [${res.status}]: ${url}`);
-              } else {
-                fail++;
-                console.error(`ERR [${res.status}]: ${url} -> ${body}`);
-                if (res.status === 429) {
-                  rateLimited = true;
-                  const unprocessed = rawUrls.length - processed;
-                  console.error(`HTTP 429 quota/rate limit reached. Halting immediately. Unprocessed URLs: ${unprocessed}`);
-                  break;
-                }
-              }
-            }
-
-            const unprocessed = rawUrls.length - processed;
-            console.log(`Summary: ok=${ok}, fail=${fail}, unprocessed=${unprocessed}, rateLimited=${rateLimited}`);
-            if (rateLimited || fail > 0) {
-              process.exit(1);
-            }
-          })().catch((e) => {
-            console.error(e);
-            process.exit(1);
-          });
-          EOF
+          echo "Google Indexing API submission is disabled."
+          echo "AIPrintVerse currently has no JobPosting or BroadcastEvent pages eligible for Google's Indexing API."
+          echo "Use sitemap.xml and accurate lastmod timestamps for standard blog, design, and tool page discovery."
+          exit 0
