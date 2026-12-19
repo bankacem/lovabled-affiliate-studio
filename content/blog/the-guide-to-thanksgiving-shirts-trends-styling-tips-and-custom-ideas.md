@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Thanksgiving Shirts: Trends, Styling Tips, and Custom Ideas"
+title: "Thanksgiving Shirts: Trends, Styling Tips, and Custom Ideas"
 slug: "the-guide-to-thanksgiving-shirts-trends-styling-tips-and-custom-ideas"
 description: "Thanksgiving is a time for gratitude, family, and, of course, an abundance of food. Over the last decade, the tradition of wearing specific."
 category: "T-Shirts"

@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Funny Christmas Shirts: Spreading Holiday Cheer with a Side of Humor"
+title: "Funny Christmas Shirts: Spreading Holiday Cheer with a Side of Humor"
 slug: "the-guide-to-funny-christmas-shirts-spreading-holiday-cheer-with-a-side-of-humor"
 description: "For decades, the \\\"Ugly Christmas Sweater\\\" ruled supreme. However, as holiday parties move into warmer climates and indoor central heating becomes."
 category: "T-Shirts"

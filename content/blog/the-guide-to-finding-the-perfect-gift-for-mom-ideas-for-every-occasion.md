@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Finding the Perfect Gift for Mom: Ideas for Every Occasion"
+title: "Finding the Perfect Gift for Mom: Ideas for Every Occasion"
 slug: "the-guide-to-finding-the-perfect-gift-for-mom-ideas-for-every-occasion"
 description: "Finding the perfect \\\"gift for mom\\\" isn't just about browsing the top results on a shopping site; it’s about understanding the woman behind the title."
 category: "Gifts"

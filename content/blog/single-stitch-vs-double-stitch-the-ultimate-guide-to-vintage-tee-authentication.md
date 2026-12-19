@@ -1,5 +1,5 @@
 ---
-title: "Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication"
+title: "Single Stitch vs Double Stitch: Vintage Tee Authentication"
 slug: "single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication"
 description: "Walking through a thrift store or browsing curated vintage shops on Grailed, you’ll often see sellers shouting \\\"SINGLE STITCH\\\" in all caps as if."
 category: "Vintage & Retro"

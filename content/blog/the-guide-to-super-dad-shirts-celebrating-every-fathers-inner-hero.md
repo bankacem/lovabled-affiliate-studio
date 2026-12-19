@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Super Dad Shirts: Celebrating Every Father’s Inner Hero"
+title: "Super Dad Shirts: Celebrating Every Father’s Inner Hero"
 slug: "the-guide-to-super-dad-shirts-celebrating-every-fathers-inner-hero"
 description: "In the modern era of parenting, the role of a father has evolved significantly. Dads are no longer just breadwinners; they are caregivers, coaches, chefs."
 category: "T-Shirts"

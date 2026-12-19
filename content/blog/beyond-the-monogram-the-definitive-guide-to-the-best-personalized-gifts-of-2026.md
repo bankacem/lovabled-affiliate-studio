@@ -1,5 +1,5 @@
 ---
-title: "Beyond the Monogram: The Definitive Guide to the Best Personalized Gifts of 2026"
+title: "Beyond the Monogram: the Best Personalized Gifts of 2026"
 slug: "beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026"
 description: "Walking through a luxury department store or browsing a high-end digital marketplace today feels fundamentally different than it did just a few years ago."
 category: "Gifts"

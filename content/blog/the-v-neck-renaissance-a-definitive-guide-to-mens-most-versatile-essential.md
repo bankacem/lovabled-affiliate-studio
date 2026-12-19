@@ -1,5 +1,5 @@
 ---
-title: "The V-Neck Renaissance: A Definitive Guide to Men's Most Versatile Essential"
+title: "The V-Neck Renaissance: Men's Most Versatile Essential"
 slug: "the-v-neck-renaissance-a-definitive-guide-to-mens-most-versatile-essential"
 description: "For decades, the v-neck was the invisible workhorse of the men's wardrobe. Its primary function was strictly utilitarian: a garment designed to be hidden."
 category: "T-Shirts"

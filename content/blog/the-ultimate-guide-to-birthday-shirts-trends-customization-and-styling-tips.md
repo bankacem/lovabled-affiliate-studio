@@ -1,5 +1,5 @@
 ---
-title: "Birthday Shirts: The Ultimate Guide to Trends, Customization & Styling"
+title: "Birthday Shirts: Trends, Customization & Styling"
 slug: "the-ultimate-guide-to-birthday-shirts-trends-customization-and-styling-tips"
 description: "Birthday shirts done right: trends, design ideas by age and theme, printing methods compared, group-order logistics and timelines — the complete planning guide."
 category: "Birthdays & Parties"
