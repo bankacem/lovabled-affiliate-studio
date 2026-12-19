@@ -16,11 +16,12 @@ export function Header() {
     { name: t("nav.home"), path: "/" },
     { name: t("nav.designs"), path: "/designs" },
     { name: t("nav.blog"), path: "/blog" },
+    { name: "Profit Calculator", path: "/tools/etsy-pod-profit-calculator" },
     { name: t("nav.about"), path: "/about" },
   ];
 
   const langPrefix = (path: string) => {
-    if (language === "en") return path;
+    if (language === "en" || path.startsWith("/tools/")) return path;
     return `/${language}${path === "/" ? "" : path}`;
   };
 
