@@ -1,6 +1,6 @@
 # PR #225 Full Audit & Verification Report (55/55 Canonical `p-*` Links)
 
-- **Content Loader Verification (`loadPosts()`):** `442 live articles` (`442 total Git articles`)
+- **Content Loader Verification (`loadPosts()`):** `442 live articles` (`447 total Git articles`)
 - **Empty `Related Reading` blocks removed:** 179 (remaining: **0**)
 - **`#internal-link-*` placeholders cleaned:** 15 (remaining: **0**, deleted paragraphs: **0**)
 - **Valid `p-*` canonical links accounted for:** **55 / 55** (**55 / 55 verified live via `loadPosts()` and present in source Markdown**)
