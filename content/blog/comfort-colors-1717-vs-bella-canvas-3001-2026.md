@@ -109,7 +109,7 @@ read_time: "7 min read"
   <section id="official-sources">
     <h2>Deep-Dive Blank Reviews &amp; Related Guides</h2>
     <ul>
-      <li>Read our individual deep dives: <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717 Full Review</a>, <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001 Full Review</a>, and <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-Shirt Size Chart Comparison</a>.</li>
+      <li>Read our individual deep dives: Comfort Colors 1717 Full Review, Bella+Canvas 3001 Full Review, and T-Shirt Size Chart Comparison.</li>
     </ul>
   </section>
 </article>

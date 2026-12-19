@@ -201,7 +201,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Personalized Gift Guides</h2>
     <ul>
-      <li>Explore <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting">Custom Photo Shirts</a>, <a href="/blog/unlock-your-creativity-the-ultimate-guide-to-custom-hoodie-design-maker">Custom Hoodies</a>, and <a href="/blog/embroidery-vs-screen-printing-which-custom-apparel-method-actually-wins">Embroidery vs Screen Printing</a>.</li>
+      <li>Explore <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting">Custom Photo Shirts</a>, Custom Hoodies, and Embroidery vs Screen Printing.</li>
     </ul>
   </section>
 </article>

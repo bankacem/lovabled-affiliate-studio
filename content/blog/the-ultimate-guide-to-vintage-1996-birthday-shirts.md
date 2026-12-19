@@ -28,7 +28,7 @@ read_time: "5 min read"
   <li>Phone Cases</li>
 </ul>
 
-<p>Shop now and <a href="/blog/p-the-ultimate-guide-to-just-married-shirts-how-to-celebrate-your-new-status-in-style" class="auto-link internal-link" title="The Ultimate Guide to Just Married Shirts: How to Celebrate Your New Status in Style">celebrate your</a> vintage year!</p>
+<p>Shop now and celebrate your vintage year!</p>
 
 
 ---

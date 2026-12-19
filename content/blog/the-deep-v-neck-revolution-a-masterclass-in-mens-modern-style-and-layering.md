@@ -51,7 +51,7 @@ read_time: "5 min read"
     <p>When we talk about a "deep V," we aren't just talking about a standard cut. We’re discussing a drop that typically sits 2 to 4 inches lower than your average V-neck. This depth is critical because it allows the shirt to remain hidden under a button-down shirt even when the top two buttons are undone. Here's what you need to look for:</p>
 
     <h3>1. The Fabric Composition</h3>
-    <p>In my experience, 100% cotton is rarely the best choice for a deep V. Why? Cotton tends to lose its shape after a few washes, leading to "bacon neck"—that unsightly wavy collar that looks sloppy. Instead, look for blends. <strong>Pima Cotton with 5% Elastane</strong> (Spandex) provides the necessary "snap-back" to keep the neckline crisp. Alternatively, <strong>Micro-Modal</strong> is the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for luxury undershirts. It’s 50% more absorbent than cotton and has a silk-like drape that feels incredible against the skin.</p>
+    <p>In my experience, 100% cotton is rarely the best choice for a deep V. Why? Cotton tends to lose its shape after a few washes, leading to "bacon neck"—that unsightly wavy collar that looks sloppy. Instead, look for blends. <strong>Pima Cotton with 5% Elastane</strong> (Spandex) provides the necessary "snap-back" to keep the neckline crisp. Alternatively, <strong>Micro-Modal</strong> is the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for luxury undershirts. It’s 50% more absorbent than cotton and has a silk-like drape that feels incredible against the skin.</p>
 
     <h3>2. The Neckline Ribbing</h3>
     <p>A high-quality deep V will have a very thin, lay-flat binding. If the ribbing is too thick, it will create a visible "ring" under your dress shirt. You want a seamless or bonded edge if you're using it as a base layer. For a standalone look, a slightly structured ribbing can help frame the chest and shoulders more effectively.</p>
@@ -63,15 +63,15 @@ read_time: "5 min read"
 
     <p>The deep V-neck solves this by moving the neckline below the collar line of your outer shirt. It creates a clean, vertical line that elongates the neck. What's interesting is that many men now opt for "nude" or heather grey colors instead of white. This is a pro-tip: white undershirts actually create a high-contrast line against your skin that is visible through white dress shirts. A grey or tan deep V-neck disappears entirely.</p>
 
-    <p><a href="#internal-link-layering-guide">Read our comprehensive guide on invisible layering here.</a></p>
+    <p>Read our comprehensive guide on invisible layering here.</p>
   </section>
 
   <section id="styling">
-    <h2>How to Style the Deep V <a href="/blog/p-the-v-neck-dilemma-how-men-with-large-chests-can-master-the-cut-without-looking-sloppy" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">Without Looking</a> Like a Caricature</h2>
+    <h2>How to Style the Deep V <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">Without Looking</a> Like a Caricature</h2>
     <p>If you're wearing the deep V-neck as a standalone piece, there's a fine line between "effortlessly cool" and "trying too hard." Here’s the thing: proportions are everything. If the shirt is deep, the rest of your outfit should be grounded and classic.</p>
 
     <ul>
-      <li><strong>The Casual Edge:</strong> Pair a charcoal deep <a href="/blog/p-mastering-the-v-neck-with-blazer-a-professional-guide-to-modern-smart-casual" class="auto-link internal-link" title="Mastering the V-Neck with Blazer: A Professional Guide to Modern Smart-Casual">V-neck with</a> slim-fit dark indigo denim and Chelsea boots. The depth of the shirt adds a bit of rock-and-roll flair without being over the top.</li>
+      <li><strong>The Casual Edge:</strong> Pair a charcoal deep <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="Mastering the V-Neck with Blazer: A Professional Guide to Modern Smart-Casual">V-neck with</a> slim-fit dark indigo denim and Chelsea boots. The depth of the shirt adds a bit of rock-and-roll flair without being over the top.</li>
       <li><strong>The Summer Sophisticate:</strong> A white deep V-neck tucked into tailored linen trousers with loafers. This is a classic Mediterranean look that works perfectly for outdoor dinners.</li>
       <li><strong>The Layered Look:</strong> Wear a deep V under an unbuttoned flannel shirt or a lightweight bomber jacket. It provides more visual interest than a standard tee.</li>
     </ul>

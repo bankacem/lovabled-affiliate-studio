@@ -38,7 +38,7 @@ read_time: "5 min read"
     <ul>
       <li>Fabric technology has pivoted toward "Circular Textiles"—<a href="/blog/the-new-era-of-wearable-art-why-custom-minimalist-line-art-shirts-designed-by-ai-are-taking-over" class="auto-link internal-link" title="The New Era of Wearable Art: Why Custom Minimalist Line Art Shirts Designed by AI are Taking Over">shirts designed</a> to be recycled indefinitely.</li>
       <li>The "Boxy-Crop" and "Heavyweight Relaxed" fits continue to dominate the 2026 silhouette.</li>
-      <li>Supima cotton remains the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for softness, but Tencel blends are winning on breathability.</li>
+      <li>Supima cotton remains the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for softness, but Tencel blends are winning on breathability.</li>
       <li>Longevity is the new luxury; consumers are prioritizing GSM (grams per square meter) over brand logos.</li>
     </ul>
   </div>
@@ -56,7 +56,7 @@ read_time: "5 min read"
     <h2>Luxury Staples: When Quality Justifies the Price</h2>
     <p>When we talk about luxury in 2026, we aren't talking about loud logos. We're talking about <strong>Sunspel</strong> and <strong>James Perse</strong>. These brands have mastered the art of the "California Drape" and the "British Classic."</p>
 
-    <p>Sunspel, for instance, uses long-staple California Supima cotton, which accounts for less than 1% of cotton grown worldwide. The result is a shirt that feels cool to the touch and has a slight natural sheen. It’s the kind of shirt you <a href="/blog/the-art-of-invisibility-what-to-wear-under-a-sheer-white-v-neck-top" class="auto-link internal-link" title="The Art of Invisibility: What to Wear Under a Sheer White V-Neck Top">wear under</a> a deconstructed blazer for a board meeting. Is it expensive? Yes. But when you factor in the "cost per wear," a shirt that lasts five years is infinitely cheaper than five <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">shirts that</a> last one year each.</p>
+    <p>Sunspel, for instance, uses long-staple California Supima cotton, which accounts for less than 1% of cotton grown worldwide. The result is a shirt that feels cool to the touch and has a slight natural sheen. It’s the kind of shirt you <a href="/blog/the-art-of-invisibility-what-to-wear-under-a-sheer-white-v-neck-top" class="auto-link internal-link" title="The Art of Invisibility: What to Wear Under a Sheer White V-Neck Top">wear under</a> a deconstructed blazer for a board meeting. Is it expensive? Yes. But when you factor in the "cost per wear," a shirt that lasts five years is infinitely cheaper than five shirts that last one year each.</p>
 
     <p>Check out our guide to luxury minimalist wardrobes here.</p>
   </section>

@@ -62,7 +62,7 @@ read_time: "5 min read"
     <h2>Material Matters: Choosing the Right Fabric</h2>
     <p>Here’s the thing: a beautiful design on a scratchy, heavy-weight gilded tee is a recipe for a shirt that stays in the back of the closet. When shopping for Mother’s Day, you must look at the "GSM" (Grams per Square Meter) and the fiber content. For a premium feel, you want something in the 140-160 GSM range.</p>
 
-    <p><strong>Ring-spun cotton</strong> is the <a href="/blog/p-the-plastic-free-revolution-why-sustainability-awareness-tote-bags-are-the-new-corporate-gold-standa" class="auto-link internal-link" title="The Plastic-Free Revolution: Why Sustainability Awareness Tote Bags are the New Corporate Gold Standard">gold standard</a> here. Unlike regular cotton, ring-spun fibers are continuously thinned and twisted, resulting in a significantly softer feel. If the shirt description mentions "30 singles," that’s a good sign—it refers to the fineness of the thread. The higher the number, the softer the shirt. Most high-end boutique shirts are 30 or even 40 singles.</p>
+    <p><strong>Ring-spun cotton</strong> is the gold standard here. Unlike regular cotton, ring-spun fibers are continuously thinned and twisted, resulting in a significantly softer feel. If the shirt description mentions "30 singles," that’s a good sign—it refers to the fineness of the thread. The higher the number, the softer the shirt. Most high-end boutique shirts are 30 or even 40 singles.</p>
   </section>
 
   <section id="comparison" class="comparison-section">
@@ -138,7 +138,7 @@ read_time: "5 min read"
     <p>To ensure this gift lasts long enough to become a "pajama shirt" ten years from now, proper care is non-negotiable. Most floral initial shirts use water-based inks which are eco-friendly but sensitive to high heat. </p>
 
     <ol>
-      <li><strong>Turn it inside out:</strong> This protects the floral <a href="/blog/p-the-ultimate-guide-to-removing-print-from-t-shirts-a-professionals-playbook" class="auto-link internal-link" title="The Ultimate Guide to Removing Print from T-Shirts: A Professional’s Playbook">print from</a> the abrasive surface of other clothes in the wash.</li>
+      <li><strong>Turn it inside out:</strong> This protects the floral <a href="/blog/the-ultimate-guide-to-removing-print-from-t-shirts-a-professionals-playbook" class="auto-link internal-link" title="The Ultimate Guide to Removing Print from T-Shirts: A Professional’s Playbook">print from</a> the abrasive surface of other clothes in the wash.</li>
       <li><strong>Cold water only:</strong> Heat is the enemy of print adhesion. Cold water prevents the fibers from expanding and "stretching" the ink.</li>
       <li><strong>Air dry if possible:</strong> If you must use a dryer, use the lowest heat setting. High heat can cause "fibrillation," where tiny cotton fibers poke through the ink, making the design look faded.</li>
     </ol>

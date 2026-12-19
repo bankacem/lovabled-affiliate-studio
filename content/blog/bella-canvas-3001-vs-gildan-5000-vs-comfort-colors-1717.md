@@ -83,7 +83,7 @@ read_time: "11 min read"
   </ul>
 
   <h2>3. Real Sizing &amp; Fit: Men vs. Women</h2>
-  <p>Unisex sizing trips up buyers constantly. Include clear fit guidance in your product description (and link shoppers to our <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">complete T-shirt size chart guide</a>):</p>
+  <p>Unisex sizing trips up buyers constantly. Include clear fit guidance in your product description (and link shoppers to our complete T-shirt size chart guide):</p>
   <ul>
     <li><strong>Bella+Canvas 3001:</strong> Retail unisex fit — slightly slimmer through the torso and sleeves. Men order true to size; women order true to size for a relaxed fit or size down one for a fitted look.</li>
     <li><strong>Gildan 5000:</strong> Classic boxy cut with wider sleeves and a stiffer shoulder line. Best for buyers who prefer traditional promo-tee proportions.</li>

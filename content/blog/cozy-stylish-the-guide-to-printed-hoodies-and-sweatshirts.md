@@ -31,7 +31,7 @@ read_time: "4 min read"
 <h2>Match the print to the garment</h2>
 <p>Large front graphics suit a relaxed hoodie, while a small chest mark or sleeve detail can make a crewneck feel more understated. High-contrast artwork is easier to read in photos and on dark fabric. If the design uses thin lines, preview it at the final print size; details that look clear on a monitor may disappear on textured fleece.</p>
 <p>Keep important lettering away from the kangaroo-pocket opening, zipper, hood seam, shoulder seam, and cuff. A left-chest mark is usually best for a simple logo or short phrase. A center-chest print creates more visual impact, and a full-back print gives an illustration the most room. On a hood, place only a secondary mark because the fabric moves and can obscure the design.</p>
-<p>For a step-by-step artwork workflow, see <a href="/blog/the-ultimate-guide-to-designing-your-own-custom-hoodies">the guide to designing your own custom hoodies</a>. If you are building the artwork in Canva, the <a href="/blog/p-canva-t-shirt-design-tutorial-a-step-by-step-guide-to-creating-stunning-designs">Canva design tutorial</a> covers transparent exports and print-ready setup that also applies to sweatshirt graphics.</p>
+<p>For a step-by-step artwork workflow, see <a href="/blog/the-ultimate-guide-to-designing-your-own-custom-hoodies">the guide to designing your own custom hoodies</a>. If you are building the artwork in Canva, the Canva design tutorial covers transparent exports and print-ready setup that also applies to sweatshirt graphics.</p>
 
 <h2>Popular style directions</h2>
 <ul>
@@ -52,7 +52,7 @@ read_time: "4 min read"
 | DTF | Full-color artwork on many garment colors and blends | Confirm the print feel, coverage, and wash-care instructions |
 | Embroidery | Simple logos, monograms, and small chest or sleeve marks | Fine text and gradients may lose clarity; stitches add weight and texture |
 
-<p>Current production guidance makes the same core point: there is no universally best method. Choose based on artwork detail, garment composition, order size, placement, and the finish you want to feel and see. For a closer side-by-side, read <a href="/blog/p-embroidery-vs-screen-printing-which-custom-apparel-method-actually-wins">the embroidery versus screen-printing comparison</a> and review the supplier’s proof before production.</p>
+<p>Current production guidance makes the same core point: there is no universally best method. Choose based on artwork detail, garment composition, order size, placement, and the finish you want to feel and see. For a closer side-by-side, read the embroidery versus screen-printing comparison and review the supplier’s proof before production.</p>
 
 <h2>Order a better first sample</h2>
 <p>A digital mockup is useful for checking composition, but it cannot show the actual hand feel, fleece texture, color shift, or how a print sits across a seam. Request a production proof and, when the order is substantial, buy one sample in the intended size and color. Check the artwork at arm’s length, inspect the pocket and hood relationship, and wash the sample according to the care label before approving a larger run.</p>
@@ -76,7 +76,7 @@ read_time: "4 min read"
 <h2>Related guides</h2>
 <p>Continue with these related AIPrintVerse guides:</p>
 <ul>
-<li><a href="/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide" class="internal-link">Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</a></li>
+<li>Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</li>
 </ul>
 
 <h2>References</h2>

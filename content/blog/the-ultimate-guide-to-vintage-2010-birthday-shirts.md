@@ -33,7 +33,7 @@ read_time: "6 min read"
 <p>When the design references music, gaming, sports, books, or another interest, use an original symbol or phrase rather than an unlicensed character or brand mark. A personal detail usually makes the shirt feel more special than a copied trend.</p>
 <h2>Choose the garment before finalizing the art</h2>
 <p>A breathable cotton tee is practical for an active party or warm venue. A crewneck or hoodie offers more room for a large graphic and works better for a cool-weather event. Decide whether the wearer prefers a standard, relaxed, or oversized fit before placing the design, because the same artwork can feel crowded on a smaller front panel or disappear on a very loose garment.</p>
-<p>Before ordering, compare the seller’s size chart with a shirt the wearer already owns. Check the fabric blend, available colors, print area, and expected production time. For a fit question, use this <a href="/blog/p-t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">practical t-shirt size guide</a> rather than guessing from a familiar size label.</p>
+<p>Before ordering, compare the seller’s size chart with a shirt the wearer already owns. Check the fabric blend, available colors, print area, and expected production time. For a fit question, use this practical t-shirt size guide rather than guessing from a familiar size label.</p>
 <h2>Use a simple pre-order checklist</h2>
 <ul>
 <li>Confirm the age, birth year, spelling, and party date.</li>
@@ -42,7 +42,7 @@ read_time: "6 min read"
 <li>Compare every group member’s measurements with the same size chart.</li>
 <li>Leave production and shipping time for a replacement if a size or print arrives incorrectly.</li>
 </ul>
-<p>For more control over typography, artwork, and mockups, follow a <a href="/blog/p-the-ultimate-guide-to-designing-your-own-t-shirt-online-from-concept-to-closet">design-your-own-t-shirt workflow</a> before submitting the final file.</p>
+<p>For more control over typography, artwork, and mockups, follow a design-your-own-t-shirt workflow before submitting the final file.</p>
 <h2>Keep the print readable and comfortable</h2>
 <p>Keep important text away from seams, collars, and pockets. Avoid thin lettering over a busy illustration, and test the contrast against the actual shirt color rather than a white digital canvas. A front design around the upper chest is easier to see in photos, while a back print gives a group shirt more presence without crowding the wearer’s face.</p>
 <p>If a design is dense, simplify it before increasing the print size. A clear year, age, and name will do more work than several small decorative lines.</p>
@@ -59,7 +59,7 @@ read_time: "6 min read"
 <h3>What is the safest way to protect the print?</h3>
 <p>Use the garment’s care label as the source of truth, wash as directed, and avoid heat or chemicals that the manufacturer warns against. A proof and the original care instructions are useful records for custom orders.</p>
 <h2>More birthday-shirt planning ideas</h2>
-<p>For additional layout and personalization ideas, see the guide to <a href="/blog/p-the-ultimate-guide-to-custom-birthday-t-shirts-trends-techniques-and-pro-tips">custom birthday t-shirts</a>. You can also browse the <a href="/designs">AIPrintVerse design collection</a> for starting points, then adapt the wording and colors to the wearer.</p>
+<p>For additional layout and personalization ideas, see the guide to <a href="/blog/the-guide-to-custom-birthday-shirts-trends-design-tips-and-printing-methods">custom birthday t-shirts</a>. You can also browse the <a href="/designs">AIPrintVerse design collection</a> for starting points, then adapt the wording and colors to the wearer.</p>
 <h2>Related guides</h2>
 <p>Continue with these related AIPrintVerse guides:</p>
 <ul>

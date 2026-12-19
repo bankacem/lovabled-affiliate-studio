@@ -142,7 +142,7 @@ read_time: "5 min read"
     <p>When sourcing stickers, you have two main paths: supporting independent artists or making your own. Both have distinct advantages.</p>
 
     <h3>The Boutique Experience</h3>
-    <p>Platforms like Etsy or Redbubble are goldmines for the "Self-Care First" aesthetic. Buying from independent illustrators often means you get more unique, thoughtful designs that aren't mass-produced. Many of these artists specialize in <a href="/blog/p-the-stick-on-revolution-why-mental-health-awareness-stickers-are-more-than-just-decor" class="auto-link internal-link" title="The Stick-on Revolution: Why Mental Health Awareness Stickers Are More Than Just Decor">mental health</a> advocacy, and a portion of their proceeds often goes to wellness charities.</p>
+    <p>Platforms like Etsy or Redbubble are goldmines for the "Self-Care First" aesthetic. Buying from independent illustrators often means you get more unique, thoughtful designs that aren't mass-produced. Many of these artists specialize in mental health advocacy, and a portion of their proceeds often goes to wellness charities.</p>
 
     <h3>The DIY Method</h3>
     <p>If you own a Cricut or Silhouette machine, you can create a truly bespoke experience. This allows you to use your own handwriting or specific "inside jokes" that trigger positive emotions. If you go this route, ensure you are using <strong>printable vinyl</strong> and sealing it with a cold-press laminate sheet. Without that laminate, the ink from <a href="/blog/the-ultimate-guide-to-choosing-and-styling-wall-art-prints-for-your-home" class="auto-link internal-link" title="The Ultimate Guide to Choosing and Styling Wall Art Prints for Your Home">your home</a> printer will run as soon as it touches water.</p>

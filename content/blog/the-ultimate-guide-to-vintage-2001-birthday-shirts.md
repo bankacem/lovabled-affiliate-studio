@@ -36,7 +36,7 @@ read_time: "6 min read"
 </ol>
 <p>For more context on balancing nostalgia with modern wearability, compare these ideas with our guide to <a href="/blog/the-ultimate-guide-to-retro-designs-how-to-master-vintage-style-in-modern-fashion">retro design principles</a>.</p>
 <h2>Match the garment to the celebration</h2>
-<p>A classic cotton tee is easy to coordinate for a group. A heavyweight tee or hoodie gives a more structured streetwear look, while a lighter shirt works better for an outdoor summer event. A fitted, relaxed, or oversized cut will change how large the artwork appears, so check the garment’s measurements and not only the size label. Our <a href="/blog/p-t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-shirt size chart guide</a> can help when the order includes several people.</p>
+<p>A classic cotton tee is easy to coordinate for a group. A heavyweight tee or hoodie gives a more structured streetwear look, while a lighter shirt works better for an outdoor summer event. A fitted, relaxed, or oversized cut will change how large the artwork appears, so check the garment’s measurements and not only the size label. Our T-shirt size chart guide can help when the order includes several people.</p>
 <h2>Make the wording personal without overcrowding it</h2>
 <p>Generic age jokes can work, but a detail connected to the wearer will make the shirt feel intentional. Consider a nickname, graduation year, favorite hobby, or a phrase the group actually uses. A useful formula is one primary line, one supporting detail, and—only if needed—a small date or initials. Avoid stacking several unrelated slogans because the year can become difficult to read.</p>
 <h2>Plan a group order before you customize</h2>

@@ -209,8 +209,8 @@ read_time: "9 min read"
   <section id="official-sources">
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
-      <li><strong>Official Reference:</strong> Explore DTG vs DTF technology in <a href="/blog/sublimation-vs-dtf-which-printing-method-wins-in-2024">Sublimation vs DTF Guide</a> and bulk transfer math in our <a href="/blog/the-ultimate-guide-to-dtf-gang-sheets-maximizing-roi-in-custom-apparel">DTF Gang Sheets Guide</a>.</li>
-      <li><strong>Best DTG Cotton Blanks:</strong> Read our <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001 Review</a> and <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717 Review</a>.</li>
+      <li><strong>Official Reference:</strong> Explore DTG vs DTF technology in Sublimation vs DTF Guide and bulk transfer math in our DTF Gang Sheets Guide.</li>
+      <li><strong>Best DTG Cotton Blanks:</strong> Read our Bella+Canvas 3001 Review and Comfort Colors 1717 Review.</li>
     </ul>
   </section>
 

@@ -207,7 +207,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Styling Guides</h2>
     <ul>
-      <li>Explore <a href="/blog/the-oversized-t-shirt-revolution-why-too-big-is-exactly-right-for-modern-style">Oversized T-Shirt GSM &amp; Fit</a> and <a href="/blog/summer-outfit-ideas-with-graphic-tees-refresh-your-style">Summer Graphic Tee Outfits</a>.</li>
+      <li>Explore Oversized T-Shirt GSM &amp; Fit and Summer Graphic Tee Outfits.</li>
     </ul>
   </section>
 </article>

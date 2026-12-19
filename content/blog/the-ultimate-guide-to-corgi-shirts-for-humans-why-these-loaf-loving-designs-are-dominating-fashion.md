@@ -32,7 +32,7 @@ read_time: "5 min read"
     <ul>
       <li>Corgi-themed apparel has seen a 45% increase in search volume over the last three years, driven by social media "petfluencers."</li>
       <li>Choosing between 100% ringspun cotton and tri-blends is the difference between classic structure and modern comfort.</li>
-      <li>Direct-to-Garment (DTG) printing is the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for high-detail photographic Corgi prints.</li>
+      <li>Direct-to-Garment (DTG) printing is the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for high-detail photographic Corgi prints.</li>
       <li>Proper laundering—specifically washing inside out—can extend the life of a graphic tee by up to 2 years.</li>
     </ul>
   </div>
@@ -60,7 +60,7 @@ read_time: "5 min read"
   </section>
 
   <section id="style-guide">
-    <h2>Styles of Corgi <a href="/blog/p-the-ultimate-guide-to-golden-retriever-shirts-from-high-performance-apparel-to-everyday-style" class="auto-link internal-link" title="The Ultimate Guide to Golden Retriever Shirts: From High-Performance Apparel to Everyday Style">Shirts: From</a> Minimalist to Maximalist</h2>
+    <h2>Styles of Corgi Shirts: From Minimalist to Maximalist</h2>
     <p>The "Corgi aesthetic" isn't a monolith. Depending on your personal style, you might lean toward different design philosophies. Here’s a breakdown of what’s currently trending in the market.</p>
 
     <ul>

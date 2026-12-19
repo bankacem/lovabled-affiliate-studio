@@ -32,7 +32,7 @@ read_time: "5 min read"
     <ul>
       <li>Edge functions fail differently than traditional Node.js servers due to strict resource limits and isolated runtimes.</li>
       <li>A "non-2xx" code usually indicates a runtime exception, a timeout, or an unhandled promise rejection.</li>
-      <li>Native Web APIs are your <a href="/blog/p-the-ultimate-guide-to-matching-best-friend-aesthetic-t-shirts-beyond-the-bff-cliche" class="auto-link internal-link" title="The Ultimate Guide to Matching Best Friend Aesthetic T-Shirts: Beyond the "BFF" Cliche">best friend</a>; avoid heavy Node.js libraries that rely on C++ addons.</li>
+      <li>Native Web APIs are your best friend; avoid heavy Node.js libraries that rely on C++ addons.</li>
       <li>Strategic logging and header inspection are the fastest ways to diagnose "invisible" failures.</li>
     </ul>
   </div>
@@ -155,7 +155,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Why does my function work locally but fail on the Edge?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Local environments usually run on full Node.js, while Edge environments use a restricted V8 runtime. You might be using Node-specific APIs (like 'fs' or 'path') <a href="/blog/p-beyond-the-sombrero-the-ultimate-guide-to-cinco-de-mayo-shirts-that-dont-suck" class="auto-link internal-link" title="Beyond the Sombrero: The Ultimate Guide to Cinco de Mayo Shirts That Don't Suck">that don't</a> exist in the Edge Runtime, or your local machine has access to environment variables that aren't configured in production.</p>
+        <p itemprop="text">Local environments usually run on full Node.js, while Edge environments use a restricted V8 runtime. You might be using Node-specific APIs (like 'fs' or 'path') that don't exist in the Edge Runtime, or your local machine has access to environment variables that aren't configured in production.</p>
       </div>
     </div>
 

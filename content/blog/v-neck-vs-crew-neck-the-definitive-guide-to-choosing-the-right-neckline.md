@@ -245,7 +245,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Apparel Guides</h2>
     <ul>
-      <li>Find your exact fit in our <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-Shirt Size Chart Guide</a> and explore modern boxy fits in our <a href="/blog/the-oversized-t-shirt-revolution-why-too-big-is-exactly-right-for-modern-style">Oversized T-Shirt Guide</a>.</li>
+      <li>Find your exact fit in our T-Shirt Size Chart Guide and explore modern boxy fits in our Oversized T-Shirt Guide.</li>
     </ul>
   </section>
 </article>

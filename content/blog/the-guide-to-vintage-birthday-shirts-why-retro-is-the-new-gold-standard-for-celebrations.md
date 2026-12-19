@@ -109,7 +109,7 @@ read_time: "10 min read"
         <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;"><strong>2010</strong></td><td style="padding:10px;">16 — milestone</td><td style="padding:10px;">Sweet sixteen: early-2010s "est." badges, hipster graphic tropes</td></tr>
       </tbody>
     </table>
-    <p>Milestone years (18, 21, 25, 30) get the most wear out of a vintage design — the bigger the birthday, the more the "est." badge earns its place. For the biggest milestones, see our <a href="/blog/p-the-ultimate-guide-to-40th-birthday-party-shirts-trends-fabrics-and-group-styling">40th birthday party shirts guide</a>.</p>
+    <p>Milestone years (18, 21, 25, 30) get the most wear out of a vintage design — the bigger the birthday, the more the "est." badge earns its place. For the biggest milestones, see our 40th birthday party shirts guide.</p>
   </section>
 
   <section id="milestones">
@@ -128,7 +128,7 @@ read_time: "10 min read"
       </div>
     </div>
 
-    <p>For the full milestone playbook — group styling, fabrics, and party themes — see our <a href="/blog/the-ultimate-guide-to-birthday-shirts-trends-customization-and-styling-tips">ultimate birthday shirts guide</a> and the <a href="/blog/p-the-ultimate-guide-to-40th-birthday-party-shirts-trends-fabrics-and-group-styling">40th birthday party shirts guide</a>. You can also <a href="/designs">browse the full designs collection</a> for more retro artwork.</p>
+    <p>For the full milestone playbook — group styling, fabrics, and party themes — see our <a href="/blog/the-ultimate-guide-to-birthday-shirts-trends-customization-and-styling-tips">ultimate birthday shirts guide</a> and the 40th birthday party shirts guide. You can also <a href="/designs">browse the full designs collection</a> for more retro artwork.</p>
   </section>
 
   <section id="printing">

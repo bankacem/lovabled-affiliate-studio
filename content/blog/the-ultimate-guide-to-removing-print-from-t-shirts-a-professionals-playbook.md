@@ -152,7 +152,7 @@ read_time: "5 min read"
     <h2>Frequently Asked Questions</h2>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Will acetone ruin my 100% <a href="/blog/p-the-ultimate-curated-guide-to-gifts-for-graphic-tee-fans-beyond-the-basic-cotton-t-shirt" class="auto-link internal-link" title="The Ultimate Curated Guide to Gifts for Graphic Tee Fans: Beyond the Basic Cotton T-Shirt">cotton T-shirt</a>?</h3>
+      <h3 itemprop="name">Will acetone ruin my 100% cotton T-shirt?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">No, 100% cotton is remarkably resilient to acetone. However, you must avoid using it on fabrics containing acetate or triacetate, as acetone will literally melt those fibers instantly. Always check the care tag first.</p>
       </div>

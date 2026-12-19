@@ -57,7 +57,7 @@ read_time: "5 min read"
     <h3>The Cotton V-Neck Tee</h3>
     <p>For a weekend brunch or a creative agency meeting, a high-quality Pima cotton V-neck is acceptable. The key word here is <em>quality</em>. Avoid the thin, three-pack undershirts. You need a "heavyweight" cotton (around 180-200 GSM) that holds its shape. If the collar begins to curl or "bacon," the look is ruined instantly.</p>
 
-    <p><a href="#internal-link-to-mens-fabrics-guide">Learn more about choosing the right menswear fabrics here.</a></p>
+    <p>Learn more about choosing the right menswear fabrics here.</p>
   </section>
 
   <section id="fit-and-silhouette">
@@ -86,7 +86,7 @@ read_time: "5 min read"
           <td class="text-green-600">Extremely professional, slimming, warm, texture-rich.</td>
           <td class="text-red-600">Can be too warm for summer; requires dry cleaning.</td>
           <td>⭐⭐⭐⭐⭐</td>
-          <td>Client Meetings / <a href="/blog/p-the-art-of-the-autumn-layer-why-fall-fashion-t-shirts-are-your-wardrobes-secret-weapon" class="auto-link internal-link" title="The Art of the Autumn Layer: Why Fall Fashion T-Shirts Are Your Wardrobe's Secret Weapon">Fall Fashion</a></td>
+          <td>Client Meetings / Fall Fashion</td>
         </tr>
         <tr>
           <td>Pima Cotton Tee + Linen Blazer</td>
@@ -103,7 +103,7 @@ read_time: "5 min read"
           <td>Winter Casual / Creative Executives</td>
         </tr>
         <tr>
-          <td><a href="/blog/p-the-deep-v-neck-revolution-a-masterclass-in-mens-modern-style-and-layering" class="auto-link internal-link" title="The Deep V-Neck Revolution: A Masterclass in Men’s Modern Style and Layering">Deep V-Neck</a> Tee + Skinny Blazer</td>
+          <td><a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="The Deep V-Neck Revolution: A Masterclass in Men’s Modern Style and Layering">Deep V-Neck</a> Tee + Skinny Blazer</td>
           <td class="text-green-600">Edgy, rock-and-roll aesthetic.</td>
           <td class="text-red-600">Often looks dated; polarizing; unprofessional in most settings.</td>
           <td>⭐⭐</td>

@@ -34,7 +34,7 @@ read_time: "5 min read"
       <li>Dachshunds have unique "pro-sternum" chests that make standard dog shirts fit poorly.</li>
       <li>Shirts serve functional purposes, including temperature regulation and anxiety reduction.</li>
       <li>Cotton blends are generally best for sensitive Doxie skin.</li>
-      <li>Custom "long and low" sizing is the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for this breed.</li>
+      <li>Custom "long and low" sizing is the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for this breed.</li>
     </ul>
   </div>
 
@@ -148,7 +148,7 @@ read_time: "5 min read"
 
   <section id="care-instructions">
     <h2>Making It Last: Care and Washing Tips</h2>
-    <p>Dachshunds are messy. They roll in things they shouldn't, and they spend a lot of time near the dirt. To keep their <a href="/blog/p-the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> smelling like "eau de dog," you need a solid laundry routine. Always use a fragrance-free, dye-free detergent. Dogs have a sense of smell 40 times stronger than ours; that "fresh linen" scent we love can be an overwhelming sensory nightmare for them.</p>
+    <p>Dachshunds are messy. They roll in things they shouldn't, and they spend a lot of time near the dirt. To keep their <a href="/blog/the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> smelling like "eau de dog," you need a solid laundry routine. Always use a fragrance-free, dye-free detergent. Dogs have a sense of smell 40 times stronger than ours; that "fresh linen" scent we love can be an overwhelming sensory nightmare for them.</p>
 
     <p>I recommend washing dog shirts in a mesh laundry bag. This prevents the small sleeves from getting tangled in the agitator of your washing machine. Air drying is usually best to prevent the shrinkage that would turn a perfectly fitted shirt into a crop top.</p>
   </section>

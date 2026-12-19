@@ -48,7 +48,7 @@ read_time: "5 min read"
   </section>
 
   <section id="fabric-science">
-    <h2>Fabric Science: <a href="/blog/p-the-ultimate-curated-guide-to-gifts-for-graphic-tee-fans-beyond-the-basic-cotton-t-shirt" class="auto-link internal-link" title="The Ultimate Curated Guide to Gifts for Graphic Tee Fans: Beyond the Basic Cotton T-Shirt">Beyond Basic Cotton</a></h2>
+    <h2>Fabric Science: Beyond Basic Cotton</h2>
     <p>If you're still ordering 100% heavy cotton shirts for a summer soccer league, you're doing your players a disservice. Cotton is a "thirsty" fiber; it absorbs up to 25 times its weight in water. On a humid July afternoon, a cotton shirt becomes a heavy, soggy anchor that chafes the skin and hinders thermoregulation.</p>
 
     <h3>The Rise of Technical Synthetics</h3>
@@ -70,7 +70,7 @@ read_time: "5 min read"
     <p>This is the traditionalist's choice. High-opacity inks are pushed through a mesh screen onto the fabric. It’s incredibly cost-effective for large runs (50+ shirts) but can feel heavy or "plasticky" if the design is too large, leading to the dreaded "sweat patch" under the logo.</p>
 
     <h3>Dye Sublimation</h3>
-    <p>In my experience, this is the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for modern sports. Instead of sitting on top of the fabric, the ink is gassified and fused <em>into</em> the polyester fibers. The result? The design is weightless, breathable, and literally impossible to crack or peel. It allows for "full-bleed" designs that cover every inch of the shirt.</p>
+    <p>In my experience, this is the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for modern sports. Instead of sitting on top of the fabric, the ink is gassified and fused <em>into</em> the polyester fibers. The result? The design is weightless, breathable, and literally impossible to crack or peel. It allows for "full-bleed" designs that cover every inch of the shirt.</p>
 
     <h3>Heat Transfer Vinyl (HTV)</h3>
     <p>Great for individual names and numbers on the back of pre-made shirts. However, for a primary chest logo, HTV can often feel stiff. If you're going this route, ensure your printer uses "CAD-CUT" thin-stretch vinyl to allow the garment to move with the athlete.</p>

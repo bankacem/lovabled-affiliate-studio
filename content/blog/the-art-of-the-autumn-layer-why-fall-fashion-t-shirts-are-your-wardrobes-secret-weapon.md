@@ -32,7 +32,7 @@ read_time: "5 min read"
     <ul>
       <li>Heavier fabric weights (250 GSM+) provide necessary insulation for cooler temperatures.</li>
       <li>Earth tones like burnt orange, olive, and chocolate brown dominate the seasonal palette.</li>
-      <li>The "merino blend" is the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for moisture-wicking and heat retention.</li>
+      <li>The "merino blend" is the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for moisture-wicking and heat retention.</li>
       <li>Proper layering starts with a snug fit to avoid bulk under sweaters or blazers.</li>
     </ul>
   </div>
@@ -63,7 +63,7 @@ read_time: "5 min read"
 
     <ul>
       <li><strong>Ochre and Mustard:</strong> These provide a "pop" without being jarring. They pair exceptionally well with navy overcoats.</li>
-      <li><strong>Forest and Sage:</strong> Green is the <a href="/blog/p-the-v-neck-revolution-how-to-master-the-most-versatile-cut-in-womens-fashion" class="auto-link internal-link" title="The V-Neck Revolution: How to Master the Most Versatile Cut in Women’s Fashion">most versatile</a> color for fall, bridging the gap between casual and formal.</li>
+      <li><strong>Forest and Sage:</strong> Green is the <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="The V-Neck Revolution: How to Master the Most Versatile Cut in Women’s Fashion">most versatile</a> color for fall, bridging the gap between casual and formal.</li>
       <li><strong>Burgundy and Oxblood:</strong> These shades add a level of sophistication that makes a simple t-shirt feel like a deliberate style choice.</li>
     </ul>
 
@@ -125,10 +125,10 @@ read_time: "5 min read"
 
   <section id="styling-strategies">
     <h2>Advanced Styling Strategies: High-Low Layering</h2>
-    <p>You’ve got the shirt. Now, how do you wear it <a href="/blog/p-the-v-neck-dilemma-how-men-with-large-chests-can-master-the-cut-without-looking-sloppy" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> like you just rolled out of bed? The key is the "High-Low" approach. This involves pairing a basic t-shirt with high-end or structured pieces. It’s a favorite among European stylists because it looks effortless but remains functional.</p>
+    <p>You’ve got the shirt. Now, how do you wear it <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> like you just rolled out of bed? The key is the "High-Low" approach. This involves pairing a basic t-shirt with high-end or structured pieces. It’s a favorite among European stylists because it looks effortless but remains functional.</p>
 
     <h3>The "Tucked-In" Transformation</h3>
-    <p>In the summer, we let the hem hang loose. In the fall, tucking <a href="/blog/p-the-ultimate-guide-to-tucking-when-to-let-your-t-shirt-fly-and-when-to-reel-it-in" class="auto-link internal-link" title="The Ultimate Guide to Tucking: When to Let Your T-Shirt Fly and When to Reel It In">your t-shirt</a> into a pair of chinos or wool trousers immediately elevates the look. It creates a clean waistline, which allows your jacket to hang better. If you're worried about looking too formal, a "French tuck" (tucking only the front) offers a middle ground.</p>
+    <p>In the summer, we let the hem hang loose. In the fall, tucking your t-shirt into a pair of chinos or wool trousers immediately elevates the look. It creates a clean waistline, which allows your jacket to hang better. If you're worried about looking too formal, a "French tuck" (tucking only the front) offers a middle ground.</p>
 
     <h3>The Textural Contrast</h3>
     <p>One of the most satisfying things about fall fashion is the play of textures. Pair a smooth, high-thread-count t-shirt with a rough-out suede jacket or a chunky knit cardigan. The contrast between the matte finish of the shirt and the tactile nature of the outerwear creates visual depth. A 2022 survey by the Fashion Institute of Technology suggested that <a href="/blog/mastering-the-heat-15-best-summer-outfits-with-linen-v-neck-tops" class="auto-link internal-link" title="Mastering the Heat: 15 Best Summer Outfits with Linen V-Neck Tops">outfits with</a> three or more distinct textures are perceived as "more stylish" by observers, even if the colors are monochromatic.</p>
@@ -159,7 +159,7 @@ read_time: "5 min read"
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">How do I prevent my t-<a href="/blog/p-the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> shrinking?</h3>
+      <h3 itemprop="name">How do I prevent my t-<a href="/blog/the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> shrinking?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Always wash in cold water and, if possible, air dry. If you must use a dryer, use the lowest heat setting. Heat is the enemy of cotton fibers and elastic, leading to shrinkage and "pilling."</p>
       </div>

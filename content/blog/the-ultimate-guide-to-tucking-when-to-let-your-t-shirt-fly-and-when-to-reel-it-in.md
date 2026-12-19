@@ -32,7 +32,7 @@ read_time: "5 min read"
     <h3>Key Takeaways</h3>
     <ul>
       <li>The "Golden Rule" for untucked shirts: The hem should land mid-fly.</li>
-      <li>French tucks (front tucks) are the <a href="/blog/p-the-art-of-the-autumn-layer-why-fall-fashion-t-shirts-are-your-wardrobes-secret-weapon" class="auto-link internal-link" title="The Art of the Autumn Layer: Why Fall Fashion T-Shirts Are Your Wardrobe's Secret Weapon">secret weapon</a> for adding structure <a href="/blog/p-the-v-neck-dilemma-how-men-with-large-chests-can-master-the-cut-without-looking-sloppy" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> stiff.</li>
+      <li>French tucks (front tucks) are the secret weapon for adding structure <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> stiff.</li>
       <li>Fabric weight matters—heavyweight cotton holds a tuck better than thin synthetic blends.</li>
       <li>Body proportions dictate the tuck; shorter legs benefit from a tucked shirt to create a longer silhouette.</li>
     </ul>
@@ -40,7 +40,7 @@ read_time: "5 min read"
 
   <section id="the-great-debate">
     <h2>The Psychology of the Tuck</h2>
-    <p>Style is rarely about the clothes themselves and almost always about the message they send. For decades, the tucked-in t-shirt was the hallmark of the "nerd" or the "dad at a barbecue." It felt rigid, forced, and frankly, a bit dated. But look at any high-end menswear lookbook today, and you’ll see the tucked t-shirt making a <a href="/blog/why-retro-design-is-making-a-massive-comeback-in-2026" class="auto-link internal-link" title="Why Retro Design is Making a Massive Comeback in 2026">massive comeback</a>. Why?</p>
+    <p>Style is rarely about the clothes themselves and almost always about the message they send. For decades, the tucked-in t-shirt was the hallmark of the "nerd" or the "dad at a barbecue." It felt rigid, forced, and frankly, a bit dated. But look at any high-end menswear lookbook today, and you’ll see the tucked t-shirt making a massive comeback. Why?</p>
 
     <p>It comes down to intentionality. An untucked shirt says, "I’m relaxed." A tucked shirt says, "I’ve put thought into my proportions." According to market research from various fashion conglomerates, the shift toward "Smart Casual" has grown by 22% in the last three years, largely driven by people wanting to bridge the gap between home comfort and office professionalism. What's interesting is how a simple 2-inch adjustment of fabric can change your entire vibe from "just rolled out of bed" to "creative director at a boutique agency."</p>
 
@@ -134,7 +134,7 @@ read_time: "5 min read"
     <ul>
       <li><strong>Pima Cotton:</strong> Smooth and slightly shiny. Great for full tucks under blazers.</li>
       <li><strong>Slub Cotton:</strong> Textured and uneven. Best left untucked or French tucked due to its casual nature.</li>
-      <li><strong>Merino Wool:</strong> The "cheat code" of fabrics. Naturally wrinkle-resistant, making it the king of the tucked <a href="/blog/p-the-art-of-the-fray-a-master-guide-on-how-to-age-a-t-shirt-to-look-vintage" class="auto-link internal-link" title="The Art of the Fray: A Master Guide on How to Age a T-Shirt to Look Vintage">t-shirt look</a>.</li>
+      <li><strong>Merino Wool:</strong> The "cheat code" of fabrics. Naturally wrinkle-resistant, making it the king of the tucked <a href="/blog/the-art-of-the-fray-a-master-guide-on-how-to-age-a-t-shirt-to-look-vintage" class="auto-link internal-link" title="The Art of the Fray: A Master Guide on How to Age a T-Shirt to Look Vintage">t-shirt look</a>.</li>
     </ul>
 
     <p>In my experience, if you're going for the tucked look, avoid 100% synthetic "dry-fit" shirts. They are too slick and will constantly ride up, forcing you to "re-tuck" in public—which is never a good look.</p>

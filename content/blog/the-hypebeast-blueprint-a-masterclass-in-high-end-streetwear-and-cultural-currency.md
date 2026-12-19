@@ -59,7 +59,7 @@ read_time: "5 min read"
     <p>Whether it’s a North Face Nuptse puffer or an Arc'teryx shell, outerwear is where utility meets flex. The "Gorpcore" trend has bled heavily into hypebeast culture, making high-performance mountaineering gear a staple for city streets. Why? Because nothing says "I'm prepared for the apocalypse" like a $900 Gore-Tex jacket worn in a gentle drizzle.</p>
 
     <h3>3. The Statement Bottoms</h3>
-    <p>Skinny jeans are effectively dead in this circle. We've moved toward wide-leg trousers, double-knee carpenter pants (Carhartt WIP is the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> here), and nylon track pants. The goal is to create a silhouette that tapers at the sneaker to let the footwear breathe.</p>
+    <p>Skinny jeans are effectively dead in this circle. We've moved toward wide-leg trousers, double-knee carpenter pants (Carhartt WIP is the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> here), and nylon track pants. The goal is to create a silhouette that tapers at the sneaker to let the footwear breathe.</p>
   </section>
 
   <section id="footwear">
@@ -169,7 +169,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Is the hypebeast trend dying?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">The term might be fading, but the culture is evolving. It's moving away from loud logos toward "Quiet Luxury" and technical "Gorpcore." Streetwear is no longer a trend; it's the new standard for <a href="/blog/p-the-art-of-the-anti-statement-why-ironic-t-shirt-designs-rule-modern-fashion" class="auto-link internal-link" title="The Art of the Anti-Statement: Why Ironic T-Shirt Designs Rule Modern Fashion">modern fashion</a>.</p>
+        <p itemprop="text">The term might be fading, but the culture is evolving. It's moving away from loud logos toward "Quiet Luxury" and technical "Gorpcore." Streetwear is no longer a trend; it's the new standard for modern fashion.</p>
       </div>
     </div>
 

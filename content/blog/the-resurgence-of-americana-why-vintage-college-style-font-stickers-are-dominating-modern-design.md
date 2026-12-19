@@ -40,7 +40,7 @@ read_time: "5 min read"
 
   <section id="intro">
     <h2>The Psychological Pull of Varsity Aesthetics</h2>
-    <p>Walk into any local coffee shop or co-working space, and you’ll likely spot a MacBook or a Yeti tumbler adorned with bold, blocky letters. There is something fundamentally comforting about the vintage collegiate font. It’s not just about <a href="/blog/p-the-ultimate-playbook-for-custom-school-spirit-shirts-quality-comfort-and-community" class="auto-link internal-link" title="The Ultimate Playbook for Custom School Spirit Shirts: Quality, Comfort, and Community">school spirit</a> anymore; it’s about a specific brand of Americana that feels permanent in an increasingly digital, ephemeral world.</p>
+    <p>Walk into any local coffee shop or co-working space, and you’ll likely spot a MacBook or a Yeti tumbler adorned with bold, blocky letters. There is something fundamentally comforting about the vintage collegiate font. It’s not just about school spirit anymore; it’s about a specific brand of Americana that feels permanent in an increasingly digital, ephemeral world.</p>
 
     <p>What’s interesting is how these stickers have transitioned from mere campus souvenirs to high-end design statements. According to market research in the stationery and decal industry, the "Vintage Athletics" category has seen a 40% year-over-year growth in searches on platforms like Etsy and Pinterest. People aren't necessarily looking for their specific alma mater; they are looking for the <em>feeling</em> of a 1970s Ivy League campus.</p>
 
@@ -52,7 +52,7 @@ read_time: "5 min read"
     <p>Not all "college" fonts are created equal. To the untrained eye, they might all look like blocks, but the nuance is where the magic happens. If you're sourcing vintage college style font stickers, you need to know the three pillars of the aesthetic.</p>
 
     <h3>The Varsity Block</h3>
-    <p>This is the <a href="/blog/p-the-plastic-free-revolution-why-sustainability-awareness-tote-bags-are-the-new-corporate-gold-standa" class="auto-link internal-link" title="The Plastic-Free Revolution: Why Sustainability Awareness Tote Bags are the New Corporate Gold Standard">gold standard</a>. Characterized by 45-degree angled corners and thick, uniform strokes, the Varsity Block was originally designed for easy cutting in felt and twill. It’s the most recognizable style and communicates immediate authority. When applied to stickers, these often feature a "double stroke" or an outline that makes the text pop against dark surfaces.</p>
+    <p>This is the gold standard. Characterized by 45-degree angled corners and thick, uniform strokes, the Varsity Block was originally designed for easy cutting in felt and twill. It’s the most recognizable style and communicates immediate authority. When applied to stickers, these often feature a "double stroke" or an outline that makes the text pop against dark surfaces.</p>
 
     <h3>The Egyptian Slab Serif</h3>
     <p>Often associated with older, prestigious universities (think Harvard or Yale), the Slab Serif features heavy, block-like feet at the ends of the letters. These fonts feel more academic and less "athletic." They are perfect for brands trying to establish a sense of history or intellectual depth. Read more about serif evolution here.</p>
@@ -68,7 +68,7 @@ read_time: "5 min read"
     <ul>
       <li><strong>Tech Personalization:</strong> High-contrast white varsity letters on a space-gray laptop create a striking visual balance.</li>
       <li><strong><a href="/blog/the-ultimate-guide-to-water-bottles-as-a-fashion-statement-hydration-meets-style" class="auto-link internal-link" title="The Ultimate Guide to Water Bottles as a Fashion Statement: Hydration Meets Style">Water Bottles</a>:</strong> Because these stickers are often made from thick vinyl, they thrive on curved, frequently washed surfaces.</li>
-      <li><strong>Journaling:</strong> The "<a href="/blog/p-the-definitive-guide-to-dark-academia-fashion-curating-your-intellectual-wardrobe" class="auto-link internal-link" title="The Definitive Guide to Dark Academia Fashion: Curating Your Intellectual Wardrobe">Dark Academia</a>" subculture uses these stickers to decorate planners and leather-bound journals, leaning into the university aesthetic.</li>
+      <li><strong>Journaling:</strong> The "Dark Academia" subculture uses these stickers to decorate planners and leather-bound journals, leaning into the university aesthetic.</li>
     </ul>
 
     <p>I’ve found that the most successful use of these stickers involves "layering." A single sticker looks lonely, but a cluster of varying sizes—some with thick slab serifs, others with script-style "State College" lettering—creates a narrative of a life lived and places visited.</p>

@@ -48,7 +48,7 @@ read_time: "5 min read"
 
   <section id="visual-language">
     <h2>The Visual Language of American Traditional Design</h2>
-    <p>You’ve likely noticed that certain images repeat across these shirts. This isn't a lack of creativity; it’s a shared language. Each symbol carries a specific weight, and understanding them adds a layer of depth to <a href="/blog/p-manifestation-journal-cover-design-shirts-why-your-wardrobe-is-the-new-vision-board" class="auto-link internal-link" title="Manifestation Journal Cover Design Shirts: Why Your Wardrobe is the New Vision Board">your wardrobe</a>. Here's a breakdown of the heavy hitters:</p>
+    <p>You’ve likely noticed that certain images repeat across these shirts. This isn't a lack of creativity; it’s a shared language. Each symbol carries a specific weight, and understanding them adds a layer of depth to your wardrobe. Here's a breakdown of the heavy hitters:</p>
 
     <ul>
       <li><strong>The Swallow:</strong> Historically, a sailor earned a swallow tattoo for every 5,000 nautical miles traveled. On a shirt, it symbolizes a safe return and loyalty.</li>

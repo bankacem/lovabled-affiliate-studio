@@ -48,7 +48,7 @@ read_time: "5 min read"
 
   <section id="core-pillars">
     <h2>The Four Pillars of a Streetwear Wardrobe</h2>
-    <p>Before you go dropping a paycheck at <a href="#internal-link-to-luxury-streetwear">Kith or Bodega</a>, you need to establish a foundation. Streetwear is modular. You are building a kit, not just buying outfits. Focus on these four categories first:</p>
+    <p>Before you go dropping a paycheck at Kith or Bodega, you need to establish a foundation. Streetwear is modular. You are building a kit, not just buying outfits. Focus on these four categories first:</p>
 
     <h3>1. The Heavyweight Graphic Tee</h3>
     <p>Not all t-shirts are created equal. In streetwear, weight matters. Look for "heavyweight" cotton (usually 6oz or higher). Why? Because a heavier fabric holds its shape and creates that boxy silhouette that defines the look. Brands like Uniqlo (specifically their U line) or Los Angeles Apparel are gold standards for beginners.</p>
@@ -141,7 +141,7 @@ read_time: "5 min read"
 
   <section id="hype-vs-style">
     <h2>The "Hype" Trap: Authenticity Over Logos</h2>
-    <p>There is a massive difference between being a "Hypebeast" and having style. A hypebeast simply buys whatever the internet says is cool. A person <a href="/blog/p-st-patricks-day-shirts-the-ultimate-guide-to-avoiding-the-pinch-with-style" class="auto-link internal-link" title="St. Patrick’s Day Shirts: The Ultimate Guide to Avoiding the Pinch with Style">with style</a> uses those pieces to tell a story. Data from <em>Highsnobiety</em> suggests that while limited drops drive engagement, the most "stylish" individuals often mix 10% hype pieces with 90% vintage or staples.</p>
+    <p>There is a massive difference between being a "Hypebeast" and having style. A hypebeast simply buys whatever the internet says is cool. A person with style uses those pieces to tell a story. Data from <em>Highsnobiety</em> suggests that while limited drops drive engagement, the most "stylish" individuals often mix 10% hype pieces with 90% vintage or staples.</p>
 
     <p>How do you avoid the trap? Follow the "One Logo Rule." If your hoodie has a massive logo, keep your pants and hat unbranded. Wearing Supreme, Off-White, and Yeezy all at once doesn't make you stylish; it makes you look like a walking billboard. In my experience, the most respected people in the scene are those who can pull off a $15 vintage tee better than a $600 designer collab.</p>
   </section>

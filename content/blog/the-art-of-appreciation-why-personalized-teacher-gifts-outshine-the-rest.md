@@ -214,7 +214,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Personalized Gift Guides</h2>
     <ul>
-      <li>Browse <a href="/blog/beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026">Best Personalized Gifts of 2026</a> and <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a>.</li>
+      <li>Browse <a href="/blog/beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026">Best Personalized Gifts of 2026</a> and Comfort Colors 1717.</li>
     </ul>
   </section>
 </article>

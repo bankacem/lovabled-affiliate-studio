@@ -211,7 +211,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Fit &amp; Vintage Care Guides</h2>
     <ul>
-      <li>Check exact measurements in <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-Shirt Size Chart Guide</a> and care tips in <a href="/blog/the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history">Storing Vintage T-Shirts</a>.</li>
+      <li>Check exact measurements in T-Shirt Size Chart Guide and care tips in <a href="/blog/the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history">Storing Vintage T-Shirts</a>.</li>
     </ul>
   </section>
 </article>

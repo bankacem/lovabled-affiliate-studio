@@ -84,7 +84,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>More Quote Tees &amp; Styling Guides</h2>
     <ul>
-      <li>Explore all designs in our <a href="/designs">Design Gallery</a>, read <a href="/blog/wear-your-wit-why-sarcastic-quote-tees-are-dominating-modern-streetwear">Why Sarcastic Quote Tees Dominate Streetwear</a>, and check <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-Shirt Size Chart Guide</a>.</li>
+      <li>Explore all designs in our <a href="/designs">Design Gallery</a>, read Why Sarcastic Quote Tees Dominate Streetwear, and check T-Shirt Size Chart Guide.</li>
     </ul>
   </section>
 </article>

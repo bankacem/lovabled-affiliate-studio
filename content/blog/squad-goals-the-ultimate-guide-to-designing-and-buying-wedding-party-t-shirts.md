@@ -49,7 +49,7 @@ read_time: "5 min read"
     <h2>Fabric and Fit: Avoiding the 'Cardboard' Tee</h2>
     <p>Nothing kills the vibe faster than a scratchy, ill-fitting shirt. Most budget-friendly printing sites default to "Heavy Cotton" options. While durable, these are often the "cardboard" of the t-shirt world—boxy, stiff, and generally unflattering. If you want your party to <a href="/blog/25-unique-bachelor-party-shirt-ideas-your-crew-will-actually-wear-again" class="auto-link internal-link" title="25 Unique Bachelor Party Shirt Ideas Your Crew Will Actually Wear Again">actually wear</a> these shirts again (perhaps as gym wear or pajamas), you need to look at the fiber content.</p>
 
-    <h3>The <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">Gold Standard</a>: Ring-Spun Cotton</h3>
+    <h3>The <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">Gold Standard</a>: Ring-Spun Cotton</h3>
     <p>Regular cotton is made by twisting fibers into a rope-like strand. <strong>Ring-spun cotton</strong>, however, is continuously thinned and twisted, resulting in a much softer, finer, and stronger thread. According to textile data, ring-spun cotton has a significantly higher tensile strength than open-end cotton, meaning it won't lose its shape after the first wash. Look for brands like <em>Bella+Canvas</em> or <em>Next Level</em>; they use side-seam construction which follows the natural curves of the body rather than a tubular "one-size-fits-none" approach.</p>
 
     <h3>Tri-Blends: The Premium Choice</h3>
@@ -86,7 +86,7 @@ read_time: "5 min read"
     </section>
 
   <section id="comparison" class="comparison-section">
-    <h2>Comparison Table: <a href="/blog/p-the-definitive-guide-to-the-best-t-shirt-brands-of-2026-fabric-fit-and-longevity" class="auto-link internal-link" title="The Definitive Guide to the Best T-Shirt Brands of 2026: Fabric, Fit, and Longevity">Best T-Shirt Brands</a> for Wedding Groups</h2>
+    <h2>Comparison Table: Best T-Shirt Brands for Wedding Groups</h2>
     <p>Not all "blank" shirts are created equal. Here is how the top industry contenders stack up for wedding party use.</p>
     <table class="comparison-table">
       <thead>
@@ -104,7 +104,7 @@ read_time: "5 min read"
           <td class="text-green-600">Ultra-soft, modern fit, massive color range (90+ colors).</td>
           <td class="text-red-600">Slimmer "retail" fit may require sizing up for some.</td>
           <td>⭐⭐⭐⭐⭐</td>
-          <td>The "Aesthetic" <a href="/blog/p-the-ultimate-guide-to-bachelorette-party-outfit-ideas-dressing-for-every-vibe-and-venue" class="auto-link internal-link" title="The Ultimate Guide to Bachelorette Party Outfit Ideas: Dressing for Every Vibe and Venue">Bachelorette Party</a></td>
+          <td>The "Aesthetic" Bachelorette Party</td>
         </tr>
         <tr>
           <td><strong>Gildan 5000</strong></td>

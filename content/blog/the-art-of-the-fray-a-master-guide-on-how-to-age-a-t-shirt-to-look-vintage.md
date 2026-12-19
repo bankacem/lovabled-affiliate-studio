@@ -216,7 +216,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Vintage Style Guides</h2>
     <ul>
-      <li>Skip DIY fading with our <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717 Review</a> or learn real authentication in <a href="/blog/the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-truly-old-or-just-a-modern-co">Authenticating Vintage T-Shirts</a>.</li>
+      <li>Skip DIY fading with our Comfort Colors 1717 Review or learn real authentication in <a href="/blog/the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-truly-old-or-just-a-modern-co">Authenticating Vintage T-Shirts</a>.</li>
     </ul>
   </section>
 </article>
