@@ -1,5 +1,5 @@
 ---
-title: "What is Cottagecore Fashion? The Definitive Guide to the Romantic Rural Aesthetic"
+title: "What is Cottagecore Fashion? the Romantic Rural Aesthetic"
 slug: "what-is-cottagecore-fashion-the-definitive-guide-to-the-romantic-rural-aesthetic"
 description: "Walk through any city park on a Saturday afternoon, and you are bound to see it: a flurry of billowing linen, a flash of embroidery, and perhaps a straw."
 category: "Phone Cases & Accessories"

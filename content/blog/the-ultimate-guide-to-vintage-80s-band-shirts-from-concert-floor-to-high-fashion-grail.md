@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail"
+title: "Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail"
 slug: "the-ultimate-guide-to-vintage-80s-band-shirts-from-concert-floor-to-high-fashion-grail"
 description: "Walking through a thrift store today, you might see a \\\"distressed\\\" Nirvana shirt produced by a fast-fashion giant."
 category: "Vintage & Retro"

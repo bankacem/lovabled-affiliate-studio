@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Groom Shirts: How to Choose the Perfect Style & Fit"
+title: "Groom Shirts: How to Choose the Perfect Style & Fit"
 slug: "the-ultimate-guide-to-groom-shirts-how-to-choose-the-perfect-style-fit"
 description: "\"The Ultimate Guide to Groom Shirts: How to Choose the Perfect Style & Fit"
 category: "Weddings & Bridal"

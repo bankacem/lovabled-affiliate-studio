@@ -1,5 +1,5 @@
 ---
-title: "Gift Ideas: The Ultimate Guide to Thoughtful Presents for Everyone"
+title: "Gift Ideas: Thoughtful Presents for Everyone"
 slug: "the-ultimate-gift-guide-2024-50-unique-ideas-for-everyone-on-your-list"
 description: "Gift ideas for everyone on your list: a recipient framework, real giftable products, and thoughtful picks for him, her, kids, and hard-to-shop-for recipients"
 category: "Gifts"

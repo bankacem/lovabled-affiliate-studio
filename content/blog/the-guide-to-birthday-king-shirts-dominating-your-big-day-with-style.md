@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Birthday King Shirts: Dominating Your Big Day with Style"
+title: "Birthday King Shirts: Dominating Your Big Day with Style"
 slug: "the-guide-to-birthday-king-shirts-dominating-your-big-day-with-style"
 description: "Walking into a room wearing a shirt that literally labels you as \\\"The King\\\" might feel bold, perhaps even a bit audacious."
 category: "Birthdays & Parties"

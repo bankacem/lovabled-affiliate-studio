@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Being the World's Best Dad: Traits, Tips, and Modern Fatherhood"
+title: "Being the World's Best Dad: Traits, Tips, and Modern Fatherhood"
 slug: "the-ultimate-guide-to-being-the-worlds-best-dad-traits-tips-and-modern-fatherhood"
 description: "The title of \\\"World's Best Dad\\\" is often seen on coffee mugs and Father's Day cards, but the true essence of the phrase goes far beyond commercial."
 category: "Guides"

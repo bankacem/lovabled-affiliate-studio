@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Fourth of July Shirts: Style, Trends, and Shopping Tips"
+title: "Fourth of July Shirts: Style, Trends, and Shopping Tips"
 slug: "the-guide-to-fourth-of-july-shirts-style-trends-and-shopping-tips"
 description: "The Fourth of July, or Independence Day, is more than just a federal holiday in the United States; it is a cultural phenomenon defined by fireworks."
 category: "Style Guides"

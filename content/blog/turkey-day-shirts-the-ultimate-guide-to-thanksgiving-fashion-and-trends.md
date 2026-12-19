@@ -1,5 +1,5 @@
 ---
-title: "Turkey Day Shirts: The Ultimate Guide to Thanksgiving Fashion and Trends"
+title: "Turkey Day Shirts: Thanksgiving Fashion and Trends"
 slug: "turkey-day-shirts-the-ultimate-guide-to-thanksgiving-fashion-and-trends"
 description: "Our buyer's guide to Thanksgiving turkey day shirts: funny and family-matching picks, fabric and fit advice, and where to buy."
 category: "Style Guides"

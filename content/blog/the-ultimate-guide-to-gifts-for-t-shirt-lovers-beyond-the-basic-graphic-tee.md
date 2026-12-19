@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Gifts for T-Shirt Lovers: Beyond the Basic Graphic Tee"
+title: "Gifts for T-Shirt Lovers: Beyond the Basic Graphic Tee"
 slug: "the-ultimate-guide-to-gifts-for-t-shirt-lovers-beyond-the-basic-graphic-tee"
 description: "We’ve all seen them: the person whose wardrobe consists of 80% cotton, 15% polyester blends, and 5% items they only wear to weddings."
 category: "Gifts"

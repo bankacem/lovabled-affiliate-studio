@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Anti-Valentine Shirts: Why Being Single or Cynical is the New Trend"
+title: "Anti-Valentine Shirts: Why Being Single or Cynical is the New Trend"
 slug: "the-guide-to-anti-valentine-shirts-why-being-single-or-cynical-is-the-new-trend"
 description: "For decades, February 14th has been synonymous with red roses, heart-shaped boxes of chocolates, and expensive candlelit dinners."
 category: "T-Shirts"

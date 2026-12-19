@@ -1,5 +1,5 @@
 ---
-title: "The Guide to the Best Mom Shirts: Style, Comfort, and Sentiment"
+title: "The Best Mom Shirts: Style, Comfort, and Sentiment"
 slug: "the-guide-to-the-best-mom-shirts-style-comfort-and-sentiment"
 description: "Being a mother is one of the most demanding, rewarding, and transformative roles a person can undertake."
 category: "Style Guides"

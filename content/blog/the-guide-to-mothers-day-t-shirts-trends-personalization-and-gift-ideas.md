@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Mother’s Day T-Shirts: Trends, Personalization, and Gift Ideas"
+title: "Mother’s Day T-Shirts: Trends, Personalization, and Gift Ideas"
 slug: "the-guide-to-mothers-day-t-shirts-trends-personalization-and-gift-ideas"
 description: "Mother’s Day is a global celebration of the women who raise us, support us, and shape our lives."
 category: "Gifts"

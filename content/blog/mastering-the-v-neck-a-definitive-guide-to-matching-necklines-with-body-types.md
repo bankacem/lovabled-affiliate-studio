@@ -1,5 +1,5 @@
 ---
-title: "Mastering the V-Neck: A Definitive Guide to Matching Necklines with Body Types"
+title: "Mastering the V-Neck: Matching Necklines with Body Types"
 slug: "mastering-the-v-neck-a-definitive-guide-to-matching-necklines-with-body-types"
 description: "Style isn't just about following trends; it’s about geometry. When we look at a V-neck t-shirt, we aren't just seeing a piece of cotton."
 category: "T-Shirts"

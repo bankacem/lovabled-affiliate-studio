@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Labrador Retriever Shirts: Style, Material, and Durability for Lab Lovers"
+title: "Labrador Retriever Shirts (2026 Guide)"
 slug: "the-ultimate-guide-to-labrador-retriever-shirts-style-material-and-durability-for-lab-lovers"
 description: "Owning a Labrador Retriever isn't just a lifestyle choice; for many, it's a core identity. As the Labrador has consistently ranked at the top of the."
 category: "Style Guides"

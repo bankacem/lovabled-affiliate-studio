@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Removing Print from T-Shirts: A Professional’s Playbook"
+title: "Removing Print from T-Shirts: A Professional’s Playbook"
 slug: "the-ultimate-guide-to-removing-print-from-t-shirts-a-professionals-playbook"
 description: "We have all been there. You find a vintage shirt with a fit that is absolutely perfect, but the graphic on the front is either horribly outdated or."
 category: "T-Shirts"

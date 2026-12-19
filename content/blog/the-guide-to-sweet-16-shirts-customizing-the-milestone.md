@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Sweet 16 Shirts: Customizing the Milestone"
+title: "Sweet 16 Shirts: Customizing the Milestone"
 slug: "the-guide-to-sweet-16-shirts-customizing-the-milestone"
 description: "Turning sixteen has always occupied a unique space in the American cultural landscape. For decades, it was defined by the transition from childhood to the."
 category: "T-Shirts"

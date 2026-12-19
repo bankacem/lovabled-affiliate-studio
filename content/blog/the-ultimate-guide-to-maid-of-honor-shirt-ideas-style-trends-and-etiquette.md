@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Maid of Honor Shirt Ideas: Style, Trends, and Etiquette"
+title: "Maid of Honor Shirt Ideas: Style, Trends, and Etiquette"
 slug: "the-ultimate-guide-to-maid-of-honor-shirt-ideas-style-trends-and-etiquette"
 description: "Being chosen as the Maid of Honor is a massive vote of confidence. It’s a role that bridges the gap between \\\"best friend\\\" and \\\"unpaid event."
 category: "Weddings & Bridal"

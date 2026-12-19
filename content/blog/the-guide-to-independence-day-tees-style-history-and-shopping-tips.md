@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Independence Day Tees: Style, History, and Shopping Tips"
+title: "Independence Day Tees: Style, History, and Shopping Tips"
 slug: "the-guide-to-independence-day-tees-style-history-and-shopping-tips"
 description: "Independence Day, celebrated annually on July 4th, has been a cornerstone of American culture since the late 18th century."
 category: "Style Guides"

@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Bridesmaid Getting Ready Shirts: Style, Logistics, and What Actually Works"
+title: "Bridesmaid Getting Ready Shirts (2026 Guide)"
 slug: "the-ultimate-guide-to-bridesmaid-getting-ready-shirts-style-logistics-and-what-actually-works"
 description: "Walking into a bridal suite on the morning of a wedding, there is a specific kind of organized chaos that only those who have been in the trenches truly."
 category: "Weddings & Bridal"

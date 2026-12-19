@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Choosing the Perfect Bride-to-Be Shirt: Say Yes to the Best Style"
+title: "Choosing the Perfect Bride-to-Be Shirt: Say Yes to the Best Style"
 slug: "the-ultimate-guide-to-choosing-the-perfect-bride-to-be-shirt-say-yes-to-the-best-style"
 description: "Engagement isn't just a change in relationship status; it’s a shift in identity. This transition is often marked by symbolic clothing—specifically, the."
 category: "Weddings & Bridal"

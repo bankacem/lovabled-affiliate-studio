@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Christmas Vacation Shirts: Trends, Styling, and Group Planning"
+title: "Christmas Vacation Shirts: Trends, Styling, and Group Planning"
 slug: "the-guide-to-christmas-vacation-shirts-trends-styling-and-group-planning"
 description: "The holiday season is no longer just about the tree and the dinner table; it’s about the experience of travel and the memories made with loved ones."
 category: "T-Shirts"

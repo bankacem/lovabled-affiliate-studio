@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting"
+title: "Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting"
 slug: "the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting"
 description: "Think about the last time you received a gift that actually made you stop in your tracks. It probably wasn't a generic candle or a department store gift."
 category: "Gifts"

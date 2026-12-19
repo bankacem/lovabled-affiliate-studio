@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Birthday Girl Shirts: Trends, Styling, and Customization"
+title: "Birthday Girl Shirts: Trends, Styling, and Customization"
 slug: "the-guide-to-birthday-girl-shirts-trends-styling-and-customization"
 description: "Birthdays are more than just a date on the calendar; they are milestones that celebrate growth, life, and personality."
 category: "Birthdays & Parties"

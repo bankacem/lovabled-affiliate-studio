@@ -1,5 +1,5 @@
 ---
-title: "Mastering the Press: The Definitive Guide to Professional Iron-On Transfers at Home"
+title: "Mastering the Press: Professional Iron-On Transfers at Home"
 slug: "mastering-the-press-the-definitive-guide-to-professional-iron-on-transfers-at-home"
 description: "There is a distinct difference between a shirt that looks like a 3rd-grade craft project and one that looks like it was pulled off a rack at a boutique."
 category: "Printing Guides"

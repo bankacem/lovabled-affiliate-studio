@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Vintage 1995 Birthday Shirts"
+title: "Vintage 1995 Birthday Shirts"
 slug: "the-ultimate-guide-to-vintage-1995-birthday-shirts"
 description: "Discover the best vintage 1995 birthday shirts for celebrating your special milestone."
 category: "Birthdays & Parties"

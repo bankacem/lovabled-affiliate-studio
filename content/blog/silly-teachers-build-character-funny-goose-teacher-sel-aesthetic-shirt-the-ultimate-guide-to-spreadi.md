@@ -1,5 +1,5 @@
 ---
-title: "Silly Teachers Build Character - Funny Goose Teacher SEL Aesthetic Shirt: The Ultimate Guide to Spreading Positivity in the Classroom"
+title: "Silly Teachers Build Character - Funny Goose Teacher SEL Aesthetic Shirt: Spreading Positivity in the Classroom"
 slug: "silly-teachers-build-character-funny-goose-teacher-sel-aesthetic-shirt-the-ultimate-guide-to-spreadi"
 description: "Are you a teacher looking for a fun and creative way to build character in your students? Look no further than the Silly Teachers Build Character - Funny Goose "
 category: "T-Shirts"

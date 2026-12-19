@@ -1,5 +1,5 @@
 ---
-title: "The Definitive Guide to Vintage 90s T-Shirt Brands: From Thrift Store Grails to Investment Assets"
+title: "Vintage 90s T-Shirt Brands (2026 Guide)"
 slug: "the-definitive-guide-to-vintage-90s-t-shirt-brands-from-thrift-store-grails-to-investment-assets"
 description: "Walk into any high-end boutique in SoHo or Silver Lake today, and you’ll likely see a faded, cracked Nirvana tee behind glass with a price tag exceeding."
 category: "Vintage & Retro"

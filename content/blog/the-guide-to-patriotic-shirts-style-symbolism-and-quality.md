@@ -1,5 +1,5 @@
 ---
-title: "The Guide to Patriotic Shirts: Style, Symbolism, and Quality"
+title: "Patriotic Shirts: Style, Symbolism, and Quality"
 slug: "the-guide-to-patriotic-shirts-style-symbolism-and-quality"
 description: "In the world of fashion, few items carry as much weight, history, and personal sentiment as patriotic shirts."
 category: "Style Guides"

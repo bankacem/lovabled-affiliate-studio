@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Father’s Day T-Shirts: Trends, Personalization, and Gift Ideas"
+title: "Father’s Day T-Shirts: Trends, Personalization, and Gift Ideas"
 slug: "the-ultimate-guide-to-fathers-day-t-shirts-trends-personalization-and-gift-ideas"
 description: "Every year, as June approaches, millions of people face the same dilemma: what do you get the man who says he \\\"doesn't need anything\\\"?"
 category: "Gifts"

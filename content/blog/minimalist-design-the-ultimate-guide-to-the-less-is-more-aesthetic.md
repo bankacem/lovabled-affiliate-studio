@@ -1,5 +1,5 @@
 ---
-title: "Minimalist Design: The Ultimate Guide to the ‘Less is More’ Aesthetic"
+title: "Minimalist Design: the ‘Less is More’ Aesthetic"
 slug: "minimalist-design-the-ultimate-guide-to-the-less-is-more-aesthetic"
 description: "\"Minimalist Design: The Ultimate Guide to the ‘Less is More’ Aesthetic"
 category: "Design & AI Tools"
