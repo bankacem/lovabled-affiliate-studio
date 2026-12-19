@@ -30,8 +30,13 @@ router.delete("/seo/auto-link-keywords/:id", requireAdmin, async (req: Request, 
 });
 
 router.get("/seo/article-templates", async (_req: Request, res: Response) => {
-  const templates = await db.select().from(articleTemplatesTable).orderBy(desc(articleTemplatesTable.created_at));
-  res.json(templates);
+  try {
+    const templates = await db.select().from(articleTemplatesTable).orderBy(desc(articleTemplatesTable.created_at));
+    res.json(templates);
+  } catch (err) {
+    console.error("[seo] failed to load article templates:", err instanceof Error ? err.message : err);
+    res.status(503).json({ error: "Database temporarily unavailable" });
+  }
 });
 
 router.post("/seo/article-templates", requireAdmin, async (req: Request, res: Response) => {
@@ -40,8 +45,13 @@ router.post("/seo/article-templates", requireAdmin, async (req: Request, res: Re
 });
 
 router.get("/seo/generation-batches", async (_req: Request, res: Response) => {
-  const batches = await db.select().from(generationBatchesTable).orderBy(desc(generationBatchesTable.created_at));
-  res.json(batches);
+  try {
+    const batches = await db.select().from(generationBatchesTable).orderBy(desc(generationBatchesTable.created_at));
+    res.json(batches);
+  } catch (err) {
+    console.error("[seo] failed to load generation batches:", err instanceof Error ? err.message : err);
+    res.status(503).json({ error: "Database temporarily unavailable" });
+  }
 });
 
 router.post("/seo/generation-batches", requireAdmin, async (req: Request, res: Response) => {
