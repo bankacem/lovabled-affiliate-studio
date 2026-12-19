@@ -94,7 +94,7 @@ async function fetchAll(table) {
   }
 }
 
-const staticRoutes = ["/", "/about", "/blog", "/designs", "/privacy-policy", "/contact"];
+const staticRoutes = ["/", "/about", "/blog", "/designs", "/tools/etsy-pod-profit-calculator", "/privacy-policy", "/contact"];
 
 // Blog posts come from the GitHub-committed markdown in /content/blog — never
 // from the database — so a backend outage can never empty the sitemap again.

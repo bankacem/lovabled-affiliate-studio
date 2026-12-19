@@ -22,6 +22,7 @@ const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const Contact = lazy(() => import("./pages/Contact"));
 const Admin = lazy(() => import("./pages/Admin"));
 const Studio = lazy(() => import("./pages/Studio"));
+const EtsyPodCalculator = lazy(() => import("./pages/EtsyPodCalculator"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const SUPPORTED_LANGS = new Set(["en", "ar", "es", "fr"]);
@@ -72,6 +73,7 @@ const App = () => (
                   <Route path="/contact" element={<Contact />} />
                   <Route path="/admin" element={<Admin />} />
                   <Route path="/studio" element={<Studio />} />
+                  <Route path="/tools/etsy-pod-profit-calculator" element={<EtsyPodCalculator />} />
 
                   {/* Multi-language Prefixed Routes */}
                   <Route path="/:lang" element={<LangGuard element={<Index />} />} />
