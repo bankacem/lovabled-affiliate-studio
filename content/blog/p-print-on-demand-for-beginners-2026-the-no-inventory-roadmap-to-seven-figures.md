@@ -74,11 +74,11 @@ read_time: "9 min read"
       <li><strong>Find the practical gap:</strong> look for missing sizes, understated designs, local references, accessible garment choices, gift-ready packaging, or clearer fit information.</li>
       <li><strong>Test a small collection:</strong> create three to five related designs on one or two products. A coherent collection is easier to photograph, explain, and evaluate than dozens of unrelated uploads.</li>
     </ol>
-    <p>Seasonal products can work, but plan backward from the buyer’s date and prepare your artwork early using our guide on <a href="/blog/the-ultimate-guide-to-designing-your-own-t-shirt-online-from-concept-to-closet">how to design your own T-shirt online</a>. Uploading a holiday design when production and delivery windows are already tight creates avoidable refunds. For evergreen demand, pair a seasonal design with a year-round audience or use an occasion calendar to plan several weeks ahead.</p>
+    <p>Seasonal products can work, but plan backward from the buyer’s date. Uploading a holiday design when production and delivery windows are already tight creates avoidable refunds. For evergreen demand, pair a seasonal design with a year-round audience or use an occasion calendar to plan several weeks ahead.</p>
   </section>
   <section id="product-and-design">
     <h2>Choose products and prepare artwork</h2>
-    <p>Start with a product that matches the buying reason. Apparel works for identity and community; posters and stationery can suit home décor or creators; mugs and totes can make accessible gift products. Do not assume that a design that works on a shirt will work on a mug or dark garment. Placement, contrast, printable area, fabric texture, and color management change by product.</p>
+    <p>Start with a product that matches the buying reason. Apparel works for identity and community; posters and stationery can suit home décor or creators; mugs and totes can make accessible gift products. Do not assume that a design that works on a shirt will work on a mug or dark garment. Placement, contrast, printable area, fabric texture, and color management change by product. If you are preparing your first apparel graphics, follow our step-by-step guide on <a href="/blog/the-ultimate-guide-to-designing-your-own-t-shirt-online-from-concept-to-closet">how to design your own T-shirt online</a>.</p>
     <h3>Artwork checklist</h3>
     <ul>
       <li>Use the provider’s current print template and required file dimensions.</li>
