@@ -141,3 +141,6 @@ read_time: "7 min read"
     <p>Boat necks, off-shoulder styles, and wide square necklines all draw strong horizontal lines exactly where you don't want them. High crew necks aren't terrible but do nothing to balance width.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-fourth-of-july-shirts-style-trends-and-shopping-tips">Fourth of July Shirts: Style, Trends, and Shopping Tips</a></li></ul>

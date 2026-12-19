@@ -119,3 +119,6 @@ read_time: "7 min read"
 
   <p>Looking for V-neck designs with actual personality for when the undershirt comes off? <a href="/designs">Browse the full designs collection</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

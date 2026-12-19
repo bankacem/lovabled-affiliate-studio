@@ -185,3 +185,6 @@ read_time: "8 min read"
 
 <p>Pair the gift with something wearable: see our <a href="/blog/mothers-day-shirt-ideas-2026-the-ultimate-guide-to-trends-tech-and-timeless-gifts" class="internal-link">Mother's Day shirts guide</a>, or browse everyday designs on our <a href="/designs" class="internal-link">designs page</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

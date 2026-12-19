@@ -233,3 +233,6 @@ read_time: "8 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/performance-and-identity-the-professional-guide-to-custom-team-shirts-for-sports">Custom Team Sports Shirts: How to Design & Order in Bulk</a></li></ul>

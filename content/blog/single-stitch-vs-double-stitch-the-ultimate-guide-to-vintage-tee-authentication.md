@@ -245,3 +245,6 @@ read_time: "5 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/why-kindness-is-cool-retro-style-apparel-is-dominating-modern-streetwear">Kindness Retro Apparel Trend (2026)</a></li></ul>

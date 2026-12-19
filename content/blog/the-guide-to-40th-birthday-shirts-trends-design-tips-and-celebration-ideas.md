@@ -179,3 +179,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-vintage-1998-birthday-shirts">Vintage 1998 Birthday Shirts</a></li></ul>

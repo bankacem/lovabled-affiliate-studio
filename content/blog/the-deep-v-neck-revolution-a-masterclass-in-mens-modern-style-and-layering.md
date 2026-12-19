@@ -193,3 +193,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-tank-tops-style-fit-and-performance">Are Tank Tops Supposed to Be Loose or Tight? (2026)</a></li></ul>

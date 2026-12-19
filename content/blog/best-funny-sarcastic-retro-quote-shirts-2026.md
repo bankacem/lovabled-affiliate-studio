@@ -88,3 +88,6 @@ read_time: "5 min read"
     </ul>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/funny-animal-sci-fi-graphic-tees-2026">Funny Animal & Sci-Fi Graphic Tees (2026): Dog, Raccoon & Cat Picks</a></li></ul>

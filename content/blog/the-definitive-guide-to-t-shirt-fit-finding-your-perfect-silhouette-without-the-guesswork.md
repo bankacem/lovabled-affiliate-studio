@@ -157,3 +157,6 @@ read_time: "9 min read"
 
   <p>Ready to put fit knowledge into practice? <a href="/designs">Browse the designs collection</a> and pair this guide with our <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery">V-neck fit guide</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-v-neck-workout-shirt-why-performance-meets-style-in-modern-activewear">Best V-Neck Workout Shirts for Training: Fabric, Fit & Depth Guide</a></li></ul>

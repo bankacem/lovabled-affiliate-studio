@@ -178,3 +178,6 @@ read_time: "9 min read"
 
 <p>Looking for more options? <a href="/designs">Browse the full designs collection</a> — new holiday artwork is added regularly.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-honeymoon-shirts-from-airport-chic-to-tropical-elegance">Honeymoon Shirts: From Airport Chic to Tropical Elegance</a></li></ul>

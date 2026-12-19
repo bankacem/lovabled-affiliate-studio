@@ -38,3 +38,6 @@ read_time: "6 min read"
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-modern-grooms-guide-to-casual-groomsmen-shirts-ditching-the-tux-without-losing-the-style">The Modern Groom’s Guide to Casual Groomsmen Shirts: Ditching the Tux Without Losing the Style</a></li></ul>

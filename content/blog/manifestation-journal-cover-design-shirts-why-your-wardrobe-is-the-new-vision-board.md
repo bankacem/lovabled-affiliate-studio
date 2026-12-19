@@ -183,3 +183,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-anti-statement-why-ironic-t-shirt-designs-rule-modern-fashion">Best Ironic T-Shirt Designs 2026: Funny & Sarcastic Styles</a></li></ul>

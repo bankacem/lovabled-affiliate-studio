@@ -140,3 +140,6 @@ read_time: "8 min read"
 </div>
 </div>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-easter-shirts-trends-styling-tips-and-shopping-secrets">Easter Shirts: Trends, Styling Tips, and Shopping Secrets</a></li></ul>

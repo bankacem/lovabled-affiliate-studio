@@ -192,3 +192,6 @@ read_time: "8 min read"
 
   <p>Related reading: <a href="/blog/the-psychology-of-irony-why-funny-gym-shirts-are-the-ultimate-motivation-hack">funny gym shirts</a>, <a href="/blog/line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny">where the line is on edgy humor</a>, and the <a href="/designs">design collection</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-choosing-the-perfect-new-years-eve-shirt-style-fit-and-fabric">New Year's Eve Shirts: Style, Fit & Fabric (2026)</a></li></ul>

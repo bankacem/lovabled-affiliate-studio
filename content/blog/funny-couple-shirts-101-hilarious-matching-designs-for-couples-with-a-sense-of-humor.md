@@ -155,3 +155,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-fray-how-to-age-a-new-t-shirt-to-look-decades-old">How to Make a New T-Shirt Look Old and Worn: Easy DIY Methods</a></li></ul>

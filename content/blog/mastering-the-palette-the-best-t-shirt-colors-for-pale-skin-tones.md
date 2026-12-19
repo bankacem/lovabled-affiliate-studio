@@ -190,3 +190,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-freelancers-guide-to-the-pajama-shirt-professionalism-meets-total-comfort">The Freelancer’s Guide to the \</a></li></ul>

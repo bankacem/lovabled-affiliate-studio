@@ -202,3 +202,6 @@ read_time: "8 min read"
 </div>
 </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-playbook-for-custom-school-spirit-shirts-quality-comfort-and-community">The Ultimate Playbook for Custom School Spirit Shirts: Quality, Comfort, and Community</a></li></ul>

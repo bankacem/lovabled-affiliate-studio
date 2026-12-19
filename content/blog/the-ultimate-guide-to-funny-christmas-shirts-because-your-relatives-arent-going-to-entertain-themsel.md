@@ -203,3 +203,6 @@ read_time: "8 min read"
 
 <p>For the full Christmas picture — trends, styling, and where to shop beyond the funny stuff — see our <a href="/blog/the-guide-to-christmas-t-shirts-trends-styling-and-shopping-tips">Christmas t-shirts guide</a>. And if you're building a whole holiday wardrobe, <a href="/designs">browse our designs collection</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

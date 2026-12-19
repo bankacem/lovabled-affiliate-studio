@@ -190,3 +190,6 @@ read_time: "9 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-nurse-appreciation-gifts-beyond-the-stethoscope">Nurse Appreciation Gifts Beyond the Stethoscope</a></li></ul>

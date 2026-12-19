@@ -171,3 +171,6 @@ read_time: "10 min read"
 <li><a href="/blog/the-plastic-free-revolution-why-sustainability-awareness-tote-bags-are-the-new-corporate-gold-standa" class="internal-link">Sustainable Tote Bags: Eco Materials, Certifications &amp; Buying Guide</a></li>
 </ul>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

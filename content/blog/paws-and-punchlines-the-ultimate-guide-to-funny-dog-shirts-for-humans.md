@@ -194,3 +194,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-dog-christmas-shirts-styles-sizing-and-gift-ideas">Dog Christmas Shirts: Styles, Sizing & Gift Ideas — The 2026 Guide</a></li></ul>

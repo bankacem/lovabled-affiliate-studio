@@ -42,3 +42,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/nurse-valentines-day-heart-cute-pink-rn-pediatric-nursing-tee-a-symbol-of-love-and-care">Cute Nurse Valentine's Day Shirts: Pink RN Tees (2026)</a></li></ul>

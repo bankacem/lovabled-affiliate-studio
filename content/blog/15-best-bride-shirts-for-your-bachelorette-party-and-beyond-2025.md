@@ -38,3 +38,6 @@ read_time: "6 min read"
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/20-creative-gender-reveal-shirts-for-an-unforgettable-announcement">Gender Reveal Shirts: 20 Ideas for a Memorable Announcement</a></li></ul>

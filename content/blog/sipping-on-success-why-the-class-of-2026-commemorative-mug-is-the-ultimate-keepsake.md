@@ -181,3 +181,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-birthday-queen-shirts-how-to-own-your-spotlight">Birthday Queen Shirts: How to Own Your Spotlight</a></li></ul>

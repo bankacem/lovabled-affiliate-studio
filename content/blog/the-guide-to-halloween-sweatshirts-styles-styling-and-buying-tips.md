@@ -146,3 +146,6 @@ read_time: "9 min read"
     <p>In most workplaces with a relaxed dress code, yes — especially embroidered-look or minimalist designs. Pair with a blazer and dark trousers to keep it polished. When in doubt, the smaller and subtler the graphic, the safer the choice.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/unveiling-the-power-of-protest-pro-democracy-in-memoriam-stamp-retro-anti-fascism-resist-tee">Pro-Democracy Graphic Shirts: Meaningful Design Ideas</a></li></ul>

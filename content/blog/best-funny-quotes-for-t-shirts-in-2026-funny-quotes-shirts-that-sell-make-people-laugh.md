@@ -233,3 +233,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/matching-friend-shirts-the-ultimate-guide-to-friendship-fashion-in-2024">Matching Friend Shirts: Ideas for Group Style</a></li></ul>

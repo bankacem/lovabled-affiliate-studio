@@ -52,3 +52,6 @@ read_time: "7 min read"
   ]
 }
 </script>
+
+<h3>Related Reading</h3>
+<ul></ul>

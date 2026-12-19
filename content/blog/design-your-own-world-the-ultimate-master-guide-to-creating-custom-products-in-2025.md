@@ -38,3 +38,6 @@ read_time: "7 min read"
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/modern-design-the-ultimate-guide-to-aesthetics-and-functionality">Modern Design: A Practical Guide to Aesthetics and Functionality</a></li></ul>

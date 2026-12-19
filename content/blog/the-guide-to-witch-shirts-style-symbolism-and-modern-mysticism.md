@@ -118,3 +118,6 @@ read_time: "8 min read"
     <p>There's no universal rule, but closed-practice and initiatory symbols aren't yours to wear. Stick to widely shared imagery — moons, stars, botanicals, moths — and you'll stay on comfortable ground.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

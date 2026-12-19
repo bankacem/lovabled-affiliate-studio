@@ -38,3 +38,6 @@ read_time: "7 min read"
       </div>
     </div>
   </section>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-choosing-the-perfect-bride-to-be-shirt-say-yes-to-the-best-style">Choosing the Perfect Bride-to-Be Shirt: Say Yes to the Best Style</a></li></ul>

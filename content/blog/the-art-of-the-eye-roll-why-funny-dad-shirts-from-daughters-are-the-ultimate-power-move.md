@@ -207,3 +207,6 @@ read_time: "8 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-super-dad-shirts-celebrating-every-fathers-inner-hero">Super Dad Shirts: Celebrating Every Father’s Inner Hero</a></li></ul>

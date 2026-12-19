@@ -232,3 +232,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-guide-to-birthday-boy-shirts-trends-themes-and-styling-tips">Birthday Boy Shirts: Trends, Themes, and Styling Tips</a></li></ul>

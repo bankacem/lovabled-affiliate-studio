@@ -149,3 +149,6 @@ read_time: "6 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-art-of-the-perfect-fit-how-to-make-a-shirt-smaller-without-touching-a-needle">How to Make a Shirt Smaller Without Sewing: 5 Easy Methods</a></li></ul>

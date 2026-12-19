@@ -175,3 +175,6 @@ read_time: "8 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/level-24-unlocked-the-ultimate-guide-to-the-24th-birthday-gamer-shirt-trend">Level 24 Unlocked: Birthday Gamer Shirt Ideas</a></li></ul>

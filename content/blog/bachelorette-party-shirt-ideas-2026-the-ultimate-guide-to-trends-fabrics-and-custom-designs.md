@@ -209,3 +209,6 @@ read_time: "9 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-maid-of-honor-shirt-ideas-style-trends-and-etiquette">Maid of Honor Shirt Ideas: Style, Trends, and Etiquette</a></li></ul>

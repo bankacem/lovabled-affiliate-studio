@@ -177,3 +177,6 @@ read_time: "6 min read"
     <p>Let her. The coordinated approach (same palette, different designs) was made for exactly this — she gets her pick, you still get the photo.</p>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

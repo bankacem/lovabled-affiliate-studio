@@ -189,3 +189,6 @@ read_time: "10 min read"
 </div></div>
 </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-vintage-2009-birthday-shirts">Vintage 2009 Birthday Shirts</a></li></ul>

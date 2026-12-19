@@ -147,3 +147,6 @@ read_time: "9 min read"
 <h3>How do I know if my design idea will sell?</h3>
 <p>Run it through the four questions: a specific who, a real moment, a clear message, and a current style. Designs with a built-in buyer and occasion consistently outperform graphics made first and marketed second.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>

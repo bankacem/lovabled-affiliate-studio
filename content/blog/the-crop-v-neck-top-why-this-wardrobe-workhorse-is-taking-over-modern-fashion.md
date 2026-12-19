@@ -170,3 +170,6 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/the-ultimate-guide-to-labrador-retriever-shirts-style-material-and-durability-for-lab-lovers">Labrador Retriever Shirts (2026 Guide)</a></li></ul>

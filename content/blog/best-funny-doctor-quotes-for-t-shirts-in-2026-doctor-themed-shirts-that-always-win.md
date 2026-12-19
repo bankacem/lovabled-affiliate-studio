@@ -160,3 +160,6 @@ read_time: "5 min read"
   </section>
 
 </article>
+
+<h3>Related Reading</h3>
+<ul><li><a href="/blog/cracking-the-dress-code-the-definitive-guide-to-rehearsal-dinner-shirts">Rehearsal Dinner Shirts: A Practical Dress Code Guide</a></li></ul>

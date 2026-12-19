@@ -183,3 +183,6 @@ read_time: "8 min read"
 
   <p>Shopping for more mom-gift ideas? Browse our <a href="/blog/mothers-day-shirt-ideas-2026-the-ultimate-guide-to-trends-tech-and-timeless-gifts">Mother's Day shirt ideas</a> or <a href="/designs">the full designs collection</a>.</p>
 </article>
+
+<h3>Related Reading</h3>
+<ul></ul>
