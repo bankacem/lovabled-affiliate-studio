@@ -10,7 +10,20 @@ if (!process.env.DATABASE_URL) {
   );
 }
 
-export const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const poolMax = Number(process.env.DB_POOL_MAX);
+
+export const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+  max: Number.isFinite(poolMax) && poolMax > 0 ? poolMax : 5,
+  idleTimeoutMillis: 10_000,
+  connectionTimeoutMillis: 5_000,
+  query_timeout: 8_000,
+});
+
+pool.on("error", (err) => {
+  console.error("[db] unexpected idle client error:", err?.message || err);
+});
+
 export const db = drizzle(pool, { schema });
 
 export * from "./schema";
