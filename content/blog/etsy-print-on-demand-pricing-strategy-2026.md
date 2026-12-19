@@ -18,7 +18,7 @@ read_time: "9 min read"
     <h2>How to Calculate Your Real Etsy Print-on-Demand Profit</h2>
     <p>Pricing a print-on-demand product on Etsy is not simply a matter of checking what other sellers charge and choosing a similar number. Your selling price must cover production, shipping, marketplace fees, advertising, discounts, and the occasional order problem.</p>
     <p>A T-shirt that sells for $24.99 may look profitable until you subtract the print provider&apos;s fulfillment charge and Etsy&apos;s fees. The same product can produce a very different result when an order comes through Offsite Ads or when you offer a discount.</p>
-    <p>This guide explains how US-based Etsy sellers can calculate their actual print-on-demand profit, choose sustainable prices, and avoid common pricing mistakes.</p>
+    <p>This guide explains how US-based Etsy sellers—including beginners <a href="/blog/zero-capital-high-style-how-to-start-a-t-shirt-business-with-no-money-in-2024">starting a T-shirt business with $0</a>—can calculate their actual print-on-demand profit, choose sustainable prices, and avoid common pricing mistakes.</p>
     <p><strong>Important:</strong> All product costs in the examples are illustrative assumptions, not guaranteed Printify or Printful quotes. Check your provider&apos;s live price for the exact product, size, print location, and US shipping destination before publishing a listing.</p>
   </div>
 

@@ -67,7 +67,7 @@ read_time: "12 min read"
   <h2>Your 30-Day Etsy POD Launch Plan</h2>
   <ol>
     <li><strong>Days 1–5 (Niche &amp; Blank Selection):</strong> Pick ONE primary niche from the table above and choose your hero blank using our <a href="/blog/bella-canvas-3001-vs-gildan-5000-vs-comfort-colors-1717">2026 blank T-shirt comparison</a>.</li>
-    <li><strong>Days 6–15 (Design &amp; Pricing):</strong> Publish 20 cohesive, high-contrast listings (4500x5400 px, 300 DPI) priced for a 35%+ margin using our <a href="/blog/etsy-print-on-demand-pricing-strategy-2026">Etsy Pricing Formula</a>.</li>
+    <li><strong>Days 6–15 (Design &amp; Pricing):</strong> Create 20 cohesive, high-contrast designs using our <a href="/blog/ai-t-shirt-design-how-to-use-artificial-intelligence-to-build-a-profitable-apparel-brand">AI T-shirt design workflow</a>, then publish them as listings (4500x5400 px, 300 DPI) priced for a 35%+ margin using our <a href="/blog/etsy-print-on-demand-pricing-strategy-2026">Etsy Pricing Formula</a>.</li>
     <li><strong>Days 16–22 (Mockups &amp; Samples):</strong> Order 1–2 physical samples from your fulfillment partner (<a href="/blog/printful-vs-printify-vs-gelato-2026">Printful vs Printify vs Gelato</a>) and shoot clean lifestyle photos.</li>
     <li><strong>Days 23–30 (Data-Driven Iteration):</strong> Review Etsy Search Analytics for impressions and clicks; double down on the top 3 sub-themes that earn favorites and add-to-carts.</li>
   </ol>
