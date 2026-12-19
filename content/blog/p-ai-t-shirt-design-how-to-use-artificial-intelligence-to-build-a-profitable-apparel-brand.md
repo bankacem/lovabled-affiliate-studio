@@ -40,7 +40,7 @@ read_time: "5 min read"
 
   <section id="ai-apparel-stack-2026">
     <h2>2026 AI Apparel Brand Stack: From Prompt to Print-Ready Shirt</h2>
-    <p>Raw AI art rarely sells on its own in 2026—winning brands pair AI generation with human typography, vector cleanup, and heavyweight blanks:</p>
+    <p>Raw AI art rarely sells on its own in 2026—winning brands pair AI generation with human typography (see our <a href="/blog/unleash-your-creativity-a-comprehensive-canva-t-shirt-design-tutorial">Canva T-shirt design tutorial</a>), vector cleanup, and heavyweight blanks:</p>
     <div style="overflow-x:auto;">
       <table>
         <thead>

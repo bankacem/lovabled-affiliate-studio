@@ -49,7 +49,7 @@ read_time: "9 min read"
 <p>Christmas tee design falls into four broad camps. Each one below is illustrated with a real, purchasable design from an independent store — not a mockup, not a stock photo.</p>
 
 <h3>1. Funny: The Office-Party Weapon</h3>
-<p>Humor is the biggest category in Christmas tees, and the best funny designs balance cleverness with accessibility — the joke should land without needing explanation. Self-deprecating holiday exhaustion humor ("I'm tired," "jingle all the way... barely") works across generations, which matters at mixed-age gatherings.</p>
+<p>Humor is the biggest category in Christmas tees, and the best funny designs balance cleverness with accessibility — the joke should land without needing explanation. Self-deprecating holiday exhaustion humor ("I'm tired," "jingle all the way... barely") works across generations, which matters at mixed-age gatherings. For colder weather, you can also explore our guide to <a href="/blog/the-guide-to-christmas-sweatshirts-and-hoodies-styles-styling-and-buying-tips">Christmas sweatshirts and hoodies</a>.</p>
 <div style="border:1px solid #e5e7eb;border-radius:12px;padding:20px;margin:24px 0;display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:#fafafa;">
   <a href="https://www.redbubble.com/i/t-shirt/Deck-These-Halls-Funny-Christmas-I-m-Tired-Xmas-Gift-by-rengone/175935062/lrcw" rel="nofollow" target="_blank" style="flex:0 0 200px;">
     <img src="https://ih1.redbubble.net/image.5997171318.5062/flat,750x,075,f-pad,750x1000,f8f8f8.jpg" alt="Deck These Halls funny tired Christmas tee design" style="width:200px;height:200px;object-fit:cover;border-radius:8px;" loading="lazy" />

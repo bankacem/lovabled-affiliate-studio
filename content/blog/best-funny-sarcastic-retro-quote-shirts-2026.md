@@ -16,7 +16,7 @@ read_time: "5 min read"
 <article>
   <div class="summary">
     <h2>Quick Picks: 3 Bold Sarcastic &amp; Witty Tees for 2026</h2>
-    <p>Clean, punchy typography that gets a laugh in under two seconds is the secret behind every great sarcastic t-shirt. Here are three standout quote tees for 2026.</p>
+    <p>Clean, punchy typography that gets a laugh in under two seconds is the secret behind every great sarcastic t-shirt. If you want to explore the broader aesthetic behind these designs, see our guide to <a href="/blog/the-fine-line-of-funny-a-deep-dive-into-dark-humor-designs-and-market-trends">dark humor t-shirt trends</a>. Here are three standout quote tees for 2026.</p>
   </div>
 
   <section id="bad-influence-club">

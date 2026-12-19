@@ -78,7 +78,7 @@ read_time: "9 min read"
   </section>
   <section id="product-and-design">
     <h2>Choose products and prepare artwork</h2>
-    <p>Start with a product that matches the buying reason. Apparel works for identity and community; posters and stationery can suit home décor or creators; mugs and totes can make accessible gift products. Do not assume that a design that works on a shirt will work on a mug or dark garment. Placement, contrast, printable area, fabric texture, and color management change by product.</p>
+    <p>Start with a product that matches the buying reason. Apparel works for identity and community; posters and stationery can suit home décor or creators; mugs and totes can make accessible gift products. Do not assume that a design that works on a shirt will work on a mug or dark garment. Placement, contrast, printable area, fabric texture, and color management change by product. If you are preparing your first apparel graphics, follow our step-by-step guide on <a href="/blog/the-ultimate-guide-to-designing-your-own-t-shirt-online-from-concept-to-closet">how to design your own T-shirt online</a>.</p>
     <h3>Artwork checklist</h3>
     <ul>
       <li>Use the provider’s current print template and required file dimensions.</li>
