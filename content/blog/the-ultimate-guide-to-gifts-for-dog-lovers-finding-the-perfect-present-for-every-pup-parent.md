@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Gifts for Dog Lovers: Finding the Perfect Present for Every Pup Parent"
+title: "Gifts for Dog Lovers: Finding the Perfect Present for Every Pup Parent"
 slug: "the-ultimate-guide-to-gifts-for-dog-lovers-finding-the-perfect-present-for-every-pup-parent"
 description: "Finding a gift for a dog lover isn't actually about the dog. It’s about acknowledging a person's identity."
 category: "Gifts"

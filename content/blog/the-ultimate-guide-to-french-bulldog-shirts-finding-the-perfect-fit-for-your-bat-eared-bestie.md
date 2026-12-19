@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to French Bulldog Shirts: Finding the Perfect Fit for Your Bat-Eared Bestie"
+title: "French Bulldog Shirts: Finding the Perfect Fit for Your Bat-Eared Bestie"
 slug: "the-ultimate-guide-to-french-bulldog-shirts-finding-the-perfect-fit-for-your-bat-eared-bestie"
 description: "Walk into any dog park and you'll likely see a Frenchie sporting a trendy hoodie or a striped tee."
 category: "Style Guides"

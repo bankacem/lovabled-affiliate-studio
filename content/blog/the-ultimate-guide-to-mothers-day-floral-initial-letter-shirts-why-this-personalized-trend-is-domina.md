@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Mother’s Day Floral Initial Letter Shirts: Why This Personalized Trend is Dominating 2026"
+title: "Mother’s Day Floral Initial Letter Shirts (2026 Guide)"
 slug: "the-ultimate-guide-to-mothers-day-floral-initial-letter-shirts-why-this-personalized-trend-is-domina"
 description: "Every year, the same dilemma resurfaces: how do you find a Mother's Day gift that feels deeply personal without being overly sentimental or, frankly, cheesy?"
 category: "T-Shirts"

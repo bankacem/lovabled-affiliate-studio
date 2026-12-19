@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Vintage 2008 Birthday Shirts"
+title: "Vintage 2008 Birthday Shirts"
 slug: "the-ultimate-guide-to-vintage-2008-birthday-shirts"
 description: "Discover the best vintage 2008 birthday shirts for celebrating your special milestone."
 category: "Birthdays & Parties"

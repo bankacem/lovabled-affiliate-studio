@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Designing Your Own Custom Hoodies"
+title: "Designing Your Own Custom Hoodies"
 slug: "the-ultimate-guide-to-designing-your-own-custom-hoodies"
 description: "Design custom hoodies from concept to print with practical guidance on artwork, sizing, colors, fabric choices, placement, mockups, and preparing."
 category: "Hoodies & Sweatshirts"

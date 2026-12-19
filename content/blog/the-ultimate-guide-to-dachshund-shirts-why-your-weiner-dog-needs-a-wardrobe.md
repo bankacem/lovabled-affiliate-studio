@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Dachshund Shirts: Why Your Weiner Dog Needs a Wardrobe"
+title: "Dachshund Shirts: Why Your Weiner Dog Needs a Wardrobe"
 slug: "the-ultimate-guide-to-dachshund-shirts-why-your-weiner-dog-needs-a-wardrobe"
 description: "Living with a Dachshund is a unique experience. Whether you have a \\\"tweenie,\\\" a miniature, or a standard, you know these dogs are essentially 10."
 category: "T-Shirts"

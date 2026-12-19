@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Storing Vintage T-Shirts: Preserving Textile History"
+title: "Storing Vintage T-Shirts: Preserving Textile History"
 slug: "the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history"
 description: "Owning a 1980s Screen Stars single-stitch tee isn't just a fashion statement; it’s a custodial responsibility."
 category: "Vintage & Retro"

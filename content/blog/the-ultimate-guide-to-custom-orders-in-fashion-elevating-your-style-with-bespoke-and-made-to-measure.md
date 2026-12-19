@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Custom Orders in Fashion: Elevating Your Style with Bespoke and Made-to-Measure"
+title: "Custom Orders in Fashion (2026 Guide)"
 slug: "the-ultimate-guide-to-custom-orders-in-fashion-elevating-your-style-with-bespoke-and-made-to-measure"
 description: "In the world of fast fashion, the term \\\"custom order\\\" is often used loosely. However, for the discerning fashion enthusiast, understanding the."
 category: "Style Guides"

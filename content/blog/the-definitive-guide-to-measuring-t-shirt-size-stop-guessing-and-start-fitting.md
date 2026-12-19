@@ -1,5 +1,5 @@
 ---
-title: "The Definitive Guide to Measuring T-Shirt Size: Stop Guessing and Start Fitting"
+title: "Measuring T-Shirt Size: Stop Guessing and Start Fitting"
 slug: "the-definitive-guide-to-measuring-t-shirt-size-stop-guessing-and-start-fitting"
 description: "We’ve all been there: you order a \\\"Large\\\" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like."
 category: "Style Guides"

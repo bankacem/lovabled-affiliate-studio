@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Border Collie Shirts: Why Every Herding Enthusiast Needs One"
+title: "Border Collie Shirts: Why Every Herding Enthusiast Needs One"
 slug: "the-ultimate-guide-to-border-collie-shirts-why-every-herding-enthusiast-needs-one"
 description: "There is a specific kind of intensity that comes with owning a Border Collie. Often cited as the most intelligent dog breed in the world by canine."
 category: "T-Shirts"

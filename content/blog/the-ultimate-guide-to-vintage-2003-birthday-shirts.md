@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Vintage 2003 Birthday Shirts"
+title: "Vintage 2003 Birthday Shirts"
 slug: "the-ultimate-guide-to-vintage-2003-birthday-shirts"
 description: "Discover the best vintage 2003 birthday shirts for celebrating your special milestone."
 category: "Birthdays & Parties"

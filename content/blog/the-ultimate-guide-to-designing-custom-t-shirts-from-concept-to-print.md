@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Designing Custom T-Shirts: From Concept to Print"
+title: "Designing Custom T-Shirts: From Concept to Print"
 slug: "the-ultimate-guide-to-designing-custom-t-shirts-from-concept-to-print"
 description: "The Ultimate Guide to Designing Custom T-Shirts: From Concept to Print There is something undeniable about the power of a perfect t-shirt. It’s the uniform of "
 category: "Design & AI Tools"

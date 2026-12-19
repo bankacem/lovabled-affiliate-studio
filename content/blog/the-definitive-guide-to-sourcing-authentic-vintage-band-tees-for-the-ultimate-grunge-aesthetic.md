@@ -1,5 +1,5 @@
 ---
-title: "The Definitive Guide to Sourcing Authentic Vintage Band Tees for the Ultimate Grunge Aesthetic"
+title: "Sourcing Authentic Vintage Band Tees for the Ultimate Grunge Aesthetic"
 slug: "the-definitive-guide-to-sourcing-authentic-vintage-band-tees-for-the-ultimate-grunge-aesthetic"
 description: "Walk into any thrift store in Seattle or Brooklyn today, and you’ll see the ghost of 1991 staring back at you."
 category: "Vintage & Retro"

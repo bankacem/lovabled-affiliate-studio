@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Honeymoon Shirts: From Airport Chic to Tropical Elegance"
+title: "Honeymoon Shirts: From Airport Chic to Tropical Elegance"
 slug: "the-ultimate-guide-to-honeymoon-shirts-from-airport-chic-to-tropical-elegance"
 description: "After months—maybe even years—of grueling wedding planning, the honeymoon isn't just a vacation. It is a psychological reset."
 category: "T-Shirts"

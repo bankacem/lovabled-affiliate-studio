@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Corgi Shirts for Humans: Why These Loaf-Loving Designs are Dominating Fashion"
+title: "Corgi Shirts for Humans (2026 Guide)"
 slug: "the-ultimate-guide-to-corgi-shirts-for-humans-why-these-loaf-loving-designs-are-dominating-fashion"
 description: "Walk into any local coffee shop or dog park, and you are bound to spot the unmistakable silhouette of a Pembroke Welsh Corgi—if not the dog itself, then."
 category: "Design & AI Tools"

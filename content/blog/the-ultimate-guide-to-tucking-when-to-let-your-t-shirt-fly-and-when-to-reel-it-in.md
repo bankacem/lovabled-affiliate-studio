@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Tucking: When to Let Your T-Shirt Fly and When to Reel It In"
+title: "Tucking: When to Let Your T-Shirt Fly and When to Reel It In"
 slug: "the-ultimate-guide-to-tucking-when-to-let-your-t-shirt-fly-and-when-to-reel-it-in"
 description: "Style is rarely about the clothes themselves and almost always about the message they send. For decades, the tucked-in t-shirt was the hallmark of the."
 category: "T-Shirts"

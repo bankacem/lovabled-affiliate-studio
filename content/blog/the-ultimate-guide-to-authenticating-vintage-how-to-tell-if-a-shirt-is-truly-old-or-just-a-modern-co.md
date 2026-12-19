@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Authenticating Vintage: How to Tell if a Shirt is Truly Old or Just a Modern Copy"
+title: "Authenticating Vintage (2026 Guide)"
 slug: "the-ultimate-guide-to-authenticating-vintage-how-to-tell-if-a-shirt-is-truly-old-or-just-a-modern-co"
 description: "Walking into a thrift store or browsing an online marketplace can feel like a high-stakes scavenger hunt."
 category: "Vintage & Retro"

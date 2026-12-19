@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Guide to Just Married Shirts: How to Celebrate Your New Status in Style"
+title: "Just Married Shirts: How to Celebrate Your New Status in Style"
 slug: "the-ultimate-guide-to-just-married-shirts-how-to-celebrate-your-new-status-in-style"
 description: "Stepping out of the reception and into the world as a married unit is a surreal experience. While the wedding gown and tuxedo are the stars of the."
 category: "Weddings & Bridal"
