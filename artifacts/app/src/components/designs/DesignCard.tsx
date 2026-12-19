@@ -9,6 +9,16 @@ interface DesignCardProps {
 }
 
 export function DesignCard({ design, index = 0 }: DesignCardProps) {
+  if (
+    !design ||
+    typeof design.id !== "string" ||
+    !design.id.trim() ||
+    design.id === "undefined" ||
+    design.id === "null"
+  ) {
+    return null;
+  }
+
   const sourceLabel = design.source === "redbubble" ? "Redbubble" : design.source === "teepublic" ? "TeePublic" : null;
 
   return (

@@ -50,13 +50,23 @@ router.get("/designs", async (req: Request, res: Response) => {
 });
 
 router.get("/designs/:id", async (req: Request, res: Response) => {
+  const id = getParam(req, "id");
+  const isUuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id);
+
+  if (!isUuid) {
+    res.status(400).json({ error: "Invalid design ID" });
+    return;
+  }
+
   try {
-    const id = getParam(req, "id");
     const [design] = await db.select().from(designsTable).where(eq(designsTable.id, id));
-    if (!design) { res.status(404).json({ error: "Not found" }); return; }
+    if (!design) {
+      res.status(404).json({ error: "Not found" });
+      return;
+    }
     res.json(design);
   } catch {
-    res.status(404).json({ error: "Not found" });
+    res.status(503).json({ error: "Design service temporarily unavailable" });
   }
 });
 
