@@ -134,6 +134,3 @@ read_time: "8 min read"
 <p>No. Plain ceramic and glass are generally microwave-safe, but mugs with metallic inks, gold accents, or metal components should never go in a microwave. Check the product listing before microwaving any decorated mug.</p>
 </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

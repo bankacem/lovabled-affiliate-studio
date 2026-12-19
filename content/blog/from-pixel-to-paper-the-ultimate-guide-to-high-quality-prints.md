@@ -236,6 +236,3 @@ Here is a comprehensive, high-authority <a href="/blog/design-your-own-world-the
       </div>
     </div>
   </section>
-
-<h3>Related Reading</h3>
-<ul></ul>

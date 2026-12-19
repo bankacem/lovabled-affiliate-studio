@@ -199,6 +199,3 @@ read_time: "11 min read"
 <li><a href="/blog/the-teaching-is-my-superpower-tote-bag-why-this-simple-accessory-is-a-classroom-essential" class="internal-link">Teacher Tote Bags: What to Look For &amp; Gift Guide</a></li>
 </ul>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

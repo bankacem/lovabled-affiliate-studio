@@ -43,7 +43,7 @@ read_time: "5 min read"
 
     <p>What’s interesting is the "ironic cool" factor. In a world of high-fashion logos and hyper-serious branding, wearing a shirt that says <em>"I'm exhausted"</em> next to a picture of a car exhaust pipe serves as a social disarmer. It tells the world you don't take yourself too seriously. In my experience, these shirts act as the ultimate icebreaker. You can’t stand in line at a coffee shop wearing a "Hi Hungry, I'm Dad" shirt without someone acknowledging the audacity of your fashion choice.</p>
 
-    <p>From a sociological perspective, the "Dad Joke" represents a safe form of rebellion. It’s wholesome yet subversive. While fast fashion brands like <a href="#internal-link-h-m-analysis">H&M and Zara</a> occasionally dip their toes into humor, the real heart of this trend lies in independent print-on-demand creators who understand the nuance of a well-timed pun.</p>
+    <p>From a sociological perspective, the "Dad Joke" represents a safe form of rebellion. It’s wholesome yet subversive. While fast fashion brands like H&M and Zara occasionally dip their toes into humor, the real heart of this trend lies in independent print-on-demand creators who understand the nuance of a well-timed pun.</p>
   </section>
 
   <section id="design-trends">
@@ -118,7 +118,7 @@ read_time: "5 min read"
 
     <ul>
       <li><strong>The Punny Professional:</strong> Best for dads who work in tech or engineering. Think "I have a lot of potential" featuring a battery icon.</li>
-      <li><strong>The Outdoor Enthusiast:</strong> "I'm outdoorsy in that I like drinking wine on the patio." Pair this with a high-quality <a href="#internal-link-outdoor-gear">canvas hat</a> for the full effect.</li>
+      <li><strong>The Outdoor Enthusiast:</strong> "I'm outdoorsy in that I like drinking wine on the patio." Pair this with a high-quality canvas hat for the full effect.</li>
       <li><strong>The New Dad:</strong> "New to the Crew" or "Poop! There it is." These are sentimental but keep that necessary edge.</li>
     </ul>
 

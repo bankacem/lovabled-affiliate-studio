@@ -125,7 +125,7 @@ read_time: "5 min read"
     <p>The tag is often more important than the stitch. Look for brands like <strong>Screen Stars, Brockum, Giant, Winterland, or Blue Grape</strong>. These companies were the titans of the 80s and 90s merch world. If you see a modern "tear-away" tag or a printed-on neck label on a "single stitch" shirt, you’re looking at a modern reproduction from a mall brand like Urban Outfitters or H&M.</p>
 
     <h3>2. Fabric Composition</h3>
-    <p>True vintage <a href="/blog/the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> the 70s and 80s were rarely 100% heavy cotton. They were often "50/50" blends (50% polyester, 50% cotton). This blend is what gives vintage shirts that incredibly soft, thin, and slightly sheer drape. If the shirt is heavy, stiff, and "beefy," but has a single stitch, be skeptical. It could be a modern blank made to look old.</p>
+    <p>True vintage <a href="/blog/the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move"><a href="/blog/the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a></a> the 70s and 80s were rarely 100% heavy cotton. They were often "50/50" blends (50% polyester, 50% cotton). This blend is what gives vintage shirts that incredibly soft, thin, and slightly sheer drape. If the shirt is heavy, stiff, and "beefy," but has a single stitch, be skeptical. It could be a modern blank made to look old.</p>
 
     <h3>3. The Graphic Print (Screen Printing)</h3>
     <p>Old-school screen printing has a different texture. On genuine vintage pieces, the ink often "cracks" in a very specific, fine-lined pattern known as "craquelure." Modern digital prints (DTG) don't do this; they either fade away entirely or peel off in large plastic-like chunks. ومن زاوية أخرى مكملة, many vintage shirts used "plastisol" ink which sits on top of the fabric, whereas modern cheap prints often feel like they are "dyed" into the fabric with no texture at all.</p>
@@ -186,6 +186,3 @@ read_time: "5 min read"
     </div>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

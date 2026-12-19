@@ -111,6 +111,3 @@ read_time: "8 min read"
     <p>Occult minimal if you want year-round wear, pastel goth if you want October maximum impact with minimum risk. Both are forgiving on fit and easy to style.</p>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

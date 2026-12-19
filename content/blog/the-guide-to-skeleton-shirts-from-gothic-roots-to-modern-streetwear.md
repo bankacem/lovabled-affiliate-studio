@@ -103,6 +103,3 @@ read_time: "8 min read"
     <p>Independent artists on print-on-demand marketplaces produce the widest range — anatomical illustrations, gothic romance pieces and skate-inspired graphics that mass retailers don't carry. Our <a href="/blog/the-guide-to-halloween-t-shirts-trends-styling-and-shopping-tips">Halloween t-shirts guide</a> features several specific picks.</p>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

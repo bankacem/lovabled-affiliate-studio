@@ -142,6 +142,3 @@ read_time: "8 min read"
     <p>Browse the full collection on our <a href="/designs">designs page</a>.</p>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

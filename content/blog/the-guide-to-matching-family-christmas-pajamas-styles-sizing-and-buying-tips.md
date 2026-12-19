@@ -91,6 +91,3 @@ read_time: "9 min read"
 <p>Yes, especially if you choose a winter print such as snowflakes or stars rather than a design that only reads as Christmas.</p>
 </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

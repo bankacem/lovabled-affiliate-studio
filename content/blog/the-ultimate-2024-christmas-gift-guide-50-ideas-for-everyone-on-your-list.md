@@ -176,6 +176,3 @@ read_time: "12 min read"
 
 <p>For party-wear ideas to go with your gifts, see our <a href="/blog/holiday-party-tees-why-looking-festive-doesnt-have-to-mean-wearing-a-scratchy-sweater" class="auto-link internal-link">holiday party tees guide</a> and <a href="/blog/rock-around-the-christmas-tree-your-ultimate-guide-to-epic-christmas-t-shirt-designs" class="auto-link internal-link">Christmas t-shirt designs</a>, or browse <a href="/designs" class="auto-link internal-link">the full design catalogue</a>.</p>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

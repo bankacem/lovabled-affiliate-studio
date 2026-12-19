@@ -84,7 +84,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>More Graphic Tee Guides</h2>
     <ul>
-      <li>Shop all 12+ designs in our <a href="/designs">AIPrintVerse Design Gallery</a>, or read Best Graphic Tees Under $30 and Summer Graphic Tee Outfits.</li>
+      <li>Shop all 12+ designs in our <a href="/designs">AIPrintVerse Design Gallery</a>, or read <a href="/blog/best-graphic-tees-under-30-unbeatable-style-without-breaking-the-bank">Best Graphic Tees Under $30</a> and <a href="/blog/summer-outfit-ideas-with-graphic-tees-refresh-your-style">Summer Graphic Tee Outfits</a>.</li>
     </ul>
   </section>
 </article>

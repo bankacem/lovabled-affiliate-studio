@@ -63,7 +63,7 @@ read_time: "5 min read"
 
     <p>The deep V-neck solves this by moving the neckline below the collar line of your outer shirt. It creates a clean, vertical line that elongates the neck. What's interesting is that many men now opt for "nude" or heather grey colors instead of white. This is a pro-tip: white undershirts actually create a high-contrast line against your skin that is visible through white dress shirts. A grey or tan deep V-neck disappears entirely.</p>
 
-    <p><a href="#internal-link-layering-guide">Read our comprehensive guide on invisible layering here.</a></p>
+    <p>Read our comprehensive guide on invisible layering here.</p>
   </section>
 
   <section id="styling">

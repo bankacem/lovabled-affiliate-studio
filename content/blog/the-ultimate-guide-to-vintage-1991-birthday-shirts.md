@@ -60,6 +60,3 @@ read_time: "6 min read"
 <li><a href="/blog/the-ultimate-guide-to-vintage-2001-birthday-shirts" class="internal-link">2001 Birthday Shirts: Y2K Design Ideas, Fit & Printing Tips</a></li>
 <li><a href="/blog/the-ultimate-guide-to-vintage-2010-birthday-shirts" class="internal-link">Born in 2010 Birthday Shirts: 16th-Birthday & Y2K Design Ideas</a></li>
 </ul>
-
-<h3>Related Reading</h3>
-<ul></ul>

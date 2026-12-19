@@ -79,7 +79,7 @@ read_time: "5 min read"
     <h2>Fabric and Fit: More Than Just a Punchline</h2>
     <p>Here’s the thing: a funny joke can’t save a terrible t-shirt. I’ve seen countless brilliant designs fail because they were printed on "cardboard-feel" heavy cotton gildans that shrink two sizes after one wash. If you're looking to buy or produce these, you need to understand the <strong>GSM (Grams per Square Meter)</strong>.</p>
 
-    <p>For a premium feel, you’re looking for a GSM between 160 and 200. Anything lower feels like a promotional giveaway; anything higher feels like a winter coat. Most high-end sarcastic brands are now opting for <strong>Combed and Ring-Spun Cotton</strong>. This process removes impurities and short fibers, resulting in a smooth surface that’s perfect for detailed ink transfers. Check out <a href="#internal-link-printing-methods">our guide on screen printing vs DTG</a> for more on the technical side.</p>
+    <p>For a premium feel, you’re looking for a GSM between 160 and 200. Anything lower feels like a promotional giveaway; anything higher feels like a winter coat. Most high-end sarcastic brands are now opting for <strong>Combed and Ring-Spun Cotton</strong>. This process removes impurities and short fibers, resulting in a smooth surface that’s perfect for detailed ink transfers. Check out our guide on screen printing vs DTG for more on the technical side.</p>
   </section>
 
   <section id="comparison" class="comparison-section">

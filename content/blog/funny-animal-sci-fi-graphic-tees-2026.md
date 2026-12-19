@@ -94,7 +94,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Explore More Designs &amp; Fit Guides</h2>
     <ul>
-      <li>Browse all original tees in our <a href="/designs">AIPrintVerse Design Gallery</a>, check sizing in our T-Shirt Size Chart Guide, or see <a href="/blog/the-ultimate-guide-to-gifts-for-dog-lovers-finding-the-perfect-present-for-every-pup-parent">Gifts for Dog Lovers</a>.</li>
+      <li>Browse all original tees in our <a href="/designs">AIPrintVerse Design Gallery</a>, check sizing in our <a href="/blog/t-shirt-size-chart-for-men-and-women-a-comprehensive-guide">T-Shirt Size Chart Guide</a>, or see <a href="/blog/the-ultimate-guide-to-gifts-for-dog-lovers-finding-the-perfect-present-for-every-pup-parent">Gifts for Dog Lovers</a>.</li>
     </ul>
   </section>
 </article>

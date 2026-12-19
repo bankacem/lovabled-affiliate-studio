@@ -22,6 +22,3 @@ read_time: "6 min read"
   <h2>Related AIPrintVerse Guides</h2>
   <p>Read the <a href="/blog/the-ultimate-guide-to-vintage-2001-birthday-shirts">related guide</a> and browse <a href="/designs">AIPrintVerse designs</a> for more practical inspiration.</p>
 </section>
-
-<h3>Related Reading</h3>
-<ul></ul>

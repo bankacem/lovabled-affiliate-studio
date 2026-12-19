@@ -72,7 +72,7 @@ read_time: "5 min read"
     <h3>Visual Puns and Minimalist Graphics</h3>
     <p>If you aren't into big, bold text, visual puns are the way to go. Think of an avocado with the pit on one shirt and an avocado without the pit on the other. It’s "The Missing Piece" without being saccharine. You might be wondering, "Does this actually look good?" If you keep the typography clean (think Helvetica or a chunky Serif), it absolutely does.</p>
 
-    <p><a href="#internal-link-to-custom-printing-guide">Check out our guide on choosing the right typography for custom tees here.</a></p>
+    <p>Check out our guide on choosing the right typography for custom tees here.</p>
   </section>
 
   <section id="pop-culture">
@@ -165,7 +165,7 @@ read_time: "5 min read"
       <li><strong>The Back-to-Back:</strong> If the design spans across both shirts (like a connecting arrow), the back-to-back pose (think 90s rom-com poster) is essential.</li>
       <li><strong>The Candid Laugh:</strong> Have someone tell a joke while you're being photographed. A genuine laugh makes the "funny" theme feel authentic rather than staged.</li>
     </ul>
-    <p><a href="#internal-link-to-photography-tips">Read our full guide on couple's photography for social media.</a></p>
+    <p>Read our full guide on couple's photography for social media.</p>
   </section>
 
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">

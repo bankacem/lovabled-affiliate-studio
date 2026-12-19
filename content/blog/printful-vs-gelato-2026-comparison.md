@@ -108,10 +108,7 @@ read_time: "7 min read"
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
       <li><strong>Official Platforms:</strong> Compare live catalogs on <a href="https://www.printful.com/" target="_blank" rel="noopener noreferrer">Printful</a> and <a href="https://www.gelato.com/" target="_blank" rel="noopener noreferrer">Gelato</a>.</li>
-      <li><strong>Related Guides:</strong> Read our <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful 2026 Showdown</a>, <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify Print on Demand Guide</a>, and Etsy Print on Demand Guide.</li>
+      <li><strong>Related Guides:</strong> Read our <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful 2026 Showdown</a>, <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify Print on Demand Guide</a>, and <a href="/blog/how-to-sell-on-etsy-with-print-on-demand-a-comprehensive-guide">Etsy Print on Demand Guide</a>.</li>
     </ul>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>
