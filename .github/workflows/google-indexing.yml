@@ -1,21 +1,19 @@
-name: Google Indexing API
+name: Google Indexing API (Manual Only)
 
+# Note: Google's Indexing API is officially scoped to JobPosting and BroadcastEvent pages.
+# Automatic push submission for ordinary blog posts is disabled to avoid ineligible submissions
+# and HTTP 429 quota exhaustion. Rely on sitemap.xml + lastmod for standard blog discovery.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Which URLs to submit (flagship23 or changed)"
+        description: "Manual submission mode (flagship23 or all_blog)"
         required: true
         default: "flagship23"
         type: choice
         options:
           - flagship23
           - all_blog
-  push:
-    branches:
-      - main
-    paths:
-      - "content/blog/*.md"
 
 jobs:
   index:
@@ -152,6 +150,10 @@ jobs:
               } else {
                 fail++;
                 console.error(`ERR [${res.status}]: ${url} -> ${body}`);
+                if (res.status === 429) {
+                  console.error("HTTP 429 quota/rate limit reached. Stopping remaining submissions immediately.");
+                  break;
+                }
               }
             }
             console.log(`Done! Submitted ${ok} URLs successfully, ${fail} failed.`);
