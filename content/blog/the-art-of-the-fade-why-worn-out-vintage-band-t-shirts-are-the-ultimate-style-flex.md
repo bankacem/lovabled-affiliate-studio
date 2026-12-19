@@ -32,7 +32,7 @@ read_time: "5 min read"
     <ul>
       <li>Authentic wear-and-tear provides a "hand-feel" and drape that modern fast-fashion cannot replicate.</li>
       <li>The market for "thrashed" shirts—those with holes and heavy fading—has seen a 300% price increase in the secondary market since 2019.</li>
-      <li>Understanding "<a href="/blog/the-single-stitch-secret-how-to-authenticate-vintage-t-shirts-like-a-pro" class="auto-link internal-link" title="The Single Stitch Secret: How to Authenticate Vintage T-Shirts Like a Pro">Single Stitch</a>" construction is the <a href="/blog/p-the-plastic-free-revolution-why-sustainability-awareness-tote-bags-are-the-new-corporate-gold-standa" class="auto-link internal-link" title="The Plastic-Free Revolution: Why Sustainability Awareness Tote Bags are the New Corporate Gold Standard">gold standard</a> for verifying pre-1994 authenticity.</li>
+      <li>Understanding "<a href="/blog/the-single-stitch-secret-how-to-authenticate-vintage-t-shirts-like-a-pro" class="auto-link internal-link" title="The Single Stitch Secret: How to Authenticate Vintage T-Shirts Like a Pro">Single Stitch</a>" construction is the gold standard for verifying pre-1994 authenticity.</li>
       <li>Modern distressing techniques like potassium permanganate (PP) sprays can mimic decades of sun-fading in hours.</li>
     </ul>
   </div>
@@ -50,11 +50,11 @@ read_time: "5 min read"
     <h2>Anatomy of an <a href="/blog/the-digital-time-machine-how-to-use-ai-to-create-authentic-vintage-graphics" class="auto-link internal-link" title="The Digital Time Machine: How to Use AI to Create Authentic Vintage Graphics">Authentic Vintage</a> Tee</h2>
     <p>Before you drop $400 on a "vintage" Iron Maiden shirt, you need to know what you're actually looking at. The "worn-out" look is easy to fake, but the structural integrity of a true vintage garment is harder to replicate. Here are the markers of the real deal:</p>
 
-    <h3>The <a href="/blog/p-single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication" class="auto-link internal-link" title="Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication">Single Stitch</a> vs. Double Stitch</h3>
+    <h3>The <a href="/blog/single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication" class="auto-link internal-link" title="Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication">Single Stitch</a> vs. Double Stitch</h3>
     <p>If you look at the hem of your sleeves or the bottom of your shirt right now, you likely see two rows of stitching. This "double stitch" became the industry standard around 1994-1995 to increase durability. True 80s and early 90s gems almost exclusively feature a "<a href="/blog/single-stitch-vs-double-stitch-the-ultimate-guide-to-vintage-tee-authentication" class="auto-link internal-link" title="Single Stitch vs Double Stitch: The Ultimate Guide to Vintage Tee Authentication">single stitch</a>"—a single line of thread. For collectors, this is the first litmus test of a genuine vintage piece.</p>
 
     <h3>Dry Rot: The Silent Killer</h3>
-    <p>Here’s a tip you won’t hear from most fast-fashion retailers: sometimes, a shirt can look <em>too</em> perfect. "Dry rot" occurs when black <a href="/blog/p-the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> the late 80s and 90s were stored in humid conditions. The sulfur dyes used back then react with moisture, eating away at the cotton fibers. While the shirt looks beautifully faded, if you give the hem a gentle tug and it rips like tissue paper, you’ve got a case of dry rot. It’s the one instance where "worn-out" becomes "unwearable."</p>
+    <p>Here’s a tip you won’t hear from most fast-fashion retailers: sometimes, a shirt can look <em>too</em> perfect. "Dry rot" occurs when black <a href="/blog/the-art-of-the-eye-roll-why-funny-dad-shirts-from-daughters-are-the-ultimate-power-move" class="auto-link internal-link" title="The Art of the Eye-Roll: Why Funny Dad Shirts from Daughters are the Ultimate Power Move">shirts from</a> the late 80s and 90s were stored in humid conditions. The sulfur dyes used back then react with moisture, eating away at the cotton fibers. While the shirt looks beautifully faded, if you give the hem a gentle tug and it rips like tissue paper, you’ve got a case of dry rot. It’s the one instance where "worn-out" becomes "unwearable."</p>
 
     <h3>Cracked Plastisol</h3>
     <p>Modern shirts often use water-based inks that sink into the fabric. Vintage shirts used heavy plastisol. Over decades, as the fabric stretches and shrinks, that ink cracks into a mosaic pattern known as "crazing." This texture is nearly impossible to mimic perfectly with modern <a href="/blog/green-threads-navigating-eco-friendly-printing-methods-for-custom-ai-generated-apparel" class="auto-link internal-link" title="Green Threads: Navigating Eco-Friendly Printing Methods for Custom AI-Generated Apparel">printing methods</a>; the cracks on a <a href="/blog/modern-retro-vs-real-vintage-shirts-the-definitive-guide-to-authentic-style" class="auto-link internal-link" title="Modern Retro vs. Real Vintage Shirts: The Definitive Guide to Authentic Style">real vintage</a> tee are organic and follow the grain of the knit.</p>
@@ -109,7 +109,7 @@ read_time: "5 min read"
             <td class="text-green-600">Extremely soft "butter" feel; consistent results.</td>
             <td class="text-red-600">Requires industrial machinery; expensive for one-offs.</td>
             <td>⭐⭐⭐⭐</td>
-            <td>Premium <a href="/blog/p-the-renaissance-of-rebellion-retro-streetwear-brands-taking-over-2026" class="auto-link internal-link" title="The Renaissance of Rebellion: Retro Streetwear Brands Taking Over 2026">streetwear brands</a> (Fear of God, etc).</td>
+            <td>Premium <a href="/blog/the-renaissance-of-rebellion-retro-streetwear-brands-taking-over-2026" class="auto-link internal-link" title="The Renaissance of Rebellion: Retro Streetwear Brands Taking Over 2026">streetwear brands</a> (Fear of God, etc).</td>
           </tr>
         </tbody>
       </table>
@@ -118,7 +118,7 @@ read_time: "5 min read"
 
   <section id="market-value">
     <h2>The Economics of "Thrashed" Grails</h2>
-    <p>It’s a bizarre market reality: a "thrashed" shirt—one with blown-out armpits, a frayed collar, and multiple holes—often sells for <a href="/blog/p-the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> a "deadstock" (never worn) version of the same shirt. Why? Because the work has been done for you. The "thrashed" aesthetic is a curated vibe that suggests the shirt has been through the trenches.</p>
+    <p>It’s a bizarre market reality: a "thrashed" shirt—one with blown-out armpits, a frayed collar, and multiple holes—often sells for <a href="/blog/the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> a "deadstock" (never worn) version of the same shirt. Why? Because the work has been done for you. The "thrashed" aesthetic is a curated vibe that suggests the shirt has been through the trenches.</p>
 
     <p>Take, for example, the 1993 Nirvana <em>In Utero</em> tour shirt. A mint condition version might fetch $800. However, a perfectly sun-faded, paper-thin version with "beautiful" destruction can easily clear $1,200 at auction. According to <em>The Vintage Twin</em>, a leading curator of recycled fashion, the demand for pre-worn <a href="/blog/the-definitive-guide-to-sourcing-authentic-vintage-band-tees-for-the-ultimate-grunge-aesthetic" class="auto-link internal-link" title="The Definitive Guide to Sourcing Authentic Vintage Band Tees for the Ultimate Grunge Aesthetic">band tees</a> has increased by roughly 45% year-over-year among Gen Z consumers who value the sustainability of second-hand over the environmental cost of new production.</p>
 
@@ -126,11 +126,11 @@ read_time: "5 min read"
   </section>
 
   <section id="styling-tips">
-    <h2>How to Style Worn-Out <a href="/blog/p-grails-of-the-pit-a-deep-dive-into-the-most-valuable-vintage-band-tees" class="auto-link internal-link" title="Grails of the Pit: A Deep Dive Into the Most Valuable Vintage Band Tees">Band Tees</a> <a href="/blog/the-art-of-the-v-neck-mastering-minimalist-styling-without-looking-dated" class="auto-link internal-link" title="The Art of the V-Neck: Mastering Minimalist Styling Without Looking Dated">Without Looking</a> Messy</h2>
+    <h2>How to Style Worn-Out <a href="/blog/the-holy-grail-of-cotton-most-valuable-vintage-t-shirts-to-collect-in-2026" class="auto-link internal-link" title="Grails of the Pit: A Deep Dive Into the Most Valuable Vintage Band Tees">Band Tees</a> <a href="/blog/the-art-of-the-v-neck-mastering-minimalist-styling-without-looking-dated" class="auto-link internal-link" title="The Art of the V-Neck: Mastering Minimalist Styling Without Looking Dated">Without Looking</a> Messy</h2>
     <p>There is a fine line between "effortlessly cool" and "actually just unhygienic." The key to pulling off a worn-out vintage tee is the principle of <strong>Contrast</strong>. If everything you’re wearing is distressed, you’ll look like a background extra from a post-apocalyptic movie.</p>
 
     <ul>
-      <li><strong>The High-Low Mix:</strong> Pair a thrashed 80s Harley Davidson or Pink Floyd tee with structured trousers and a clean leather loafer. The juxtaposition of the messy shirt and the sharp pants creates a deliberate <a href="/blog/p-the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">fashion statement</a>.</li>
+      <li><strong>The High-Low Mix:</strong> Pair a thrashed 80s Harley Davidson or Pink Floyd tee with structured trousers and a clean leather loafer. The juxtaposition of the messy shirt and the sharp pants creates a deliberate <a href="/blog/the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">fashion statement</a>.</li>
       <li><strong>Tucking Matters:</strong> A "French tuck" (tucking just the front) helps define the waist and prevents the thin, vintage fabric from looking like a nightgown.</li>
       <li><strong>Layering Strategy:</strong> Under a sharp blazer or a stiff denim jacket, a faded band tee adds texture and breaks up the formality.</li>
     </ul>
@@ -154,7 +154,7 @@ read_time: "5 min read"
     <h2>Frequently Asked Questions</h2>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Why are <a href="/blog/p-the-ultimate-guide-to-vintage-80s-band-shirts-from-concert-floor-to-high-fashion-grail" class="auto-link internal-link" title="The Ultimate Guide to Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail">vintage band</a> t-shirts so expensive?</h3>
+      <h3 itemprop="name">Why are <a href="/blog/the-ultimate-guide-to-vintage-80s-band-shirts-from-concert-floor-to-high-fashion-grail" class="auto-link internal-link" title="The Ultimate Guide to Vintage 80s Band Shirts: From Concert Floor to High-Fashion Grail">vintage band</a> t-shirts so expensive?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Supply and demand. Many of these shirts were produced in limited quantities for specific tours. As they age, they are lost, destroyed, or thrown away, making surviving examples rare. Additionally, the unique "drape" of aged cotton is a luxury feature that modern manufacturing struggles to replicate.</p>
       </div>
@@ -163,7 +163,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">How can I tell if a "worn-out" shirt is a modern fake?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Check the tag and the stitching. Modern fakes often have "printed" tags or modern brand tags (like Gildan or Anvil) <a href="/blog/p-beyond-the-sombrero-the-ultimate-guide-to-cinco-de-mayo-shirts-that-dont-suck" class="auto-link internal-link" title="Beyond the Sombrero: The Ultimate Guide to Cinco de Mayo Shirts That Don't Suck">that don't</a> match the era. Look for "Single Stitch" hems on the sleeves; if it's a 1980s shirt with double stitching, it's almost certainly a modern reprint.</p>
+        <p itemprop="text">Check the tag and the stitching. Modern fakes often have "printed" tags or modern brand tags (like Gildan or Anvil) that don't match the era. Look for "Single Stitch" hems on the sleeves; if it's a 1980s shirt with double stitching, it's almost certainly a modern reprint.</p>
       </div>
     </div>
 

@@ -40,7 +40,7 @@ read_time: "5 min read"
 
   <section id="introduction">
     <h2>Beyond the 'Medium' Myth</h2>
-    <p>We’ve all been there: you order a "Large" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like it was designed for a toddler—or perhaps a giant. The reality of <a href="/blog/p-the-art-of-the-anti-statement-why-ironic-t-shirt-designs-rule-modern-fashion" class="auto-link internal-link" title="The Art of the Anti-Statement: Why Ironic T-Shirt Designs Rule Modern Fashion">modern fashion</a> is that a "Medium" is not a universal constant. In fact, research into apparel manufacturing shows that sizing can vary by as much as 2 inches between different brands for the exact same size label.</p>
+    <p>We’ve all been there: you order a "Large" from a new brand, expecting that perfect, slightly relaxed fit, only to receive a garment that looks like it was designed for a toddler—or perhaps a giant. The reality of modern fashion is that a "Medium" is not a universal constant. In fact, research into apparel manufacturing shows that sizing can vary by as much as 2 inches between different brands for the exact same size label.</p>
 
     <p>What’s interesting is that this discrepancy isn't just a mistake; it’s often a result of "vanity sizing" or specific brand "blocks" (the baseline patterns used for manufacturing). If you want to stop the endless cycle of returns and the disappointment of a poorly fitting collar, you have to master the art of the tape measure. It sounds tedious, but once you have your numbers, you become a much more powerful consumer.</p>
 

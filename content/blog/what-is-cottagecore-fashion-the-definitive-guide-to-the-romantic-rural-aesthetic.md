@@ -64,7 +64,7 @@ read_time: "5 min read"
     <ul>
       <li><strong>Puff Sleeves:</strong> Whether it’s a subtle gather or a full-on "leg of mutton" sleeve, volume at the shoulders is a hallmark of the look.</li>
       <li><strong>Midi and Maxi Lengths:</strong> Mini skirts are rare here. The goal is movement and modesty, with skirts that graze the calves or ankles.</li>
-      <li><strong>Floral Prints:</strong> Ditsy prints (small, scattered flowers) are the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a>. Look for botanical illustrations that feel more like a garden guide than a neon tropical print.</li>
+      <li><strong>Floral Prints:</strong> Ditsy prints (small, scattered flowers) are the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a>. Look for botanical illustrations that feel more like a garden guide than a neon tropical print.</li>
       <li><strong>Aprons and Pinafores:</strong> Layering a functional apron over a dress adds a layer of "working-class chic" that defines the practical side of the aesthetic.</li>
       <li><strong>Cardigans and Knits:</strong> Chunky, oversized, and often adorned with embroidered flowers or vintage-style buttons.</li>
     </ul>
@@ -82,7 +82,7 @@ read_time: "5 min read"
   </section>
 
   <section id="comparison" class="comparison-section">
-    <h2>Style Comparison: <a href="/blog/p-the-definitive-guide-to-t-shirt-fit-finding-your-perfect-silhouette-without-the-guesswork" class="auto-link internal-link" title="The Definitive Guide to T-Shirt Fit: Finding Your Perfect Silhouette Without the Guesswork">Finding Your</a> Niche</h2>
+    <h2>Style Comparison: Finding Your Niche</h2>
     <p>Not all "rural" aesthetics are the same. It can be easy to confuse Cottagecore with its cousins. The following table breaks down the nuances to help you identify which "core" fits your personality best.</p>
 
     <table class="comparison-table">
@@ -104,7 +104,7 @@ read_time: "5 min read"
           <td>Dreamers, bakers, and floral enthusiasts.</td>
         </tr>
         <tr>
-          <td><strong><a href="/blog/p-the-definitive-guide-to-dark-academia-fashion-curating-your-intellectual-wardrobe" class="auto-link internal-link" title="The Definitive Guide to Dark Academia Fashion: Curating Your Intellectual Wardrobe">Dark Academia</a></strong></td>
+          <td><strong>Dark Academia</strong></td>
           <td class="text-green-600">Sophisticated, professional, great for winter layering.</td>
           <td class="text-red-600">Can be physically heavy (tweed/wool); somewhat somber color palette.</td>
           <td>⭐⭐⭐⭐</td>

@@ -34,7 +34,7 @@ read_time: "5 min read"
     <ul>
       <li>Identifying your undertone (cool, warm, or neutral) is more important than your surface skin shade.</li>
       <li>Jewel tones like emerald and sapphire are universally flattering for most pale complexions.</li>
-      <li>Contrast is your <a href="/blog/p-the-ultimate-guide-to-matching-best-friend-aesthetic-t-shirts-beyond-the-bff-cliche" class="auto-link internal-link" title="The Ultimate Guide to Matching Best Friend Aesthetic T-Shirts: Beyond the "BFF" Cliche">best friend</a>; high-contrast colors prevent the "ghostly" look.</li>
+      <li>Contrast is your best friend; high-contrast colors prevent the "ghostly" look.</li>
       <li>Pastels can work, but they require careful selection to avoid matching your skin tone too closely.</li>
       <li>Navy blue is the ultimate "safe" neutral for fair skin, outperforming black in most scenarios.</li>
     </ul>
@@ -51,7 +51,7 @@ read_time: "5 min read"
 
   <section id="cool-tones">
     <h2>The Best Colors for Cool, Pale Skin</h2>
-    <p>If you have that classic porcelain skin with pink or blue undertones, your goal is to complement the coolness <a href="/blog/p-the-art-of-the-v-neck-mastering-minimalist-styling-without-looking-dated" class="auto-link internal-link" title="The Art of the V-Neck: Mastering Minimalist Styling Without Looking Dated">without looking</a> "icy." You want colors that provide a rich backdrop. Think of the "Winter" or "Summer" seasonal palettes.</p>
+    <p>If you have that classic porcelain skin with pink or blue undertones, your goal is to complement the coolness without looking "icy." You want colors that provide a rich backdrop. Think of the "Winter" or "Summer" seasonal palettes.</p>
 
     <ul>
       <li><strong>Emerald Green:</strong> This is a powerhouse color. The depth of emerald provides a sharp contrast to fair skin while highlighting the clarity of your complexion.</li>
@@ -137,7 +137,7 @@ read_time: "5 min read"
 
   <section id="fabrics">
     <h2>The Science of Sheen: Why Fabric Matters</h2>
-    <p>Here’s something most guides miss: the fabric of <a href="/blog/p-the-ultimate-guide-to-tucking-when-to-let-your-t-shirt-fly-and-when-to-reel-it-in" class="auto-link internal-link" title="The Ultimate Guide to Tucking: When to Let Your T-Shirt Fly and When to Reel It In">your t-shirt</a> changes how the color works. A matte <a href="/blog/p-the-ultimate-curated-guide-to-gifts-for-graphic-tee-fans-beyond-the-basic-cotton-t-shirt" class="auto-link internal-link" title="The Ultimate Curated Guide to Gifts for Graphic Tee Fans: Beyond the Basic Cotton T-Shirt">cotton t-shirt</a> absorbs light, while a synthetic blend with a slight sheen reflects it.</p>
+    <p>Here’s something most guides miss: the fabric of your t-shirt changes how the color works. A matte cotton t-shirt absorbs light, while a synthetic blend with a slight sheen reflects it.</p>
 
     <p>For pale skin, matte fabrics are generally more forgiving. High-sheen fabrics (like those found in some "performance" or "dri-fit" shirts) can bounce light back onto your chin and neck, emphasizing any redness or shadows. If you're experimenting with a risky color like heather grey, choose a heavy-weight 100% cotton. The texture adds "visual weight" that helps ground the light color against your skin.</p>
   </section>

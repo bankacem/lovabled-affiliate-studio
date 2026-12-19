@@ -137,10 +137,10 @@ read_time: "5 min read"
   </section>
 
   <section id="design-trends">
-    <h2>Modern <a href="/blog/p-the-renaissance-of-the-great-outdoors-why-retro-national-park-souvenir-stickers-are-dominating-desig" class="auto-link internal-link" title="The Renaissance of the Great Outdoors: Why Retro National Park Souvenir Stickers Are Dominating Design Trends">Design Trends</a> in Educational Decor</h2>
+    <h2>Modern Design Trends in Educational Decor</h2>
     <p>We are seeing a massive shift away from the primary-colored, busy designs of the 90s. Today’s growth mindset gear borrows heavily from <strong>Scandinavian Minimalism</strong> and <strong>Modern Typography</strong>. This isn't just an aesthetic choice—it's functional. In an age of digital overstimulation, a clean, white-space-heavy design allows the brain to focus on the message without being distracted by unnecessary "visual noise."</p>
 
-    <p><strong>Boho-Earth Tones:</strong> Many teachers are opting for sage greens, muted terracottas, and creams. These colors are known to reduce anxiety, which is the primary state we're trying to combat when fostering a growth mindset. If a student is in "fight or flight" mode, they cannot access their prefrontal cortex to practice resilience. The color palette of your posters matters <a href="/blog/p-the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> you might think.</p>
+    <p><strong>Boho-Earth Tones:</strong> Many teachers are opting for sage greens, muted terracottas, and creams. These colors are known to reduce anxiety, which is the primary state we're trying to combat when fostering a growth mindset. If a student is in "fight or flight" mode, they cannot access their prefrontal cortex to practice resilience. The color palette of your posters matters <a href="/blog/the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> you might think.</p>
 
     <p>[INTERNAL_LINK_HOLDER: Color Theory in Education]</p>
   </section>

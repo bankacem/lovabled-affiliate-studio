@@ -140,7 +140,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">What does 'Choose Peace Over Chaos' actually mean?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">It is a philosophy of intentionality. It means prioritizing <a href="/blog/p-the-stick-on-revolution-why-mental-health-awareness-stickers-are-more-than-just-decor" class="auto-link internal-link" title="The Stick-on Revolution: Why Mental Health Awareness Stickers Are More Than Just Decor">mental health</a>, setting boundaries, and choosing calm responses over reactive ones in stressful situations. In fashion, it translates to clean lines and uncluttered aesthetics.</p>
+        <p itemprop="text">It is a philosophy of intentionality. It means prioritizing mental health, setting boundaries, and choosing calm responses over reactive ones in stressful situations. In fashion, it translates to clean lines and uncluttered aesthetics.</p>
       </div>
     </div>
 

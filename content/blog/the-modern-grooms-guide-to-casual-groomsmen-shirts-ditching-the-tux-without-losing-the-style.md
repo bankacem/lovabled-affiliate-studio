@@ -31,7 +31,7 @@ read_time: "5 min read"
     <h3>Key Takeaways</h3>
     <ul>
       <li>Casual doesn't mean "sloppy"—fit remains the most critical factor in a polished look.</li>
-      <li>Linen and cotton-linen blends are the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for outdoor and summer weddings.</li>
+      <li>Linen and cotton-linen blends are the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for outdoor and summer weddings.</li>
       <li>Mismatched textures can create a more sophisticated aesthetic than identical "uniforms."</li>
       <li>Untucked shirts are acceptable only if the hem is specifically designed for it.</li>
     </ul>
@@ -43,7 +43,7 @@ read_time: "5 min read"
 
     <p>What's interesting is that "casual" is often harder to pull off than formal. When everyone is in a black suit, mistakes are hidden. In a casual setting, the quality of the fabric, the crispness of the collar, and the way the shirt drapes over the shoulders are all under the microscope. You want your groomsmen to look like a cohesive unit, not a group of guys who just wandered in from a backyard BBQ.</p>
 
-    <p>Choosing the right casual shirt involves balancing the venue's vibe with the groom's personal style. Whether it’s a destination beach wedding in Tulum or a rustic barn celebration in the Cotswolds, the shirt sets the tone for the entire <a href="/blog/p-squad-goals-the-ultimate-guide-to-designing-and-buying-wedding-party-t-shirts" class="auto-link internal-link" title="Squad Goals: The Ultimate Guide to Designing and Buying Wedding Party T-Shirts">wedding party</a>'s aesthetic.</p>
+    <p>Choosing the right casual shirt involves balancing the venue's vibe with the groom's personal style. Whether it’s a destination beach wedding in Tulum or a rustic barn celebration in the Cotswolds, the shirt sets the tone for the entire wedding party's aesthetic.</p>
   </section>
 
   <section id="fabric-science">
@@ -59,12 +59,12 @@ read_time: "5 min read"
     </section>
 
   <section id="style-profiles">
-    <h2>Four Casual Styles <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">That Actually</a> Work</h2>
+    <h2>Four Casual Styles That Actually Work</h2>
     <p>You might be wondering how to narrow down the choices. In my experience, most successful casual weddings fall into one of these four "shirt profiles."</p>
 
     <ol>
       <li><strong>The Elevated Chambray:</strong> This is a favorite for rustic or "industrial" weddings. Chambray looks like denim but feels like a lightweight broadcloth. Paired with tan chinos, it offers a rugged yet refined look.</li>
-      <li><strong>The Short-Sleeve <a href="/blog/p-the-art-of-the-statement-master-what-to-wear-with-a-printed-shirt" class="auto-link internal-link" title="The Art of the Statement: Master What to Wear With a Printed Shirt">Printed Shirt</a>:</strong> This is a bold move. If you're going for a tropical vibe, a high-quality (think viscose or silk blend) floral or geometric print can work, provided the base color remains consistent across the group.</li>
+      <li><strong>The Short-Sleeve <a href="/blog/the-art-of-the-statement-master-what-to-wear-with-a-printed-shirt" class="auto-link internal-link" title="The Art of the Statement: Master What to Wear With a Printed Shirt">Printed Shirt</a>:</strong> This is a bold move. If you're going for a tropical vibe, a high-quality (think viscose or silk blend) floral or geometric print can work, provided the base color remains consistent across the group.</li>
       <li><strong>The Band Collar (Grandad Collar):</strong> For the groom who wants something truly modern. Removing the traditional collar instantly deconstructs the outfit. It’s sleek, minimalist, and looks fantastic without a tie.</li>
       <li><strong>The <a href="/blog/the-foundation-of-style-why-the-classic-white-v-neck-is-your-wardrobes-mvp" class="auto-link internal-link" title="The Foundation of Style: Why the Classic White V-Neck Is Your Wardrobe’s MVP">Classic White</a> Poplin (No Tie):</strong> Sometimes, "casual" just means losing the neckwear. A crisp white shirt with the top two buttons undone is a timeless look that never fails.</li>
     </ol>
@@ -149,7 +149,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Can groomsmen wear short sleeves?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Yes, especially for beach or high-summer weddings. However, ensure the shirts are "tailored" short sleeves <a href="/blog/p-beyond-the-sombrero-the-ultimate-guide-to-cinco-de-mayo-shirts-that-dont-suck" class="auto-link internal-link" title="Beyond the Sombrero: The Ultimate Guide to Cinco de Mayo Shirts That Don't Suck">that don't</a> flare out like wings. A slim-cut short sleeve looks modern and intentional.</p>
+        <p itemprop="text">Yes, especially for beach or high-summer weddings. However, ensure the shirts are "tailored" short sleeves that don't flare out like wings. A slim-cut short sleeve looks modern and intentional.</p>
       </div>
     </div>
 

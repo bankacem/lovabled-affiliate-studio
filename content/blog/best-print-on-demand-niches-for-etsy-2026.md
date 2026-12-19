@@ -92,7 +92,7 @@ read_time: "12 min read"
     <ul>
       <li><a href="/blog/printful-vs-printify-vs-gelato-2026">Printful vs Printify vs Gelato (2026) Comparison</a></li>
       <li><a href="/blog/etsy-print-on-demand-pricing-strategy-2026">Etsy Print on Demand Pricing Strategy (2026)</a></li>
-      <li><a href="/blog/print-on-demand-for-beginners-2026-the-no-inventory-roadmap-to-seven-figures">Print on Demand for Beginners (2026 Roadmap)</a></li>
+      <li>Print on Demand for Beginners (2026 Roadmap)</li>
     </ul>
   </section>
 

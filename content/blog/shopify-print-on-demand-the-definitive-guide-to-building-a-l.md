@@ -220,7 +220,7 @@ read_time: "8 min read"
     <h2>Official Sources &amp; Related Guides</h2>
     <ul>
       <li><strong>Official Pricing:</strong> Verify current plan rates and payment fees on <a href="https://www.shopify.com/pricing" target="_blank" rel="noopener noreferrer">Shopify Official Pricing</a> and the <a href="https://apps.shopify.com/" target="_blank" rel="noopener noreferrer">Shopify App Store</a>.</li>
-      <li><strong>Build Your Catalog:</strong> Choose your fulfillment partner in <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a> and pick winning blanks in our <a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001</a> and <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a> guides.</li>
+      <li><strong>Build Your Catalog:</strong> Choose your fulfillment partner in <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a> and pick winning blanks in our Bella+Canvas 3001 and Comfort Colors 1717 guides.</li>
     </ul>
   </section>
 </article>

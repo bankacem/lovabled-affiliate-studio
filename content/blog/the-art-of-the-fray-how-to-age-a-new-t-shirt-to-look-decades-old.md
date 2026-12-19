@@ -40,9 +40,9 @@ read_time: "5 min read"
 
   <section id="psychology-of-vintage">
     <h2>The Psychology of the Vintage Aesthetic</h2>
-    <p>There is a specific kind of frustration that comes with buying a brand-new band tee or a heavy-weight cotton blank. It’s too stiff. The collar is too tight. The colors are aggressively vibrant, screaming "I just bought this yesterday." In the world of <a href="/blog/p-the-hypebeast-blueprint-a-masterclass-in-high-end-streetwear-and-cultural-currency" class="auto-link internal-link" title="The Hypebeast Blueprint: A Masterclass in High-End Streetwear and Cultural Currency">high-end streetwear</a> and curated thrift culture, the "Vibe" is everything, and the vibe usually requires about 20 years of wash cycles that you simply don’t have time for.</p>
+    <p>There is a specific kind of frustration that comes with buying a brand-new band tee or a heavy-weight cotton blank. It’s too stiff. The collar is too tight. The colors are aggressively vibrant, screaming "I just bought this yesterday." In the world of high-end streetwear and curated thrift culture, the "Vibe" is everything, and the vibe usually requires about 20 years of wash cycles that you simply don’t have time for.</p>
 
-    <p><a href="/blog/p-the-digital-time-machine-how-to-use-ai-to-create-authentic-vintage-graphics" class="auto-link internal-link" title="The Digital Time Machine: How to Use AI to Create Authentic Vintage Graphics">Authentic vintage</a> garments from the 70s and 80s have a specific hand-feel—a softness often referred to as "paper-thin." This happens because, over decades, the cellulose fibers in the cotton break down, and the heavy plasticol inks used in screen printing begin to crack and breathe. According to textile industry data, a standard cotton shirt loses approximately 1-2% of its fiber mass per year through standard laundering. To replicate this overnight, we have to essentially "attack" the fabric in a controlled, scientific manner.</p>
+    <p>Authentic vintage garments from the 70s and 80s have a specific hand-feel—a softness often referred to as "paper-thin." This happens because, over decades, the cellulose fibers in the cotton break down, and the heavy plasticol inks used in screen printing begin to crack and breathe. According to textile industry data, a standard cotton shirt loses approximately 1-2% of its fiber mass per year through standard laundering. To replicate this overnight, we have to essentially "attack" the fabric in a controlled, scientific manner.</p>
 
     <p>What I’ve found over years of experimenting with DIY fashion is that people often go too far, too fast. You want the shirt to look like it survived a Nirvana concert in 1992, not like it was caught in a lawnmower. Balance is key.</p>
   </section>
@@ -60,7 +60,7 @@ read_time: "5 min read"
     </ul>
 
     <h3>Controlled Bleaching</h3>
-    <p>For a more dramatic "sun-faded" look, use a spray bottle with a very dilute solution (1 part bleach to 10 parts water). Spray lightly across the shoulders and the top of the chest—areas where the sun naturally hits a body. Let it sit for no <a href="/blog/p-the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> 5-7 minutes before neutralizing the reaction in a vinegar-and-water bath. <strong>Industry Tip:</strong> Always use a 1:1 ratio of white vinegar to water to stop the bleach from continuing to eat the fabric after you've rinsed it.</p>
+    <p>For a more dramatic "sun-faded" look, use a spray bottle with a very dilute solution (1 part bleach to 10 parts water). Spray lightly across the shoulders and the top of the chest—areas where the sun naturally hits a body. Let it sit for no <a href="/blog/the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> 5-7 minutes before neutralizing the reaction in a vinegar-and-water bath. <strong>Industry Tip:</strong> Always use a 1:1 ratio of white vinegar to water to stop the bleach from continuing to eat the fabric after you've rinsed it.</p>
   </section>
 
   <section id="mechanical-wear">
@@ -79,7 +79,7 @@ read_time: "5 min read"
 
   <section id="thermal-aging">
     <h2>Thermal Aging: The High-Heat Technique</h2>
-    <p>Heat is the enemy of longevity, which makes it your <a href="/blog/p-the-ultimate-guide-to-matching-best-friend-aesthetic-t-shirts-beyond-the-bff-cliche" class="auto-link internal-link" title="The Ultimate Guide to Matching Best Friend Aesthetic T-Shirts: Beyond the "BFF" Cliche">best friend</a> for aging. Commercial garment dyers use a process called "enzyme washing," but at home, we use the dryer. After your salt soak, run the shirt through a high-heat dry cycle with a few clean tennis balls or "dryer balls."</p>
+    <p>Heat is the enemy of longevity, which makes it your best friend for aging. Commercial garment dyers use a process called "enzyme washing," but at home, we use the dryer. After your salt soak, run the shirt through a high-heat dry cycle with a few clean tennis balls or "dryer balls."</p>
 
     <p>The physical pounding of the balls against the softened fibers helps break the internal structure of the cotton. Research into textile degradation suggests that high-heat drying can reduce fabric strength by up to 25% over 20 cycles. We're essentially trying to compress 20 cycles into two or three long, hot sessions.</p>
   </section>
@@ -123,7 +123,7 @@ read_time: "5 min read"
           <td class="text-green-600">Instantly cracks heavy plasticol prints.</td>
           <td class="text-red-600">Toxic fumes; requires outdoor ventilation.</td>
           <td>⭐⭐</td>
-          <td>Modern, thick <a href="/blog/the-art-of-the-oversized-mastering-street-style-with-baggy-v" class="auto-link internal-link" title="The Art of the Oversized: Mastering Street Style with Baggy Vintage Graphic Tees">graphic tees</a>.</td>
+          <td>Modern, thick graphic tees.</td>
         </tr>
         <tr>
           <td>Tea/Coffee Dyeing</td>
@@ -172,7 +172,7 @@ read_time: "5 min read"
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Does the "coke soak" <a href="/blog/p-the-psychology-of-stationery-why-daily-affirmations-stickers-for-planners-actually-work" class="auto-link internal-link" title="The Psychology of Stationery: Why Daily Affirmations Stickers for Planners Actually Work">actually work</a> for aging?</h3>
+      <h3 itemprop="name">Does the "coke soak" actually work for aging?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">It's a common myth. While the phosphoric acid in Coca-Cola can slightly soften fibers, it’s mostly just a sticky mess. Stick to salt and baking soda for better, cleaner results.</p>
       </div>

@@ -112,7 +112,7 @@ read_time: "5 min read"
           <td class="text-green-600">Luxury feel, extremely low friction surface.</td>
           <td class="text-red-600">Limited availability in retail stores.</td>
           <td>⭐⭐⭐⭐⭐</td>
-          <td><a href="/blog/p-the-corporate-plunge-mastering-the-deep-v-neck-t-shirt-for-professional-environments" class="auto-link internal-link" title="The Corporate Plunge: Mastering the Deep V-Neck T-Shirt for Professional Environments">Professional environments</a></td>
+          <td>Professional environments</td>
         </tr>
       </tbody>
     </table>
@@ -126,7 +126,7 @@ read_time: "5 min read"
     <ol>
       <li><strong>White Vinegar Rinse:</strong> Add half a cup of white vinegar to the rinse cycle. It acts as a natural softener and helps strip away any detergent residue that might irritate your skin.</li>
       <li><strong>Soap Berries or "Free & Clear" Detergents:</strong> Use a detergent specifically formulated without perfumes or dyes. Brands like Seventh Generation or Molly’s Suds are excellent companions for organic cotton.</li>
-      <li><strong>Sun Bleaching:</strong> If your <a href="/blog/p-the-foundation-of-style-why-the-classic-white-v-neck-is-your-wardrobes-mvp" class="auto-link internal-link" title="The Foundation of Style: Why the Classic White V-Neck Is Your Wardrobe’s MVP">white V-neck</a> is looking a bit dingy, hang it in direct sunlight. UV rays are a natural bleaching agent and won't leave behind the caustic skin-irritants found in chlorine bleach.</li>
+      <li><strong>Sun Bleaching:</strong> If your white V-neck is looking a bit dingy, hang it in direct sunlight. UV rays are a natural bleaching agent and won't leave behind the caustic skin-irritants found in chlorine bleach.</li>
     </ol>
   </section>
 
@@ -159,7 +159,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">How can I tell if a shirt is truly organic?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Look for the GOTS (Global Organic Textile Standard) label on the neck tag or the brand's website. This is the <a href="/blog/mastering-the-canvas-why-high-quality-dtg-printing-is-the-go" class="auto-link internal-link" title="Mastering the Canvas: Why High-Quality DTG Printing is the Gold Standard for AI Artworks">gold standard</a> that tracks the cotton from the field to the finished garment.</p>
+        <p itemprop="text">Look for the GOTS (Global Organic Textile Standard) label on the neck tag or the brand's website. This is the gold standard that tracks the cotton from the field to the finished garment.</p>
       </div>
     </div>
 

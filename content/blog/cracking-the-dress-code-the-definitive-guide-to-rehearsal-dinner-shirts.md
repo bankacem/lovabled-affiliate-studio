@@ -34,7 +34,7 @@ read_time: "5 min read"
       <li>The venue dictates the fabric—linen for beaches, crisp poplin for city lofts.</li>
       <li>Fit is more important than price; a $50 tailored shirt beats a $300 ill-fitting one.</li>
       <li>Always coordinate with the wedding theme without overshadowing the groom.</li>
-      <li>White and light blue remain the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for versatility and "camera-readiness."</li>
+      <li>White and light blue remain the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for versatility and "camera-readiness."</li>
     </ul>
   </div>
 
@@ -47,7 +47,7 @@ read_time: "5 min read"
     </section>
 
   <section id="shirt-types">
-    <h2>Anatomy of the <a href="/blog/p-beyond-the-fabric-the-definitive-guide-to-choosing-the-perfect-cat-mom-shirt" class="auto-link internal-link" title="Beyond the Fabric: The Definitive Guide to Choosing the Perfect Cat Mom Shirt">Perfect Shirt</a>: Fabrics and Collars</h2>
+    <h2>Anatomy of the <a href="/blog/beyond-the-fabric-the-definitive-guide-to-choosing-the-perfect-cat-mom-shirt" class="auto-link internal-link" title="Beyond the Fabric: The Definitive Guide to Choosing the Perfect Cat Mom Shirt">Perfect Shirt</a>: Fabrics and Collars</h2>
     <p>When we talk about rehearsal dinner shirts, we are really talking about two things: <strong>texture</strong> and <strong>structure</strong>. In my experience, the biggest mistake men make is choosing a shirt that is too translucent or too heavy for the season.</p>
 
     <h3>The Fabric Selection</h3>
@@ -154,7 +154,7 @@ read_time: "5 min read"
     <ul>
       <li><strong>The Steam Method:</strong> If your hotel <a href="/blog/holiday-party-tees-why-looking-festive-doesnt-have-to-mean-wearing-a-scratchy-sweater" class="auto-link internal-link" title="Holiday Party Tees: Why Looking Festive Doesn't Have to Mean Wearing a Scratchy Sweater">doesn't have</a> a reliable iron, hang your shirt in the bathroom while you take a hot shower. The steam will loosen most packing creases.</li>
       <li><strong>Ironing 101:</strong> Always iron the collar first, then the cuffs, then the back, and finally the front panels. Use starch sparingly; you want the shirt to feel like fabric, not cardboard.</li>
-      <li><strong>The Undershirt Debate:</strong> If you're prone to sweating, wear a grey <a href="/blog/p-the-invisible-layer-why-the-v-neck-undershirt-is-the-secret-weapon-of-modern-tailoring" class="auto-link internal-link" title="The Invisible Layer: Why the V-Neck Undershirt is the Secret Weapon of Modern Tailoring">v-neck undershirt</a>. Grey is less visible under white fabric than white is. It sounds counterintuitive, but it works.</li>
+      <li><strong>The Undershirt Debate:</strong> If you're prone to sweating, wear a grey <a href="/blog/the-invisible-layer-why-the-v-neck-undershirt-is-the-secret-weapon-of-modern-tailoring" class="auto-link internal-link" title="The Invisible Layer: Why the V-Neck Undershirt is the Secret Weapon of Modern Tailoring">v-neck undershirt</a>. Grey is less visible under white fabric than white is. It sounds counterintuitive, but it works.</li>
     </ul>
   </section>
 

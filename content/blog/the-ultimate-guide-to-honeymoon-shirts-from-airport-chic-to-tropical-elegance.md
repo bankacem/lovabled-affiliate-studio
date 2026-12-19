@@ -31,8 +31,8 @@ read_time: "5 min read"
     <h3>Key Takeaways</h3>
     <ul>
       <li>Breathability is non-negotiable; prioritized linen and high-grade cotton.</li>
-      <li>Customized "<a href="/blog/p-the-ultimate-guide-to-just-married-shirts-how-to-celebrate-your-new-status-in-style" class="auto-link internal-link" title="The Ultimate Guide to Just Married Shirts: How to Celebrate Your New Status in Style">Just Married</a>" shirts are popular for travel days but choose subtle designs for longevity.</li>
-      <li>Versatility is the goal—aim for <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">shirts that</a> transition from the beach to a five-star dinner.</li>
+      <li>Customized "Just Married" shirts are popular for travel days but choose subtle designs for longevity.</li>
+      <li>Versatility is the goal—aim for shirts that transition from the beach to a five-star dinner.</li>
       <li>Proper packing techniques like "The Ranger Roll" can save hours of ironing.</li>
     </ul>
   </div>
@@ -66,7 +66,7 @@ read_time: "5 min read"
     <p>Let’s get technical for a moment. When you’re in a climate like St. Barts, the molecular structure of your shirt's fiber dictates your comfort level. Cotton is a cellulose fiber that is breathable but holds onto water. Linen, derived from the flax plant, has a much larger molecular structure, allowing air to pass through the weave with ease.</p>
 
     <ul>
-      <li><strong>Linen:</strong> The <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a>. Antibacterial, breathable, and gets softer with every wash.</li>
+      <li><strong>Linen:</strong> The <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a>. Antibacterial, breathable, and gets softer with every wash.</li>
       <li><strong>Tencel/Lyocell:</strong> A sustainable synthetic made from wood pulp. It has a silky sheen and drapes beautifully—perfect for romantic dinners.</li>
       <li><strong>Seersucker:</strong> The "puckered" texture isn't just for looks. The weave pulls the fabric away from the skin, creating tiny air pockets that keep you cool.</li>
       <li><strong>Merino Wool:</strong> Don't laugh. For "Mini-moons" in cooler climates or mountain retreats, ultra-lightweight merino is odor-resistant and temperature-regulating.</li>
@@ -91,7 +91,7 @@ read_time: "5 min read"
       <tbody>
         <tr>
           <td>Custom Embroidery</td>
-          <td class="text-green-600">High <a href="/blog/p-the-ultimate-guide-to-fathers-day-graphic-tees-style-quality-and-sentimental-value" class="auto-link internal-link" title="The Ultimate Guide to Father’s Day Graphic Tees: Style, Quality, and Sentimental Value">sentimental value</a>; great for photos.</td>
+          <td class="text-green-600">High <a href="/blog/the-ultimate-guide-to-fathers-day-graphic-tees-style-quality-and-sentimental-value" class="auto-link internal-link" title="The Ultimate Guide to Father’s Day Graphic Tees: Style, Quality, and Sentimental Value">sentimental value</a>; great for photos.</td>
           <td class="text-red-600">Hard to <a href="/blog/25-unique-bachelor-party-shirt-ideas-your-crew-will-actually-wear-again" class="auto-link internal-link" title="25 Unique Bachelor Party Shirt Ideas Your Crew Will Actually Wear Again">wear again</a> after the trip.</td>
           <td>⭐⭐⭐⭐</td>
           <td>Travel days & airport lounges</td>
@@ -104,7 +104,7 @@ read_time: "5 min read"
           <td>Beach dinners & resort lounging</td>
         </tr>
         <tr>
-          <td><a href="/blog/matching-couple-shirts-the-ultimate-2026-style-guide-for-lovebirds" class="auto-link internal-link" title="💕 Matching Couple Shirts: The Ultimate 2026 Style Guide for Lovebirds">Matching Couple</a> Sets</td>
+          <td>Matching Couple Sets</td>
           <td class="text-green-600">Fun for social media; easy styling.</td>
           <td class="text-red-600">Can feel "cheesy" if overdone.</td>
           <td>⭐⭐⭐</td>
@@ -132,7 +132,7 @@ read_time: "5 min read"
     <h2>The Customization Craze: Do’s and Don’ts</h2>
     <p>Custom honeymoon shirts are a massive industry on platforms like Etsy, but there is a fine line between "cute" and "cluttered." If you’re going the custom route, consider the "Minimalist Approach." Instead of a giant screen-print on the back, why not try small embroidery on the pocket? A subtle "The Millers" or your wedding date in a tonal thread looks significantly more expensive than a neon-colored graphic.</p>
 
-    <p>Another trend gaining traction is "Matching, Not Identical." Rather than wearing the exact same shirt, choose a shared color palette. For example, he wears a navy linen shirt with white stripes, and she wears a white linen shirt with navy embroidery. It creates a cohesive look for photos <a href="/blog/p-the-v-neck-dilemma-how-men-with-large-chests-can-master-the-cut-without-looking-sloppy" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> like a synchronized dance troupe.</p>
+    <p>Another trend gaining traction is "Matching, Not Identical." Rather than wearing the exact same shirt, choose a shared color palette. For example, he wears a navy linen shirt with white stripes, and she wears a white linen shirt with navy embroidery. It creates a cohesive look for photos <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery" class="auto-link internal-link" title="The V-Neck Dilemma: How Men with Large Chests Can Master the Cut Without Looking Sloppy">without looking</a> like a synchronized dance troupe.</p>
 
     <p>Internal linking: For more ideas on how to style these for your trip, check out our guide on <a href="/packing-essentials">Packing Essentials for Couples</a>.</p>
   </section>
@@ -152,7 +152,7 @@ read_time: "5 min read"
   <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Should we wear <a href="/blog/p-the-ultimate-guide-to-matching-shirts-for-bachelorette-parties-style-strategy-and-sanity" class="auto-link internal-link" title="The Ultimate Guide to Matching Shirts for Bachelorette Parties: Style, Strategy, and Sanity">matching shirts</a> on the plane?</h3>
+      <h3 itemprop="name">Should we wear matching shirts on the plane?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">It's a personal choice, but many couples find it fun! Beyond the "cute" factor, it identifies you as newlyweds to airline staff, which can occasionally result in complimentary perks or at least very warm congratulations.</p>
       </div>

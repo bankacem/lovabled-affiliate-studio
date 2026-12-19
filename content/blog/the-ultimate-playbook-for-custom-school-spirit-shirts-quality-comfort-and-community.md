@@ -32,7 +32,7 @@ read_time: "5 min read"
     <ul>
       <li>Custom spirit wear increases student engagement and fosters a sense of belonging.</li>
       <li>Fabric choice is the single most important factor in garment longevity and wearer comfort.</li>
-      <li>Screen printing remains the <a href="/blog/p-the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for <a href="/blog/the-ultimate-guide-to-bulk-orders-in-fashion-maximizing-profit-and-efficiency" class="auto-link internal-link" title="The Ultimate Guide to Bulk Orders in Fashion: Maximizing Profit and Efficiency">bulk orders</a>, while DTG is better for small batches.</li>
+      <li>Screen printing remains the <a href="/blog/the-ultimate-guide-to-custom-photo-shirts-why-personalized-apparel-is-the-gold-standard-for-gifting" class="auto-link internal-link" title="The Ultimate Guide to Custom Photo Shirts: Why Personalized Apparel is the Gold Standard for Gifting">gold standard</a> for <a href="/blog/the-ultimate-guide-to-bulk-orders-in-fashion-maximizing-profit-and-efficiency" class="auto-link internal-link" title="The Ultimate Guide to Bulk Orders in Fashion: Maximizing Profit and Efficiency">bulk orders</a>, while DTG is better for small batches.</li>
       <li>A successful spirit wear campaign requires a balance between classic branding and modern aesthetics.</li>
     </ul>
   </div>
@@ -47,7 +47,7 @@ read_time: "5 min read"
   </section>
 
   <section id="fabric-science">
-    <h2>Fabric Science: Beyond the <a href="/blog/p-the-ultimate-curated-guide-to-gifts-for-graphic-tee-fans-beyond-the-basic-cotton-t-shirt" class="auto-link internal-link" title="The Ultimate Curated Guide to Gifts for Graphic Tee Fans: Beyond the Basic Cotton T-Shirt">Basic Cotton</a> Tee</h2>
+    <h2>Fabric Science: Beyond the Basic Cotton Tee</h2>
     <p>You might be wondering why some shirts end up at the bottom of the drawer while others are worn every single week. The answer lies in the GSM (grams per square meter) and the fiber blend. For years, the 100% heavy cotton "boxy" tee was the industry standard. However, the market has shifted toward softer, more durable alternatives.</p>
 
     <h3>1. Ring-Spun Cotton vs. Open-End Cotton</h3>
@@ -106,7 +106,7 @@ read_time: "5 min read"
   </section>
 
   <section id="design-trends">
-    <h2><a href="/blog/the-renaissance-of-the-great-outdoors-why-retro-national-park-souvenir-stickers-are-dominating-desig" class="auto-link internal-link" title="The Renaissance of the Great Outdoors: Why Retro National Park Souvenir Stickers Are Dominating Design Trends">Design Trends</a> <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">That Actually</a> Sell</h2>
+    <h2><a href="/blog/the-renaissance-of-the-great-outdoors-why-retro-national-park-souvenir-stickers-are-dominating-desig" class="auto-link internal-link" title="The Renaissance of the Great Outdoors: Why Retro National Park Souvenir Stickers Are Dominating Design Trends">Design Trends</a> That Actually Sell</h2>
     <p>Here’s the thing: students don't want to wear a shirt that looks like it was designed in Microsoft Word in 2004. To get maximum "buy-in," <a href="/blog/the-ultimate-guide-to-designing-your-own-custom-hoodies" class="auto-link internal-link" title="The Ultimate Guide to Designing Your Own Custom Hoodies">your custom</a> school spirit shirts need to reflect current retail trends. Here is what I am seeing work in the field right now:</p>
 
     <ul>
@@ -123,7 +123,7 @@ read_time: "5 min read"
     <h2><a href="/blog/the-ultimate-guide-to-bulk-orders-in-fashion-maximizing-profit-and-efficiency" class="auto-link internal-link" title="The Ultimate Guide to Bulk Orders in Fashion: Maximizing Profit and Efficiency">Maximizing Profit</a> for School Fundraising</h2>
     <p>For many PTAs and booster clubs, spirit wear is the primary revenue driver. If you're managing a fundraiser, you have to be smart about your margins. According to industry data, the average markup for a custom spirit shirt is between 50% and 100%.</p>
 
-    <p>What I've found is that "pre-order" models are significantly more effective than "inventory" models. By using an online pop-up shop, you eliminate the risk of being left with 50 size Small <a href="/blog/p-line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny" class="auto-link internal-link" title="Line-Crossing Laughs: The Science and Psychology of Offensive Shirts That Are Actually Funny">shirts that</a> nobody wants. You collect the money upfront, order exactly what you need, and keep the profit. It's cleaner, faster, and much better for your bottom line.</p>
+    <p>What I've found is that "pre-order" models are significantly more effective than "inventory" models. By using an online pop-up shop, you eliminate the risk of being left with 50 size Small shirts that nobody wants. You collect the money upfront, order exactly what you need, and keep the profit. It's cleaner, faster, and much better for your bottom line.</p>
 
     <h3>Tips for Higher Margins:</h3>
     <ol>

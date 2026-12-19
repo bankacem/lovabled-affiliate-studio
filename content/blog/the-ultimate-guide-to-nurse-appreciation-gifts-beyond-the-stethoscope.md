@@ -213,7 +213,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Gifting Guides</h2>
     <ul>
-      <li>Explore <a href="/blog/beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026">Best Personalized Gifts of 2026</a> and <a href="/blog/embroidery-vs-screen-printing-which-custom-apparel-method-actually-wins">Embroidery vs Screen Printing</a>.</li>
+      <li>Explore <a href="/blog/beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026">Best Personalized Gifts of 2026</a> and Embroidery vs Screen Printing.</li>
     </ul>
   </section>
 </article>

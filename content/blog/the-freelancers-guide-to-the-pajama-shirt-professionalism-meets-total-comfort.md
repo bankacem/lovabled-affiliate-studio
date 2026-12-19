@@ -40,14 +40,14 @@ read_time: "5 min read"
 
   <section id="psychology-of-dress">
     <h2>The Psychology of the Work-From-Home Wardrobe</h2>
-    <p>Ever noticed how a deadline feels slightly less terrifying when you aren't wearing a coffee-stained <a href="/blog/p-how-to-design-a-t-shirt-from-scratch-a-professional-guide-to-wearable-art" class="auto-link internal-link" title="How to Design a T-Shirt From Scratch: A Professional Guide to Wearable Art">t-shirt from</a> 2012? There is a legitimate psychological reason for this. Researchers call it <strong>enclothed cognition</strong>. A study published in the <em>Journal of Experimental Social Psychology</em> demonstrated that the clothes we wear influence our psychological processes and performance levels. When freelancers wear a "pajama shirt"—something that feels like sleepwear but looks like a blouse or button-down—they trick their brains into a state of relaxed productivity.</p>
+    <p>Ever noticed how a deadline feels slightly less terrifying when you aren't wearing a coffee-stained t-shirt from 2012? There is a legitimate psychological reason for this. Researchers call it <strong>enclothed cognition</strong>. A study published in the <em>Journal of Experimental Social Psychology</em> demonstrated that the clothes we wear influence our psychological processes and performance levels. When freelancers wear a "pajama shirt"—something that feels like sleepwear but looks like a blouse or button-down—they trick their brains into a state of relaxed productivity.</p>
 
     <p>What's interesting is the thin line we walk between comfort and laziness. Staying in actual pajamas all day can lead to a "sleepy brain" state, where the boundary between rest and work blurs. Conversely, putting on a full suit to sit in your living room feels performative and, frankly, a bit ridiculous. The modern freelancer has pioneered a third way: the elevated lounge shirt.</p>
   </section>
 
   <section id="what-is-pajama-shirt">
-    <h2>Defining the 'Pajama Shirt': <a href="/blog/p-the-stick-on-revolution-why-mental-health-awareness-stickers-are-more-than-just-decor" class="auto-link internal-link" title="The Stick-on Revolution: Why Mental Health Awareness Stickers Are More Than Just Decor">More Than Just</a> Sleepwear</h2>
-    <p>When we talk about the "Freelancer <a href="/blog/p-the-corporate-camouflage-why-funny-work-from-home-shirts-are-the-new-power-suit" class="auto-link internal-link" title="The Corporate Camouflage: Why Funny Work From Home Shirts Are the New Power Suit">Work From Home</a> Pajama Shirt," we aren't talking about that oversized flannel top with cartoon sheep on it. We are talking about garments designed with the relaxed silhouettes of sleepwear but the structural details of professional attire. Think camp collars, piped edges, and high-quality buttons.</p>
+    <h2>Defining the 'Pajama Shirt': More Than Just Sleepwear</h2>
+    <p>When we talk about the "Freelancer <a href="/blog/the-corporate-camouflage-why-funny-work-from-home-shirts-are-the-new-power-suit" class="auto-link internal-link" title="The Corporate Camouflage: Why Funny Work From Home Shirts Are the New Power Suit">Work From Home</a> Pajama Shirt," we aren't talking about that oversized flannel top with cartoon sheep on it. We are talking about garments designed with the relaxed silhouettes of sleepwear but the structural details of professional attire. Think camp collars, piped edges, and high-quality buttons.</p>
 
     <p>In my experience, the best pajama shirts share three specific traits:</p>
     <ul>
@@ -63,7 +63,7 @@ read_time: "5 min read"
     <p>If you're going to spend 8 to 10 hours in a single shirt, the fabric isn't just an aesthetic choice; it’s a functional one. Sitting for long periods creates micro-climates against your skin. If your shirt doesn't breathe, you'll find yourself fidgety and distracted.</p>
 
     <h3>1. Mulberry Silk</h3>
-    <p>The <a href="/blog/p-the-plastic-free-revolution-why-sustainability-awareness-tote-bags-are-the-new-corporate-gold-standa" class="auto-link internal-link" title="The Plastic-Free Revolution: Why Sustainability Awareness Tote Bags are the New Corporate Gold Standard">gold standard</a> for the luxury freelancer. Silk is naturally thermoregulating—it keeps you cool when the afternoon sun hits <a href="/blog/the-ultimate-guide-to-choosing-and-styling-wall-art-prints-for-your-home" class="auto-link internal-link" title="The Ultimate Guide to Choosing and Styling Wall Art Prints for Your Home">your home</a> office and warm during those early morning drafting sessions. However, it requires high maintenance. If you aren't prepared to hand-wash, move on.</p>
+    <p>The gold standard for the luxury freelancer. Silk is naturally thermoregulating—it keeps you cool when the afternoon sun hits <a href="/blog/the-ultimate-guide-to-choosing-and-styling-wall-art-prints-for-your-home" class="auto-link internal-link" title="The Ultimate Guide to Choosing and Styling Wall Art Prints for Your Home">your home</a> office and warm during those early morning drafting sessions. However, it requires high maintenance. If you aren't prepared to hand-wash, move on.</p>
 
     <h3>2. Tencel and Lyocell</h3>
     <p>These are semi-synthetic fibers made from wood pulp. They are incredibly soft, drape like silk, but are much more durable. For the eco-conscious freelancer, Tencel is a winner because it uses 80% less water than cotton during production.</p>
@@ -147,7 +147,7 @@ read_time: "5 min read"
     <ul>
       <li><strong>Use Mesh Bags:</strong> If your pajama shirt is silk or Tencel, wash it in a mesh laundry bag to prevent snagging.</li>
       <li><strong>Avoid the Dryer:</strong> Heat is the enemy of drape. Air-dry your shirts on a padded hanger to maintain their shape.</li>
-      <li><strong>Steam, Don't Iron:</strong> A handheld steamer is a freelancer's <a href="/blog/p-the-ultimate-guide-to-matching-best-friend-aesthetic-t-shirts-beyond-the-bff-cliche" class="auto-link internal-link" title="The Ultimate Guide to Matching Best Friend Aesthetic T-Shirts: Beyond the "BFF" Cliche">best friend</a>. It removes "sleep lines" from the shirt in 60 seconds without the risk of scorching the fabric.</li>
+      <li><strong>Steam, Don't Iron:</strong> A handheld steamer is a freelancer's best friend. It removes "sleep lines" from the shirt in 60 seconds without the risk of scorching the fabric.</li>
     </ul>
   </section>
 
@@ -171,7 +171,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">How many 'work' shirts should a freelancer own?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">A <a href="/blog/p-the-foundation-of-style-master-the-art-of-the-capsule-wardrobe-t-shirt" class="auto-link internal-link" title="The Foundation of Style: Master the Art of the Capsule Wardrobe T-Shirt">capsule wardrobe</a> of 3 to 5 high-quality "pajama-style" professional shirts is usually sufficient for a full work week, assuming you rotate them and spot-clean as needed.</p>
+        <p itemprop="text">A capsule wardrobe of 3 to 5 high-quality "pajama-style" professional shirts is usually sufficient for a full work week, assuming you rotate them and spot-clean as needed.</p>
       </div>
     </div>
 

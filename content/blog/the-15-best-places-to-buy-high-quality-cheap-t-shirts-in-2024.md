@@ -113,7 +113,7 @@ read_time: "10 min read"
 <li>Use low heat only when the care label allows it; high heat can shrink cotton and damage stretch fibers.</li>
 <li>Store heavier tees folded if hanger marks or shoulder stretching are a concern.</li>
 </ul>
-<p>If the new basics are part of a custom project, our <a href="/blog/p-the-ultimate-guide-to-designing-your-own-t-shirt-online-from-concept-to-closet" class="internal-link" title="The Ultimate Guide to Designing Your Own T-Shirt Online: From Concept to Closet">T-shirt design guide</a> covers the path from concept to a printable file.</p>
+<p>If the new basics are part of a custom project, our T-shirt design guide covers the path from concept to a printable file.</p>
 
 <h2>Frequently asked questions</h2>
 <h3>What is the best place to buy affordable quality T-shirts?</h3>
@@ -138,7 +138,7 @@ read_time: "10 min read"
 <h2>Related guides</h2>
 <p>Continue with these related AIPrintVerse guides:</p>
 <ul>
-<li><a href="/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide" class="internal-link">Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</a></li>
+<li>Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</li>
 <li><a href="/blog/v-neck-vs-crew-neck-the-definitive-guide-to-choosing-the-right-neckline" class="internal-link">V-Neck vs Crew Neck: Which T-Shirt Neckline Should You Choose?</a></li>
 </ul>
 

@@ -84,7 +84,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Family &amp; Gifting Guides</h2>
     <ul>
-      <li>Browse more in our <a href="/designs">Design Gallery</a>, or read <a href="/blog/beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026">Best Personalized Gifts of 2026</a> and <a href="/blog/the-ultimate-guide-to-custom-family-shirts-from-reunion-keepsakes-to-viral-holiday-moments">Custom Family Shirts Guide</a>.</li>
+      <li>Browse more in our <a href="/designs">Design Gallery</a>, or read <a href="/blog/beyond-the-monogram-the-definitive-guide-to-the-best-personalized-gifts-of-2026">Best Personalized Gifts of 2026</a> and Custom Family Shirts Guide.</li>
     </ul>
   </section>
 </article>

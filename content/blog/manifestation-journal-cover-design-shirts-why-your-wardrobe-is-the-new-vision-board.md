@@ -44,7 +44,7 @@ read_time: "5 min read"
     <p>When you put on a shirt featuring a manifestation journal cover design, it isn't just a fashion choice. It’s a sensory anchor. Every time you catch your reflection in a window or a mirror, your brain receives a visual "ping" of your intention. Think of it as a mobile vision board that follows you throughout your day. While a traditional journal stays on your nightstand, a manifestation shirt moves through the world with you, interacting with your energy and the energy of those around you.</p>
 
     <p>What's interesting is how this impacts our Reticular Activating System (RAS). The RAS is the brain's filter—it decides what information is important enough to enter our conscious mind. By wearing your goals, you are essentially telling your RAS: "This is important. Look for opportunities that match this frequency."</p>
-    <p><a href="#internal-link-manifestation-basics">Learn more about the fundamentals of daily manifestation here.</a></p>
+    <p>Learn more about the fundamentals of daily manifestation here.</p>
   </section>
 
   <section id="design-elements">
@@ -155,7 +155,7 @@ read_time: "5 min read"
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Does wearing an affirmation shirt <a href="/blog/p-the-psychology-of-stationery-why-daily-affirmations-stickers-for-planners-actually-work" class="auto-link internal-link" title="The Psychology of Stationery: Why Daily Affirmations Stickers for Planners Actually Work">actually work</a>?</h3>
+      <h3 itemprop="name">Does wearing an affirmation shirt actually work?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">While the shirt itself <a href="/blog/holiday-party-tees-why-looking-festive-doesnt-have-to-mean-wearing-a-scratchy-sweater" class="auto-link internal-link" title="Holiday Party Tees: Why Looking Festive Doesn't Have to Mean Wearing a Scratchy Sweater">doesn't have</a> magical powers, it works through the psychological principle of enclothed cognition. It acts as a constant visual reminder (an anchor) that keeps your goals top-of-mind, helping you stay aligned with the actions required to achieve them.</p>
       </div>
@@ -171,7 +171,7 @@ read_time: "5 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Can I wear these shirts to a professional job?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Yes, especially the minimalist journal cover styles. When paired with a blazer or structured trousers, these designs look like sophisticated <a href="/blog/p-the-renaissance-of-retro-18-essential-aesthetic-thrift-shop-style-graphic-tees" class="auto-link internal-link" title="The Renaissance of Retro: 18 Essential Aesthetic Thrift Shop Style Graphic Tees">graphic tees</a> rather than "spiritual wear," making them perfectly acceptable for business-casual environments.</p>
+        <p itemprop="text">Yes, especially the minimalist journal cover styles. When paired with a blazer or structured trousers, these designs look like sophisticated <a href="/blog/the-renaissance-of-retro-18-essential-aesthetic-thrift-shop-style-graphic-tees" class="auto-link internal-link" title="The Renaissance of Retro: 18 Essential Aesthetic Thrift Shop Style Graphic Tees">graphic tees</a> rather than "spiritual wear," making them perfectly acceptable for business-casual environments.</p>
       </div>
     </div>
 

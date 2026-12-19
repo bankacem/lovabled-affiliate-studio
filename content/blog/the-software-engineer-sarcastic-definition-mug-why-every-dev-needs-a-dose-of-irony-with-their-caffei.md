@@ -42,7 +42,7 @@ read_time: "5 min read"
     <h2>The Psychology of Developer Sarcasm</h2>
     <p>Walk into any high-growth tech firm—from the giants in Mountain View to a three-person startup in a garage—and you’ll likely see a specific brand of humor sitting on the desks. It’s dry, slightly cynical, and usually printed on a 15oz ceramic vessel. But why do software engineers gravitate toward sarcasm? It isn't just about being "The Smartest Person in the Room."</p>
 
-    <p>In my years observing technical teams, I’ve found that sarcasm acts as a coping mechanism for the inherent absurdity of the job. Software engineering is one of the few professions where you spend 90% of your time failing (debugging) to achieve 10% success (deployment). According to a 2023 survey of developer <a href="/blog/p-the-stick-on-revolution-why-mental-health-awareness-stickers-are-more-than-just-decor" class="auto-link internal-link" title="The Stick-on Revolution: Why Mental Health Awareness Stickers Are More Than Just Decor">mental health</a>, nearly 58% of engineers reported experiencing imposter syndrome. A mug that defines a programmer as <em>"An organism that turns caffeine into code and sarcasm"</em> isn't just a joke; it's a badge of resilience.</p>
+    <p>In my years observing technical teams, I’ve found that sarcasm acts as a coping mechanism for the inherent absurdity of the job. Software engineering is one of the few professions where you spend 90% of your time failing (debugging) to achieve 10% success (deployment). According to a 2023 survey of developer mental health, nearly 58% of engineers reported experiencing imposter syndrome. A mug that defines a programmer as <em>"An organism that turns caffeine into code and sarcasm"</em> isn't just a joke; it's a badge of resilience.</p>
 
     <p>What’s interesting is how these items lower the barrier for social interaction. For an introverted developer, a sarcastic mug acts as a passive conversation starter. It signals, "I understand the struggle of the 2:00 AM deployment," without requiring a single word of small talk.</p>
   </section>
@@ -70,7 +70,7 @@ read_time: "5 min read"
 
   <section id="technical-specs">
     <h2>Material Science: Ceramic vs. Bone China vs. Enamel</h2>
-    <p>Not all mugs are created equal. If you're buying this for someone who spends 10 hours a day at a mechanical keyboard, the technical specs matter <a href="/blog/p-the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> you think. Most "merch" mugs use standard stoneware, but there are nuances:</p>
+    <p>Not all mugs are created equal. If you're buying this for someone who spends 10 hours a day at a mechanical keyboard, the technical specs matter <a href="/blog/the-quiet-revolution-why-the-choose-peace-over-chaos-minimalist-shirt-is-more-than-a-fashion-stateme" class="auto-link internal-link" title="The Quiet Revolution: Why the 'Choose Peace Over Chaos' Minimalist Shirt is More Than a Fashion Statement">more than</a> you think. Most "merch" mugs use standard stoneware, but there are nuances:</p>
 
     <p><strong>Sublimation Printing:</strong> This is the industry standard for sarcastic mugs. Unlike screen printing, which sits on top of the glaze and can flake off, sublimation dyes the ceramic itself. This ensures the definition of "Algorithm" doesn't disappear after three cycles in a Bosch dishwasher.</p>
 
