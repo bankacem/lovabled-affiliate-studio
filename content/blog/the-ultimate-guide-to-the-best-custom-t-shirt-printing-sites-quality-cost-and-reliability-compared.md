@@ -13,7 +13,7 @@ author: "Emma Carter"
 image: "/blog-images/0edd28f4f413c5b149d2.webp"
 image_alt: "The Ultimate Guide to the Best Custom T-Shirt Printing Sites: Quality, Cost, and Reliability Compared"
 date: "2026-07-02"
-updated: "2026-12-11"
+updated: "2026-12-18"
 status: "published"
 scheduled_at: ""
 read_time: "5 min read"
@@ -191,4 +191,30 @@ read_time: "5 min read"
       </div>
     </div>
   </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which custom t-shirt printing site is best for ordering just 1 shirt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Printful, Printify, and Gelato all support true no-minimum single-shirt DTG orders with no screen setup fees."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I switch from DTG to bulk screen printing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Once you order 24 or more identical shirts with 1 to 4 ink colors, bulk screen printing typically lowers your per-shirt cost significantly."
+      }
+    }
+  ]
+}
+</script>
+
 </article>
