@@ -138,7 +138,7 @@ read_time: "10 min read"
 <h2>Related guides</h2>
 <p>Continue with these related AIPrintVerse guides:</p>
 <ul>
-<li>Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</li>
+<li><a href="/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide" class="internal-link">Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</a></li>
 <li><a href="/blog/v-neck-vs-crew-neck-the-definitive-guide-to-choosing-the-right-neckline" class="internal-link">V-Neck vs Crew Neck: Which T-Shirt Neckline Should You Choose?</a></li>
 </ul>
 

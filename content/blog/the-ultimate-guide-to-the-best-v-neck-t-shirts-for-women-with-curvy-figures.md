@@ -126,6 +126,3 @@ read_time: "8 min read"
     <p>The half-tuck (front tucked, back loose) is the most versatile: it shows your waist while keeping hip coverage. A full tuck works with high-waisted bottoms; fully untucked works if the hem hits mid-hip and the shirt has enough structure not to tent.</p>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

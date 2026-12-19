@@ -158,6 +158,3 @@ read_time: "9 min read"
 
   <p>Want more wardrobe staples? <a href="/designs">Browse the full designs collection</a> — new artwork is added regularly. And for the neckline that pairs best with layering, see our <a href="/blog/the-ultimate-guide-to-v-neck-shirts-style-fit-and-fashion-mastery">V-neck guide</a>.</p>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

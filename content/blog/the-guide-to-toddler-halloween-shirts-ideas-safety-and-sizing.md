@@ -132,6 +132,3 @@ read_time: "9 min read"
     <p>Cotton ones can, especially in hot dryers. Size up if you're between sizes, wash cold, and tumble dry low to minimize shrinkage and protect the print.</p>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

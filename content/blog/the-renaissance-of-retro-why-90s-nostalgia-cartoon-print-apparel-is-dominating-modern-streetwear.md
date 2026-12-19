@@ -178,6 +178,3 @@ read_time: "9 min read"
 
   <p>Related reading: our <a href="/blog/the-ultimate-guide-to-retro-designs-how-to-master-vintage-style-in-modern-fashion">retro designs master guide</a>, the <a href="/blog/the-renaissance-of-retro-why-vintage-style-oversized-t-shirts-dominate-modern-streetwear">oversized vintage tee guide</a>, and the <a href="/blog/the-renaissance-of-retro-18-essential-aesthetic-thrift-shop-style-graphic-tees">thrift-shop graphic tee roundup</a> — or browse <a href="/designs">AIPrintVerse designs</a>.</p>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

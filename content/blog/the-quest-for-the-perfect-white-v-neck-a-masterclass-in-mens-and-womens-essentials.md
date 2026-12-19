@@ -144,6 +144,3 @@ read_time: "8 min read"
     <p>A white tee worn weekly lasts roughly a year of looking truly white, even with good care. Keep a rotation of two or three and one pristine spare for occasions that matter.</p>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

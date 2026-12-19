@@ -78,7 +78,7 @@ read_time: "5 min read"
     <h3>3. Hanes (Beefy-T and Ultraweight)</h3>
     <p>Hanes dominated the skate and surf scene. The "Beefy-T" is legendary for its 6.1 oz ringspun cotton. What I've found is that Hanes shirts tend to hold their shape better than almost any other brand from the era. If you want a shirt that doesn't look like a "bell" at the bottom after 100 washes, look for the red Hanes tag.</p>
 
-    <p><a href="#internal-link-to-authentication-guide">Learn more about identifying vintage tags here.</a></p>
+    <p>Learn more about identifying vintage tags here.</p>
   </section>
 
   <section id="comparison" class="comparison-section">

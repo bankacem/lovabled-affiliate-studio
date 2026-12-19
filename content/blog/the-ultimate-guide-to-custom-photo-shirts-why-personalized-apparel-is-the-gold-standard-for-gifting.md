@@ -221,10 +221,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Custom Shirt Guides</h2>
     <ul>
-      <li>Compare print tech in <a href="/blog/what-is-dtg-printing-the-2024-guide-to-direct-to-garment-technology">What Is DTG Printing?</a> and order 1-unit gifts in Cheap Custom T-Shirts No Minimum.</li>
+      <li>Compare print tech in <a href="/blog/what-is-dtg-printing-the-2024-guide-to-direct-to-garment-technology">What Is DTG Printing?</a> and order 1-unit gifts in <a href="/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide">Cheap Custom T-Shirts No Minimum</a>.</li>
     </ul>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

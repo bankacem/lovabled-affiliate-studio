@@ -152,6 +152,3 @@ read_time: "8 min read"
 <li><a href="/blog/the-ultimate-guide-to-custom-phone-cases-design-protection-and-style" class="internal-link">Custom Phone Cases: Protection, Materials &amp; Buying Guide</a></li>
 </ul>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

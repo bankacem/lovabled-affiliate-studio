@@ -208,6 +208,3 @@ The best canvas print is not necessarily the largest or the one with the biggest
       </div>
     </div>
   </section>
-
-<h3>Related Reading</h3>
-<ul></ul>

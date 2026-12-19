@@ -57,7 +57,7 @@ read_time: "5 min read"
     <h3>The Cotton V-Neck Tee</h3>
     <p>For a weekend brunch or a creative agency meeting, a high-quality Pima cotton V-neck is acceptable. The key word here is <em>quality</em>. Avoid the thin, three-pack undershirts. You need a "heavyweight" cotton (around 180-200 GSM) that holds its shape. If the collar begins to curl or "bacon," the look is ruined instantly.</p>
 
-    <p><a href="#internal-link-to-mens-fabrics-guide">Learn more about choosing the right menswear fabrics here.</a></p>
+    <p>Learn more about choosing the right menswear fabrics here.</p>
   </section>
 
   <section id="fit-and-silhouette">

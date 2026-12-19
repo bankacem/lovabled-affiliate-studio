@@ -196,7 +196,7 @@ read_time: "8 min read"
           <tr><td><strong>Installing 15+ Paid Apps on Day 1</strong></td><td>Adds $150+/mo in fixed overhead before your first sale</td><td>Start lean: Shopify Basic ($29–$39/mo) + Printful/Printify + 1 free email/review app</td></tr>
           <tr><td><strong>Expecting Free Built-In Traffic</strong></td><td>Unlike Etsy or Amazon, Shopify has zero marketplace search traffic</td><td>Pair Shopify with TikTok/Reels organic content, Pinterest pins, or Meta retargeting</td></tr>
           <tr><td><strong>Skipping Email Capture Popups</strong></td><td>Losing 97% of first-time visitors forever</td><td>Offer a 10% first-order discount popup and automated abandoned-cart emails from day 1</td></tr>
-          <tr><td><strong>Never Ordering a Physical Sample</strong></td><td>Unchecked print placement or color shifts cause chargebacks</td><td>Order 1 sample of your hero blank (Bella+Canvas 3001 or Comfort Colors 1717) for real photos</td></tr>
+          <tr><td><strong>Never Ordering a Physical Sample</strong></td><td>Unchecked print placement or color shifts cause chargebacks</td><td>Order 1 sample of your hero blank (<a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001</a> or <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a>) for real photos</td></tr>
         </tbody>
       </table>
     </div>

@@ -174,6 +174,3 @@ read_time: "9 min read"
 
   <p>For more on the era-specific side, see our <a href="/blog/the-renaissance-of-retro-why-90s-nostalgia-cartoon-print-apparel-is-dominating-modern-streetwear">90s nostalgia cartoon apparel guide</a>, the <a href="/blog/the-renaissance-of-rebellion-retro-streetwear-brands-taking-over-2026">retro streetwear brands guide</a>, and our <a href="/blog/the-renaissance-of-retro-18-essential-aesthetic-thrift-shop-style-graphic-tees">thrift-shop graphic tee roundup</a> — or browse <a href="/designs">AIPrintVerse designs</a> for retro-inspired originals.</p>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

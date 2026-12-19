@@ -85,7 +85,7 @@ read_time: "5 min read"
       <li><strong>Construction:</strong> 100% Cotton (Heathers vary with Polyester blends).</li>
     </ul>
 
-    <p><a href="#internal-link-top-printing-methods">Internal Link: Best printing methods for 100% cotton garments</a></p>
+    <p>Internal Link: Best printing methods for 100% cotton garments</p>
   </section>
 
   <section id="fit-and-feel">

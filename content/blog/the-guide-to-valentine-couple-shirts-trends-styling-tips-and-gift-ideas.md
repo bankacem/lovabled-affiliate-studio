@@ -205,6 +205,3 @@ read_time: "11 min read"
 </div>
 </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

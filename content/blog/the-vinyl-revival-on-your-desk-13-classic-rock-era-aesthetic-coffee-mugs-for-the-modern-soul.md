@@ -170,6 +170,3 @@ read_time: "9 min read"
     <li><a href="/designs" class="internal-link">Browse the design collection</a></li>
   </ul>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

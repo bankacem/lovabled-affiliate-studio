@@ -212,10 +212,7 @@ read_time: "5 min read"
   <section id="official-sources">
     <h2>Related Apparel &amp; Collector Guides</h2>
     <ul>
-      <li>Read <a href="/blog/the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history">Storing Vintage T-Shirts</a> and Best Graphic Tees Under $30.</li>
+      <li>Read <a href="/blog/the-ultimate-guide-to-storing-vintage-t-shirts-preserving-textile-history">Storing Vintage T-Shirts</a> and <a href="/blog/best-graphic-tees-under-30-unbeatable-style-without-breaking-the-bank">Best Graphic Tees Under $30</a>.</li>
     </ul>
   </section>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

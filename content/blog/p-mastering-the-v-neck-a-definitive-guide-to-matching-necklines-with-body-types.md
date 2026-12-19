@@ -57,7 +57,7 @@ read_time: "5 min read"
     <p>If you carry weight in your midsection, the goal is to draw the eye upward toward the face. A shallow V-neck does exactly this. It prevents the "floating head" look that sometimes occurs with crew necks on larger frames. By creating a point that leads the eye toward the center of the body, it detracts from the width of the shoulders and waist.</p>
 
     <h3>The Ectomorph (Lean Build)</h3>
-    <p>Here’s where we need to be careful. In my experience, very thin individuals need to be cautious with deep V-necks. If the V is too wide or too deep, it can make a lean chest look hollow. For these body types, a "shallow V" is the sweet spot. It provides the style benefits without making the wearer look frail. <a href="#internal-link-to-fabric-guide">Choosing a heavier weight fabric</a> can also help add some necessary bulk to the frame.</p>
+    <p>Here’s where we need to be careful. In my experience, very thin individuals need to be cautious with deep V-necks. If the V is too wide or too deep, it can make a lean chest look hollow. For these body types, a "shallow V" is the sweet spot. It provides the style benefits without making the wearer look frail. Choosing a heavier weight fabric can also help add some necessary bulk to the frame.</p>
   </section>
 
   <section id="depth-matters">

@@ -76,7 +76,7 @@ read_time: "4 min read"
 <h2>Related guides</h2>
 <p>Continue with these related AIPrintVerse guides:</p>
 <ul>
-<li>Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</li>
+<li><a href="/blog/cheap-custom-t-shirts-no-minimum-a-comprehensive-guide" class="internal-link">Cheap Custom T-Shirts No Minimum: How to Order One Without Overspending</a></li>
 </ul>
 
 <h2>References</h2>

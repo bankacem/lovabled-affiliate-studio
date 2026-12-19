@@ -56,7 +56,7 @@ read_time: "5 min read"
     <h3>For the Audio Enthusiast</h3>
     <p>While everyone has Spotify, not everyone has an <strong>Audible Premium Plus</strong> membership or a subscription to a high-fidelity streaming service like <strong>Tidal</strong>. Statistics show that the audiobook market is growing by roughly 25% year-over-year, making this a very safe bet for commuters and bookworms alike.</p>
 
-    <p><a href="#internal-link-to-best-subscription-boxes">Looking for more recurring gift ideas? Check our guide on the best subscription boxes for 2026.</a></p>
+    <p>Looking for more recurring gift ideas? Check our guide on the best subscription boxes for 2026.</p>
 
     </section>
 

@@ -166,6 +166,3 @@ read_time: "7 min read"
 
   <p>Related reading: <a href="/blog/line-crossing-laughs-the-science-and-psychology-of-offensive-shirts-that-are-actually-funny">where the line is on edgy humor</a>, <a href="/blog/the-art-of-the-eye-roll-why-sarcastic-t-shirt-sayings-are-dominating-modern-streetwear">sarcastic t-shirt sayings</a>, and the <a href="/designs">design collection</a>.</p>
 </article>
-
-<h3>Related Reading</h3>
-<ul></ul>

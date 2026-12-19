@@ -57,7 +57,7 @@ read_time: "5 min read"
     <h3>National Parks Pass</h3>
     <p>The "America the Beautiful" Senior Pass is perhaps the most undervalued gift in existence. For a modest one-time fee, it grants lifetime access to over 2,000 federal recreation sites. It’s not just a card; it’s a nudge to get outside, hike the Tetons, and breathe in something other than office air.</p>
 
-    <p><a href="#internal-link-travel-gear">Check out our guide on the best travel gear for retirees here.</a></p>
+    <p>Check out our guide on the best travel gear for retirees here.</p>
   </section>
 
   <section id="hobbyist">
