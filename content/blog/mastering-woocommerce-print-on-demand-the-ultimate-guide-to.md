@@ -154,7 +154,7 @@ read_time: "8 min read"
   <section id="pitfalls">
     <h2>Common Pitfalls</h2>
     <ol>
-      <li><strong>Ignoring the cash-flow gap.</strong> Providers charge you within a day; customer payouts take longer. Keep a buffer.</li>
+      <li><strong>Ignoring the cash-flow gap.</strong> Fulfillment providers may charge your payment method soon after an order is imported, depending on their billing settings; customer payouts follow your payment processor's schedule. Keep a buffer.</li>
       <li><strong>Copyright infringement.</strong> Trademarked characters and logos get listings removed and can cost you your payment processor. Original or properly licensed designs only.</li>
       <li><strong>Broken tracking sync.</strong> If tracking numbers do not reach the customer, support tickets pile up. Test this before launch.</li>
       <li><strong>Plugin neglect.</strong> Outdated WooCommerce or plugin versions break integrations. Update on a staging copy first, and keep backups.</li>
@@ -175,7 +175,7 @@ read_time: "8 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Which is better for POD: Printful or Printify on WooCommerce?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Printful suits those who value consistent quality and an easier setup; Printify suits those chasing lower base costs who are willing to vet individual print providers. Order samples from whichever you choose.</p>
+        <p itemprop="text">Printful offers a direct fulfillment integration with WooCommerce, while Printify lets sellers choose among independent print providers. Compare the specific products, fulfillment locations, pricing, and sample quality before choosing either service.</p>
       </div>
     </div>
 
