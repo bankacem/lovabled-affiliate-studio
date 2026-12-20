@@ -40,20 +40,21 @@ read_time: "8 min read"
   </div>
 
   <section id="shopify-pod-2026-costs">
-    <h2>Shopify Print on Demand Pricing &amp; Real Fees (2026–2027)</h2>
-    <p>Most new POD brands should start on <strong>Shopify Basic</strong> ($39/month, or <strong>$29/month billed yearly</strong>) with <strong>Shopify Payments</strong> (2.9% + 30¢ per order, 0% extra Shopify transaction fee—using a third-party gateway adds a 2% penalty on Basic). Each product supports up to <strong>2,048 variants</strong> so all sizes and colors fit on one page.</p>
+    <h2>Shopify Print on Demand Pricing &amp; Illustrative Fee Comparison (2026–2027)</h2>
+    <p>Most new POD brands start on <strong>Shopify Basic</strong> ($39 USD/month, or <strong>$29 USD/month billed yearly</strong>) with <strong>Shopify Payments</strong> (US online card rates from <strong>2.9% + 30¢ USD</strong>, with no extra Shopify third-party transaction fee; using a third-party payment provider instead of Shopify Payments on Basic can add a <strong>2% Shopify transaction fee</strong> on top of your gateway's own processing fees). Higher tiers include <strong>Grow</strong> ($105/mo monthly or $79/mo yearly, card rates from 2.7% + 30¢) and <strong>Advanced</strong> ($399/mo monthly or $299/mo yearly, card rates from 2.5% + 30¢)—verified on December 11, 2026 against <a href="https://www.shopify.com/pricing" target="_blank" rel="noopener noreferrer">Shopify's official pricing page</a>. Shopify also supports up to <strong>2,048 variants per product</strong>, making it easier to keep all sizes and colors on one product page.</p>
+    <p>Here is an <strong>illustrative per-order fee comparison</strong> on a single <strong>$29.99</strong> standard organic US t-shirt order (verified on December 11, 2026 against Shopify and <a href="https://www.etsy.com/legal/fees" target="_blank" rel="noopener noreferrer">Etsy's official Fees &amp; Payments Policy</a>; assumes $0 sales tax—note that Etsy's payment processing fee applies to total sale amount including shipping and any applicable sales tax—and excludes Shopify's fixed monthly subscription and any optional advertising or Etsy Offsite Ads fees):</p>
     <div style="overflow-x:auto;">
       <table>
         <thead>
-          <tr><th>Channel (on a $29.99 Shirt)</th><th>Platform &amp; Payment Fees</th><th>Fee Savings per Shirt</th></tr>
+          <tr><th>Channel (Illustrative $29.99 US Order)</th><th>Per-Order Platform &amp; Payment Fees</th><th>Key Trade-Off</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Shopify Basic (Shopify Payments)</strong></td><td>~$1.17 (2.9% + 30¢)</td><td><strong>Saves ~$2.13/shirt vs Etsy</strong></td></tr>
-          <tr><td><strong>Etsy Marketplace</strong></td><td>~$3.30 (6.5% transaction + ~3% + 25¢ + $0.20 listing)</td><td>Built-in marketplace traffic</td></tr>
+          <tr><td><strong>Shopify Basic (Shopify Payments)</strong></td><td>~$1.17 (2.9% + $0.30)</td><td>~$2.13 lower per-order fee in this example; requires $29–$39/mo subscription &amp; own traffic</td></tr>
+          <tr><td><strong>Etsy Marketplace (Organic US Order)</strong></td><td>~$3.30 (6.5% transaction + 3% + $0.25 + $0.20 listing)</td><td>No monthly plan required &amp; built-in marketplace search traffic</td></tr>
         </tbody>
       </table>
     </div>
-    <p><strong>Margin Tip:</strong> Always price 2XL–5XL sizes $2–$6 higher than S–XL to cover supplier upcharges, and compare <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a> paid plans once you pass ~18–20 shirts per month.</p>
+    <p><strong>Margin Tip:</strong> Price 2XL–5XL sizes higher than S–XL to cover supplier upcharges, and review <a href="/blog/printify-vs-printful-the-ultimate-2024-showdown-for-e-commer">Printify vs Printful</a> paid plans once your monthly product spend approaches their break-even thresholds.</p>
   </section>
 
 
@@ -143,7 +144,7 @@ read_time: "8 min read"
     </ol>
   </section>
 
-  <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
+  <section id="faq" class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -156,7 +157,14 @@ read_time: "8 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Can I use multiple POD suppliers on one Shopify store?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Yes. Many merchants use one supplier for apparel and another for home goods. Just be aware that items from different suppliers ship in separate packages, so set customer expectations accordingly.</p>
+        <p itemprop="text">Yes. Many merchants connect both Printful and Printify—for example, routing core tees through a vetted Printify provider while using Printful for embroidered hats, heavyweight hoodies, or custom inside neck labels. Just note that items from different suppliers ship in separate packages, so set customer expectations clearly.</p>
+      </div>
+    </div>
+
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">When is Shopify cheaper than Etsy for print on demand?</h3>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">In a hypothetical $29.99 organic US t-shirt example assuming $0 sales tax, Shopify Payments fees (~$1.17) are about $2.13 lower than Etsy's standard fees (~$3.30). As a purely illustrative break-even calculation (ignoring traffic acquisition costs, taxes, and ads), roughly 14–19 orders per month would offset Shopify Basic's $29/mo (yearly) to $39/mo (monthly) subscription in per-order fee differences alone—not a guaranteed savings figure, since actual results depend on your traffic costs and order mix.</p>
       </div>
     </div>
 
@@ -184,7 +192,6 @@ read_time: "8 min read"
 
   <p>For the broader business picture beyond Shopify, see our <a href="/blog/the-ultimate-guide-to-print-on-demand-in-2025-start-your-business-today">print on demand business guide</a>.</p>
 
-  
   <section id="shopify-pod-mistakes-2026">
     <h2>4 Costly Mistakes When Launching a Shopify POD Store in 2026</h2>
     <div style="overflow-x:auto;">
@@ -195,25 +202,10 @@ read_time: "8 min read"
         <tbody>
           <tr><td><strong>Installing 15+ Paid Apps on Day 1</strong></td><td>Adds $150+/mo in fixed overhead before your first sale</td><td>Start lean: Shopify Basic ($29–$39/mo) + Printful/Printify + 1 free email/review app</td></tr>
           <tr><td><strong>Expecting Free Built-In Traffic</strong></td><td>Unlike Etsy or Amazon, Shopify has zero marketplace search traffic</td><td>Pair Shopify with TikTok/Reels organic content, Pinterest pins, or Meta retargeting</td></tr>
-          <tr><td><strong>Skipping Email Capture Popups</strong></td><td>Losing 97% of first-time visitors forever</td><td>Offer a 10% first-order discount popup and automated abandoned-cart emails from day 1</td></tr>
+          <tr><td><strong>Skipping Email Capture Popups</strong></td><td>Most first-time visitors leave without buying on their first visit</td><td>Offer a first-order discount popup and automated abandoned-cart emails from day 1</td></tr>
           <tr><td><strong>Never Ordering a Physical Sample</strong></td><td>Unchecked print placement or color shifts cause chargebacks</td><td>Order 1 sample of your hero blank (<a href="/blog/the-definitive-guide-to-the-bella-canvas-3001-why-its-the-gold-standard-for-custom-apparel">Bella+Canvas 3001</a> or <a href="/blog/the-comfort-colors-1717-deep-dive-why-this-heavyweight-tee-rules-the-custom-apparel-world">Comfort Colors 1717</a>) for real photos</td></tr>
         </tbody>
       </table>
-    </div>
-  </section>
-  <section id="faq-2026" class="faq" itemscope itemtype="https://schema.org/FAQPage">
-    <h2>Frequently Asked Questions (2026)</h2>
-    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">When is Shopify cheaper than Etsy for print on demand?</h3>
-      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-        <p itemprop="text">On a $29.99 shirt, Shopify Payments fees (~$1.17) save roughly $2.13 per order compared to Etsy (~$3.30). Once you sell 15–20+ shirts per month consistently, Shopify Basic ($29/mo billed yearly) pays for itself in fee savings alone while giving you full customer email ownership.</p>
-      </div>
-    </div>
-    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Can I connect both Printful and Printify to the same Shopify store?</h3>
-      <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-        <p itemprop="text">Yes. Many successful Shopify POD brands route standard tees through Printify for higher margins while using Printful for embroidered hats, heavyweight hoodies, and custom inside neck labels.</p>
-      </div>
     </div>
   </section>
   <section id="official-sources">
