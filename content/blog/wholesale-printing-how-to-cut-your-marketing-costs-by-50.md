@@ -20,9 +20,9 @@ read_time: "8 min read"
     <h3>Key Takeaways</h3>
     <ul>
       <li><strong>Trade printers operate B2B:</strong> Wholesale printers serve resellers, agencies, and established businesses rather than walk-in retail buyers, keeping unit prices lower by batching jobs on industrial presses.</li>
-      <li><strong>Volume drives the break-even point:</strong> Digital short-run printing is cheaper for small quantities (typically under 250–500 units), while offset or bulk screen printing wins as quantities scale.</li>
+      <li><strong>Volume drives the break-even point:</strong> Digital short-run printing is generally cheaper for small quantities (roughly under 250–500 units, though exact thresholds vary by product and printer), while offset or bulk screen printing typically lowers unit cost as quantities scale. Actual percentage savings vary widely by product type, paper stock, order volume, and vendor—no fixed savings percentage is guaranteed.</li>
       <li><strong>Blind shipping protects your brand:</strong> Reputable trade printers ship in unbranded packaging with your return address, allowing designers and agencies to resell print seamlessly.</li>
-      <li><strong>Pre-press accuracy is your responsibility:</strong> To avoid costly reprints, files must be submitted in CMYK with proper bleed (typically 0.125 in), safe margins, and 300 DPI resolution.</li>
+      <li><strong>Pre-press accuracy is your responsibility:</strong> To avoid costly reprints, follow each printer's exact pre-press specification—typically including proper bleed (often 0.125 in), safe margins, 300 DPI resolution, and the color profile the vendor requests (usually CMYK, though some modern presses accept sRGB/PDF/X).</li>
     </ul>
   </div>
 
@@ -59,8 +59,8 @@ read_time: "8 min read"
         <tbody>
           <tr>
             <td><strong>Typical Sweet-Spot Volume</strong></td>
-            <td>1 to ~250–500 units</td>
-            <td>500 to 100,000+ units</td>
+            <td>Roughly 1 to 250–500 units (varies by product &amp; press)</td>
+            <td>Roughly 500+ units (varies by product &amp; press)</td>
           </tr>
           <tr>
             <td><strong>Unit Cost Curve</strong></td>
@@ -130,28 +130,28 @@ read_time: "8 min read"
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Do I need a Tax ID or Reseller Certificate to use a wholesale printer?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-        <p itemprop="text">Many true trade printers require a valid state resale certificate or business Tax ID (EIN) to verify that you are purchasing for resale or business use. In the US, a valid resale certificate typically allows you to purchase wholesale print inventory without paying sales tax upfront, while you collect and remit sales tax from your end customer according to state rules.</p>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Requirements vary by vendor and state. Some true trade-only printers require a valid state resale certificate or business Tax ID (EIN) to open an account, while others serve small businesses directly. Where a resale certificate applies under state law, it may allow you to purchase qualifying resale inventory tax-exempt while collecting and remitting sales tax from end customers.</p>
       </div>
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">What is the difference between RGB and CMYK for wholesale printing?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-        <p itemprop="text">RGB (Red, Green, Blue) is an additive light model used by screens, while CMYK (Cyan, Magenta, Yellow, Black) is a subtractive ink model used by printing presses. Converting artwork to CMYK before export prevents unexpected color shifts—especially with bright neons and saturated blues that cannot be reproduced with standard four-color ink.</p>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">RGB (Red, Green, Blue) is an additive light model used by screens, while CMYK (Cyan, Magenta, Yellow, Black) is a subtractive ink model used by most four-color presses. Always follow the specific color profile requested by your printer—most offset trade printers ask for CMYK, though some modern digital workflows accept sRGB PDF/X files and convert them using their own press profiles.</p>
       </div>
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">What is "bleed" in print file preparation?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Bleed is extra background artwork extended beyond the final trim line—commonly 0.125 inches (3 mm) on each side. Because industrial guillotines have tiny mechanical tolerances, bleed prevents thin white strips from appearing along the edges after cutting.</p>
       </div>
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">When should I stick with print on demand instead of wholesale printing?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Stay with print on demand when testing new designs, offering dozens of size/color variants with uncertain demand, or fulfilling single-unit orders. Switch to wholesale printing only for proven designs, standard packaging inserts, or bulk event orders where you know the inventory will move.</p>
       </div>
     </div>

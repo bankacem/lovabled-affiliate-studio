@@ -81,8 +81,8 @@ read_time: "9 min read"
           </tr>
           <tr>
             <td><strong>Catalog Size</strong></td>
-            <td>~560 curated products</td>
-            <td>1,300+ customizable products</td>
+            <td>600+ curated products</td>
+            <td>2,000+ customizable products</td>
           </tr>
           <tr>
             <td><strong>Quality Control</strong></td>
@@ -216,8 +216,8 @@ read_time: "9 min read"
     </div>
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Which gives higher profit margins on a Bella+Canvas 3001 tee?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-        <p itemprop="text">Printify typically delivers $1–$3+ more profit per shirt (especially with Printify Premium and a competitively priced US provider), while Printful wins on consistent in-house quality, embroidery, and custom inside neck labels.</p>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Margins depend on the specific print provider, shipping destination, and whether you subscribe to a paid plan. Printify often offers lower base garment costs through competitive US providers (especially with Printify Premium), while Printful focuses on centralized in-house quality, embroidery, and custom inside neck labels.</p>
       </div>
     </div>
   </section>
@@ -256,7 +256,7 @@ read_time: "9 min read"
       "name": "Which is more profitable in 2026: Printify or Printful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Printify generally offers higher profit margins per item due to lower base garment costs, while Printful excels in consistent in-house print quality and custom branding."
+        "text": "Actual margins depend on the garment blank, print provider, shipping destination, and plan tier. Printify can offer lower base garment costs through vetted providers, while Printful focuses on consistent in-house print quality and custom branding."
       }
     },
     {

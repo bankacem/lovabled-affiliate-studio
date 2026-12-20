@@ -162,7 +162,7 @@ read_time: "8 min read"
     </ol>
   </section>
 
-  <section class="faq" itemscope itemtype="https://schema.org/FAQPage">
+  <section id="faq" class="faq" itemscope itemtype="https://schema.org/FAQPage">
     <h2>Frequently Asked Questions</h2>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">

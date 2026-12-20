@@ -55,7 +55,7 @@ read_time: "9 min read"
         </tbody>
       </table>
     </div>
-    <p><strong>Worked Profit Example (Standard US Organic Order):</strong> Suppose you sell a Comfort Colors or Bella+Canvas graphic tee for <strong>$32.00</strong> (with free US shipping rolled into the price). With ~$14.00 production + $4.50 fulfillment shipping + $0.20 listing + $2.08 transaction (6.5%) + $1.21 payment processing (3% + $0.25), total Etsy fees are <strong>$3.49</strong>, leaving roughly <strong>$10.01 net profit (~31.3% margin)</strong> before any ads. If that same order arrives via a 15% Offsite Ad ($4.80), net profit drops to ~$5.21—which is why thin $20–$22 pricing rarely survives on Etsy. You can model your exact numbers with our <a href="/tools/etsy-pod-profit-calculator">Etsy POD Profit &amp; Fee Calculator</a>.</p>
+    <p><strong>Worked Profit Example (Illustrative US Organic Order, Assuming $0 Sales Tax):</strong> Suppose you sell a Comfort Colors or Bella+Canvas graphic tee for <strong>$32.00</strong> (with free US shipping rolled into the price) and no sales tax applies. Note that Etsy's payment processing fee (3% + $0.25 in the US) is calculated on the total sale amount including shipping and any applicable sales tax, so taxed orders will incur slightly higher processing fees. Under this zero-tax assumption—with ~$14.00 production + $4.50 fulfillment shipping + $0.20 listing + $2.08 transaction (6.5%) + $1.21 payment processing (3% + $0.25)—total Etsy fees are <strong>$3.49</strong>, leaving roughly <strong>$10.01 net profit (~31.3% margin)</strong> before any ads. If that same order arrives via a 15% Offsite Ad ($4.80), net profit drops to ~$5.21—which is why lower retail prices (such as $20–$22) can leave very thin margins whenever base production and shipping costs exceed ~$15–$18. You can model your exact numbers with our <a href="/tools/etsy-pod-profit-calculator">Etsy POD Profit &amp; Fee Calculator</a>.</p>
   </section>
 
   <section id="choosing-a-print-on-demand-service">
@@ -139,28 +139,28 @@ read_time: "9 min read"
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Is print on demand allowed on Etsy?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Yes. Etsy permits print on demand under its Creativity Standards as long as the artwork is your original design and you disclose your fulfillment provider (such as Printful, Printify, or Gelato) as a Production Partner on each listing.</p>
       </div>
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">Can I connect Redbubble or Society6 directly to Etsy?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">No. Redbubble and Society6 are standalone marketplaces, not Etsy fulfillment partners. To fulfill Etsy orders automatically, use an integrated fulfillment provider such as Printful, Printify, Gelato, or CustomCat.</p>
       </div>
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">How much does Etsy take per POD sale in the US?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">On a standard organic US order, Etsy charges a $0.20 listing fee, a 6.5% transaction fee (on item price plus shipping), and 3% + $0.25 for Etsy Payments—roughly 10% combined. If the buyer clicked an Etsy Offsite Ad, an additional 15% fee applies (12% for shops over $10,000 in annual sales).</p>
       </div>
     </div>
 
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">How many listings should a new Etsy POD shop launch with?</h3>
-      <div itemscope itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Start with 15 to 25 focused listings in one clear niche rather than hundreds of unrelated designs. That gives you enough data to test which styles, blanks, and keywords convert before scaling.</p>
       </div>
     </div>
