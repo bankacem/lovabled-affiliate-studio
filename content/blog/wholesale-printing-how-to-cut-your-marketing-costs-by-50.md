@@ -6,7 +6,7 @@ category: "Print on Demand Business"
 tags: ["wholesale printing", "trade printing", "offset vs digital", "print on demand", "marketing costs"]
 author: "Admin"
 image: "/blog-images/e5072f57943779aefd43.webp"
-image_alt: "Wholesale Printing: How to Cut Your Marketing Costs by 50%"
+image_alt: "Wholesale Printing: Guide to Reducing Business Printing Costs"
 date: "2026-03-09"
 updated: "2026-12-11"
 status: "published"
