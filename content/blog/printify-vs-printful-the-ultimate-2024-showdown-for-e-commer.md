@@ -42,7 +42,7 @@ read_time: "9 min read"
     <ul>
       <li><strong>Fulfillment model:</strong> Printful fulfills orders in its own facilities; Printify routes orders through a network of third-party print providers.</li>
       <li><strong>2026 pricing shift:</strong> Printify raised its monthly Premium plan from $29 to <strong>$39/month</strong> ($299/year) in February 2026, while Printful consolidated paid plans into <strong>Printful Growth ($24.99/month, waived free at $12,000/year in sales)</strong>.</li>
-      <li><strong>Profit margin:</strong> Printify still wins on per-unit profit (often $3–$4 more per standard tee), while Printful wins on out-of-the-box consistency and white-label branding.</li>
+      <li><strong>Profit margin:</strong> Actual margins depend on the garment blank, print provider, shipping destination, and subscription plan—Printify can offer lower base costs on certain products, while Printful emphasizes centralized consistency and white-label branding.</li>
       <li><strong>Best strategy:</strong> Many 6-figure POD sellers use both — Printify for high-margin everyday tees and Printful for premium branded lines.</li>
     </ul>
   </div>

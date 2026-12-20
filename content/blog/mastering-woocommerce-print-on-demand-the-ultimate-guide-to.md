@@ -8,7 +8,7 @@ author: "Emma Carter"
 image: "/blog-images/woocommerce-pod-guide.webp"
 image_alt: "WooCommerce Print on Demand: Setup Guide (2026)"
 date: "2026-07-04"
-updated: "2026-10-09"
+updated: "2026-12-11"
 status: "published"
 scheduled_at: ""
 read_time: "8 min read"
@@ -135,7 +135,7 @@ read_time: "8 min read"
           </tr>
           <tr>
             <td><strong>Data &amp; Store Ownership</strong></td>
-            <td>100% portable; you can move hosts anytime</td>
+            <td>WordPress/WooCommerce store data can generally be migrated between hosts, though some plugins, integrations, configurations, and third-party services may require reconfiguration</td>
             <td>Tied to Shopify's hosted ecosystem</td>
           </tr>
         </tbody>
