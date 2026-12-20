@@ -33,8 +33,8 @@ read_time: "8 min read"
     <h3>Key Takeaways</h3>
     <ul>
       <li>WooCommerce gives you full ownership and no per-sale platform fees, but you manage hosting and updates yourself.</li>
-      <li>Every major POD provider offers a WooCommerce plugin or API integration — compare on catalog, quality control, and shipping footprint.</li>
-      <li>Order samples before launch and keep a cash buffer: providers charge your card within a day while payouts can take several days to clear.</li>
+      <li>Several major POD providers—including Printful, Printify, and Gelato—offer documented WooCommerce plugins or API integrations; compare each option on catalog, quality control, and shipping footprint.</li>
+      <li>Order samples before launch and keep a cash buffer: fulfillment billing can happen quickly depending on your provider's billing settings, while customer payouts may take several days to clear.</li>
       <li>Make sure tracking numbers sync back to WooCommerce so customers actually receive them.</li>
     </ul>
   </div>
@@ -48,12 +48,12 @@ read_time: "8 min read"
 </figure>
 <ol>
       <li><strong>Order sync:</strong> The POD plugin sends the order details and design file to your provider.</li>
-      <li><strong>Billing:</strong> The provider charges your card for the base manufacturing cost plus shipping — usually within a day of the order.</li>
+      <li><strong>Billing:</strong> Depending on your provider's billing settings and account terms, the provider charges your payment method for the base manufacturing cost plus shipping—often soon after the order is submitted.</li>
       <li><strong>Production:</strong> The provider prints the product and runs a quality check.</li>
       <li><strong>Fulfillment:</strong> The item ships to the customer under your brand name.</li>
       <li><strong>Tracking:</strong> The tracking number syncs back to the WooCommerce order, which should trigger a customer notification.</li>
     </ol>
-    <p>Two things to note about this sequence. First, the money flow has a timing gap: your card gets charged quickly, but the customer's payment can take several days to reach your bank, so keep a modest cash buffer. Second, you are the merchant of record — the printing facility is your silent backend partner, and customers never interact with it.</p>
+    <p>Two things to note about this sequence. First, the money flow can create a timing gap: fulfillment charges may hit your payment method quickly depending on your provider's billing setup, while customer payouts can take several days to settle in your bank, so keep a modest cash buffer. Second, in a typical WooCommerce POD setup, you are the seller of record responsible to the customer—your fulfillment provider generally handles manufacturing and shipping, but does not take over your store's tax and legal obligations, which depend on your business location and applicable rules.</p>
   </section>
 
   <section id="plugins">
@@ -61,7 +61,7 @@ read_time: "8 min read"
     <p>WooCommerce does not include print on demand itself; you connect a fulfillment partner through their plugin or API. The main options:</p>
 
     <h3>Printful</h3>
-    <p>Offers a dedicated WooCommerce plugin with product sync, automatic order forwarding, and tracking sync. It runs its own fulfillment centers, which gives more consistent quality than marketplace models. Base prices tend to be higher, leaving tighter margins.</p>
+    <p>Offers a dedicated WooCommerce plugin with product sync, automatic order forwarding, and tracking sync. Printful operates its own fulfillment network rather than routing orders through third-party marketplaces—order samples to evaluate print quality and base pricing for your specific products.</p>
 
     <h3>Printify</h3>
     <p>Connects via plugin or API to a network of independent print providers. Often cheaper per unit, but quality varies by provider, so test each one you plan to use with sample orders.</p>
@@ -115,7 +115,7 @@ read_time: "8 min read"
           </tr>
           <tr>
             <td><strong>Hosting &amp; Infrastructure</strong></td>
-            <td>You pay for hosting (typically ~$10–$40/month for managed WordPress)</td>
+            <td>You pay for hosting (entry-level plans can start low, while WooCommerce's own guidance notes typical store hosting ranges roughly $25–$350/month depending on traffic and stack)</td>
             <td>Included and managed by Shopify</td>
           </tr>
           <tr>
