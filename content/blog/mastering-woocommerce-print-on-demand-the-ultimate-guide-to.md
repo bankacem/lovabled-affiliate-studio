@@ -97,15 +97,51 @@ read_time: "8 min read"
 
   <section id="vs-shopify">
     <h2>WooCommerce vs Shopify for POD: Cost and Control</h2>
-    <p>This is the decision most POD beginners wrestle with. Here is the honest comparison:</p>
-    <ul>
-      <li><strong>Platform cost:</strong> Shopify charges a monthly subscription plus transaction fees on each sale. WooCommerce itself is free; you pay for hosting (a few dollars to a few dozen per month depending on traffic) and any premium plugins. At higher sales volumes, avoiding per-sale platform fees is a real saving.</li>
-      <li><strong>Ease of setup:</strong> Shopify is hosted and mostly point-and-click. WooCommerce requires you to install WordPress, choose hosting, and handle updates — more work upfront, more control forever.</li>
-      <li><strong>SEO and content:</strong> WordPress was built for content. With plugins like Rank Math or Yoast, you get granular control over schema, URLs, and site structure — useful when your POD store competes on niche keywords.</li>
-      <li><strong>Customization:</strong> Anything is possible in WooCommerce if you can configure (or hire for) it. Shopify is simpler but constrains you to its ecosystem.</li>
-      <li><strong>Maintenance:</strong> This is WooCommerce's real cost: updates, backups, and security are yours. Managed hosting and automatic backups make this manageable.</li>
-    </ul>
-    <p>Rule of thumb: if you want the fastest path to a working store and do not mind the subscription, start with Shopify (see our <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify print on demand setup guide</a>). If you want full ownership, lower long-term platform costs, and content-driven SEO, WooCommerce is the stronger foundation.</p>
+    <p>Choosing between WooCommerce and Shopify comes down to whether you prefer predictable SaaS convenience or lower long-term platform fees and full ownership. Here is how the two compare for a US print-on-demand store:</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>Factor</th>
+            <th>WooCommerce (WordPress)</th>
+            <th>Shopify</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Software / Platform Fee</strong></td>
+            <td>$0 core plugin (open-source)</td>
+            <td>Monthly subscription plan (varies by tier)</td>
+          </tr>
+          <tr>
+            <td><strong>Hosting &amp; Infrastructure</strong></td>
+            <td>You pay for hosting (typically ~$10–$40/month for managed WordPress)</td>
+            <td>Included and managed by Shopify</td>
+          </tr>
+          <tr>
+            <td><strong>Payment Processing (US)</strong></td>
+            <td>Standard processor fees (e.g., Stripe / WooPayments ~2.9% + $0.30 per US card order); $0 extra platform fee</td>
+            <td>Shopify Payments card fees (varies by plan); additional third-party transaction fee if using an external gateway</td>
+          </tr>
+          <tr>
+            <td><strong>SEO &amp; Content Publishing</strong></td>
+            <td>Full WordPress CMS, custom URL structures, granular schema via Rank Math or Yoast</td>
+            <td>Good basics, but fixed URL prefixes (<code>/products/</code>, <code>/blogs/</code>) and simpler blogging tools</td>
+          </tr>
+          <tr>
+            <td><strong>Maintenance &amp; Security</strong></td>
+            <td>Your responsibility (updates, backups, plugin compatibility)</td>
+            <td>Handled by Shopify</td>
+          </tr>
+          <tr>
+            <td><strong>Data &amp; Store Ownership</strong></td>
+            <td>100% portable; you can move hosts anytime</td>
+            <td>Tied to Shopify's hosted ecosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Decision rule:</strong> If you want the fastest path to a live store with minimal technical upkeep, start with Shopify (see our <a href="/blog/shopify-print-on-demand-the-definitive-guide-to-building-a-l">Shopify print on demand setup guide</a>). If you plan to rely heavily on organic blog content, want full ownership of your checkout and data, and are comfortable managing WordPress updates on a staging site, WooCommerce is the stronger long-term foundation.</p>
   </section>
 
   <section id="launch">
