@@ -32,9 +32,9 @@ read_time: "9 min read"
     <h2>Key Takeaways</h2>
     <ul>
       <li><strong>Disclose your Production Partner:</strong> Etsy requires every POD listing to name the fulfillment partner (e.g., Printful, Printify, or Gelato) that prints and ships the order.</li>
-      <li><strong>Budget ~10% in standard US Etsy fees before ads:</strong> Factor in the $0.20 listing fee, 6.5% transaction fee (on item + shipping), and US payment processing (3% + $0.25), plus Offsite Ads (15%, or 12% above $10,000 annual sales) when applicable.</li>
+      <li><strong>Budget ~10% in standard US Etsy fees before ads:</strong> Factor in the $0.20 listing fee, 6.5% transaction fee (on item + shipping), and US payment processing (3% + $0.25), plus <a href="https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work" target="_blank" rel="noopener noreferrer">Etsy Offsite Ads</a> (Etsy automatically enrolls sellers; shops under $10,000 USD in any consecutive 365-day period may opt out or pay 15% on attributed orders, while shops reaching $10,000 USD or more have mandatory participation at 12%) when applicable.</li>
       <li><strong>Use true fulfillment integrators, not marketplaces:</strong> Connect Etsy to fulfillment partners like Printful, Printify, or Gelato—not standalone marketplaces like Redbubble or Society6.</li>
-      <li><strong>Win on mockups and long-tail search intent:</strong> Front-load your primary buyer phrase in the first 40 characters of the title, use all 13 multi-word tags, and lead with a natural lifestyle mockup.</li>
+      <li><strong>Win on mockups and buyer-friendly listings:</strong> Write clear, concise titles with the most important product traits near the beginning for readability, use all 13 multi-word tags, and lead with a natural lifestyle mockup.</li>
     </ul>
   </div>
 
@@ -51,11 +51,11 @@ read_time: "9 min read"
           <tr><td><strong>Listing Fee</strong></td><td>$0.20 USD per listing</td><td>Valid for 4 months or auto-renews when an item sells</td></tr>
           <tr><td><strong>Transaction Fee</strong></td><td>6.5%</td><td>Applied to displayed item price + shipping + gift wrap (excludes US sales tax)</td></tr>
           <tr><td><strong>Etsy Payments (US)</strong></td><td>3% + $0.25 USD</td><td>Standard US card processing fee per order</td></tr>
-          <tr><td><strong>Offsite Ads Fee</strong></td><td>15% (or 12% if &gt;$10,000/yr)</td><td>Charged only on attributed orders from Etsy offsite ads; mandatory above $10,000 in prior 365-day sales</td></tr>
+          <tr><td><strong>Offsite Ads Fee</strong></td><td>15% (or 12% at $10,000+ USD)</td><td>Etsy automatically enrolls sellers in <a href="https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work" target="_blank" rel="noopener noreferrer">Offsite Ads</a> and charges the fee only on attributed orders. Shops with less than $10,000 USD in any consecutive 365-day period may opt out (or pay 15% if enrolled); once a shop reaches $10,000 USD or more in any consecutive 365-day period, participation becomes mandatory at 12%</td></tr>
         </tbody>
       </table>
     </div>
-    <p><strong>Worked Profit Example (Illustrative US Organic Order, Assuming $0 Sales Tax):</strong> Suppose you sell a Comfort Colors or Bella+Canvas graphic tee for <strong>$32.00</strong> (with free US shipping rolled into the price) and no sales tax applies. Note that Etsy's payment processing fee (3% + $0.25 in the US) is calculated on the total sale amount including shipping and any applicable sales tax, so taxed orders will incur slightly higher processing fees. Under this zero-tax assumption—with ~$14.00 production + $4.50 fulfillment shipping + $0.20 listing + $2.08 transaction (6.5%) + $1.21 payment processing (3% + $0.25)—total Etsy fees are <strong>$3.49</strong>, leaving roughly <strong>$10.01 net profit (~31.3% margin)</strong> before any ads. If that same order arrives via a 15% Offsite Ad ($4.80), net profit drops to ~$5.21—which is why lower retail prices (such as $20–$22) can leave very thin margins whenever base production and shipping costs exceed ~$15–$18. You can model your exact numbers with our <a href="/tools/etsy-pod-profit-calculator">Etsy POD Profit &amp; Fee Calculator</a>.</p>
+    <p><strong>Worked Profit Example (Illustrative US Organic Order, Assuming $0 Sales Tax):</strong> Suppose you sell a Comfort Colors or Bella+Canvas graphic tee for <strong>$32.00 total with Free US Shipping</strong> (meaning $32.00 is the buyer's full order total including shipping, with $0 separate shipping charge and assuming $0 sales tax). Both Etsy's transaction fee (6.5%) and US payment-processing fee (3% + $0.25) apply to the item price plus shipping, and payment processing also applies to any applicable sales tax—so taxed orders will incur slightly higher processing fees. Under this $32.00 shipping-included, $0 sales-tax assumption—with ~$14.00 production + $4.50 fulfillment shipping + $0.20 listing + $2.08 transaction (6.5% of $32.00) + $1.21 payment processing (3% of $32.00 + $0.25)—total Etsy fees are <strong>$3.49</strong>, leaving roughly <strong>$10.01 net profit (~31.3% margin)</strong> before any ads. If that same order arrives via a 15% Offsite Ad ($4.80), net profit drops to ~$5.21—which is why lower retail prices (such as $20–$22) can leave very thin margins whenever base production and shipping costs exceed ~$15–$18. You can model your exact numbers with our <a href="/tools/etsy-pod-profit-calculator">Etsy POD Profit &amp; Fee Calculator</a>.</p>
   </section>
 
   <section id="choosing-a-print-on-demand-service">
@@ -101,8 +101,8 @@ read_time: "9 min read"
     <ol>
       <li><strong>Create your Etsy seller account and shop profile:</strong> Choose a focused niche name, upload a clean banner and logo, and complete your shop policies (processing times, returns/exchanges on made-to-order items, and shipping expectations).</li>
       <li><strong>Connect your fulfillment provider:</strong> Authorize Printful, Printify, or Gelato via Etsy's integration flow so orders route automatically and tracking numbers sync back to buyers.</li>
-      <li><strong>Add your Production Partner in Etsy Shop Manager:</strong> Go to <em>Settings → Partners you work with</em>, enter your fulfillment provider's name, location, and role ("I design everything myself; they print and ship"), and attach that partner to every POD listing.</li>
-      <li><strong>Sync realistic shipping profiles:</strong> Set processing times to match your provider's actual production window (typically 2–5 business days for apparel) so late-shipment metrics do not hurt your shop standing.</li>
+      <li><strong>Add your Production Partner in Etsy Shop Manager:</strong> Go to <em>Settings → Partners you work with</em> (on Etsy.com), enter your fulfillment provider's name or descriptive title, location, and role, and attach that partner to every POD listing. Under <a href="https://www.etsy.com/legal/creativity" target="_blank" rel="noopener noreferrer">Etsy's Creativity Standards</a>, Etsy permits seller-prompted AI creations based on the seller's original creative input and requires disclosing AI use in the listing description; disclosure alone does not make every AI-generated item eligible.</li>
+      <li><strong>Sync realistic shipping profiles &amp; fulfillment cash flow:</strong> Update your listings' shipping origin to reflect your production partner's location and set processing times based on your specific provider's and product's current production estimates, leaving room for possible seasonal or operational delays. Keep a valid billing method or wallet balance ready with Printful, Printify, or Gelato, since fulfillment partners charge you when orders enter production while Etsy payouts follow your deposit schedule (and new shops may face temporary payment reserves).</li>
     </ol>
   </section>
 
@@ -110,7 +110,7 @@ read_time: "9 min read"
     <h2>Etsy POD SEO Blueprint: Titles, 13 Tags &amp; Conversion Rate</h2>
     <p>Publishing a strong design is only half the equation on Etsy—your listing must match exact buyer search intent to rank organically without relying entirely on paid Etsy Ads:</p>
     <ul>
-      <li><strong>Front-Load Your Primary Keyword:</strong> Place your main 3–5 word buyer phrase in the first 40 characters of the title (e.g., <em>"Vintage Retro Book Lover Shirt, Comfort Colors 1717 Reader Tee"</em>) because mobile shoppers only see the opening words.</li>
+      <li><strong>Write Clear, Concise, Buyer-Friendly Titles:</strong> Describe your product accurately in natural language (e.g., <em>"Vintage Retro Book Lover Shirt, Comfort Colors 1717 Reader Tee"</em>) and place the most important product traits near the beginning so shoppers can scan listings quickly—without stuffing keywords or assuming that word position within the title independently boosts search ranking.</li>
       <li><strong>Use All 13 Long-Tail Tags:</strong> Fill every tag slot with 2–3 word phrases up to 20 characters each—combining niche, product type, and gift occasion (e.g., <em>"librarian gift tee"</em>, <em>"bookish comfort tee"</em>). Avoid wasting slots on broad single words like <em>"shirt"</em>.</li>
       <li><strong>Lead With a Lifestyle Mockup, Follow With a Size Chart:</strong> Your first image drives click-through rate (CTR). Use a crisp, natural-light model or folded flatlay mockup, followed by a clear garment size chart and color swatches in slots 2–4 to reduce sizing returns.</li>
       <li><strong>Price for Free Shipping Psychology:</strong> Rolling $4–$5 of fulfillment shipping into your item price (e.g., $29.99 with Free US Shipping instead of $24.99 + $5.00 shipping) keeps total checkout cost identical while often improving click-through and conversion rates.</li>
@@ -127,8 +127,8 @@ read_time: "9 min read"
         <tbody>
           <tr><td><strong>Hiding Your Production Partner</strong></td><td>Listing removal under Etsy Creativity Standards</td><td>Disclose Printful, Printify, or Gelato as a Production Partner on every POD listing</td></tr>
           <tr><td><strong>Using Generic Supplier Mockups</strong></td><td>Low click-through rate &amp; looks like mass dropshipping</td><td>Use natural lifestyle mockups or photograph your own sample flatlays</td></tr>
-          <tr><td><strong>Ignoring Offsite Ads Margin Impact</strong></td><td>15% (or 12%) ad fee wipes out thin margins</td><td>Price tees at $28–$34+ so orders remain profitable even when attributed to Offsite Ads</td></tr>
-          <tr><td><strong>Trademarked Pop-Culture Phrases</strong></td><td>IP infringement strike &amp; permanent shop suspension</td><td>Search every slogan in the USPTO trademark database before publishing</td></tr>
+          <tr><td><strong>Ignoring Offsite Ads Margin Impact</strong></td><td>15% (or 12%) ad fee wipes out thin margins</td><td>Price products with enough margin above base production, shipping, and standard fees so orders stay profitable even when attributed to Offsite Ads</td></tr>
+          <tr><td><strong>Trademarked or Copyrighted Content</strong></td><td>IP infringement strike &amp; permanent shop suspension</td><td>Search slogans in official trademark databases (such as the <a href="https://www.uspto.gov/trademarks/search" target="_blank" rel="noopener noreferrer">USPTO</a> for US listings) and avoid copyrighted characters, lyrics, or artwork you do not own or license</td></tr>
         </tbody>
       </table>
     </div>
@@ -154,7 +154,7 @@ read_time: "9 min read"
     <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <h3 itemprop="name">How much does Etsy take per POD sale in the US?</h3>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">On a standard organic US order, Etsy charges a $0.20 listing fee, a 6.5% transaction fee (on item price plus shipping), and 3% + $0.25 for Etsy Payments—roughly 10% combined. If the buyer clicked an Etsy Offsite Ad, an additional 15% fee applies (12% for shops over $10,000 in annual sales).</p>
+        <p itemprop="text">On a standard organic US order, Etsy charges a $0.20 listing fee, a 6.5% transaction fee (on item price plus shipping), and 3% + $0.25 for Etsy Payments—roughly 10% combined. Etsy automatically enrolls sellers in Offsite Ads: shops with less than $10,000 USD in revenue in any consecutive 365-day period may opt out, or pay an additional 15% on attributed orders if enrolled; once a shop reaches $10,000 USD or more in any consecutive 365-day period, participation becomes mandatory and the rate drops to 12%.</p>
       </div>
     </div>
 
